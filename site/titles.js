@@ -1,0 +1,92 @@
+// Use a translation only for the matching repository, number and original title.
+// New or renamed contributions always display their current GitHub title.
+const captions = {
+  'a2aproject/a2a-samples#827': [
+    'fix(cli): send push notifications through the SDK message configuration',
+    '通过 SDK 消息配置发送推送通知'
+  ],
+  'a2aproject/a2a-samples#826': [
+    'fix(cli): propagate send failures and follow-up exits to the Python host',
+    '修复 Python CLI 请求失败后仍继续执行的问题'
+  ],
+  'openenv/openenv#1938': [
+    'fix(containers): bound Docker health checks by the remaining wait time',
+    '让 Docker 健康检查遵守剩余等待时间'
+  ],
+  'opensandbox-group/opensandbox#4105': [
+    'fix(cli): read multiline metrics events in sandbox watch',
+    '支持 sandbox watch 读取多行指标事件'
+  ],
+  'opensandbox-group/opensandbox#4104': [
+    'fix(cli): preserve escape sequences in redirected raw text',
+    '在重定向的原始文本中保留转义序列'
+  ],
+  'opensandbox-group/opensandbox#4103': [
+    'test(cli): account for macOS PENDIN after restoring a PTY',
+    '兼容 macOS 还原终端后的 PENDIN 标志'
+  ],
+  'openenv/openenv#1935': [
+    'fix(harness): finish cleanup after a denied process group probe',
+    '进程组探测被拒绝后继续清理资源'
+  ],
+  'openenv/openenv#1934': [
+    'fix(harness): require finite positive startup and session timeouts',
+    '校验启动与会话超时必须是有限正数'
+  ],
+  'agentsmd/agents.md#276': [
+    'fix: offer selectable Markdown when clipboard access fails',
+    '剪贴板访问失败时提供可选中的 Markdown'
+  ],
+  'a2aproject/a2a-js#909': [
+    'fix(server): sort in-memory task pages by instant',
+    '按实际时间排序内存任务列表，修复分页顺序'
+  ],
+  'a2aproject/a2a-js#908': [
+    '[Bug]: InMemoryTaskStore can put older updates on the first page',
+    '内存任务列表的第一页可能显示更早的更新'
+  ],
+  'agentsmd/agents.md#274': [
+    'fix: keep supported agent links reachable by keyboard and with reduced motion',
+    '让键盘和减少动态效果模式下的链接都可访问'
+  ],
+  'openenv/openenv#1928': [
+    'fix(client): append the WebSocket route before the URL query',
+    '在查询参数之前插入 WebSocket 路径'
+  ],
+  'a2aproject/a2a-samples#823': [
+    'fix(dice): check odd divisors in both Python dice agents',
+    '修正两个 Python 骰子智能体的素数判定'
+  ],
+  'a2aproject/a2a-samples#822': [
+    'fix(js): mount agent card and JSON-RPC middleware in the Express samples',
+    '在 Express 示例中挂载智能体名片和 JSON-RPC 中间件'
+  ],
+  'a2aproject/a2a-samples#821': [
+    'fix(js): keep task and context IDs from streamed status updates',
+    '保留流式状态更新中的任务和上下文 ID'
+  ],
+  'a2aproject/a2a#2706': [
+    'docs: put SDK installation before feature cards on the homepage',
+    '在首页功能卡片前展示 SDK 安装步骤'
+  ],
+  'openenv/openenv#1926': [
+    'fix(rubrics): reject invalid weights and checkpoint discounts',
+    '拒绝无效的评分权重与检查点折扣'
+  ],
+  'openenv/openenv#1923': [
+    'fix(maze_env): apply the revisit penalty on the first return to start',
+    '首次返回迷宫起点时应用重复访问惩罚'
+  ],
+  'a2aproject/a2a#2702': [
+    'docs: illustrate how A2A clients handle Message and Task responses',
+    '补充 A2A 客户端处理 Message 和 Task 的示例'
+  ],
+  'openenv/openenv#1915': [
+    'fix(finqa_env): preserve percent signs inside LaTeX text',
+    '保留 LaTeX 文本内的百分号'
+  ]
+};
+export function displayTitle(item) {
+  const pair = captions[item.id];
+  return pair && pair[0] === item.title ? pair[1] : item.title;
+}
