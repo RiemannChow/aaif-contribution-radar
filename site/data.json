@@ -52,7 +52,7 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T18:27:29.870Z",
+  "syncedAt": "2026-12-23T18:41:17.879Z",
   "warnings": [],
   "items": [
     {
@@ -79,11 +79,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 3,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -113,11 +113,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 3,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -1325,6 +1325,26 @@
     }
   ],
   "events": [
+    {
+      "id": "modelcontextprotocol/registry:ci_success:2051-2026-12-23T18:40:46.017Z",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-23T18:40:46.017Z",
+      "kind": "ci_success",
+      "title": "fix(publisher): read the PyPI identifier from project metadata",
+      "url": "https://github.com/modelcontextprotocol/registry/pull/2051/checks",
+      "ref": "modelcontextprotocol/registry#2051"
+    },
+    {
+      "id": "modelcontextprotocol/registry:ci_success:2052-2026-12-23T18:40:44.870Z",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-23T18:40:44.870Z",
+      "kind": "ci_success",
+      "title": "fix(validators): decode JSON Pointer tokens in schema error paths",
+      "url": "https://github.com/modelcontextprotocol/registry/pull/2052/checks",
+      "ref": "modelcontextprotocol/registry#2052"
+    },
     {
       "id": "modelcontextprotocol/registry:pr:2052",
       "project": "mcp",
