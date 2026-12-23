@@ -1,0 +1,929 @@
+{
+  "user": "RiemannChow",
+  "projects": [
+    {
+      "id": "a2a",
+      "name": "A2A",
+      "repo": "a2aproject/A2A"
+    },
+    {
+      "id": "openenv",
+      "name": "OpenEnv",
+      "repo": "openenv/OpenEnv"
+    },
+    {
+      "id": "sandbox",
+      "name": "OpenSandbox",
+      "repo": "opensandbox-group/OpenSandbox"
+    },
+    {
+      "id": "agents",
+      "name": "AGENTS.md",
+      "repo": "agentsmd/agents.md"
+    },
+    {
+      "id": "mcp",
+      "name": "MCP",
+      "repo": "modelcontextprotocol/modelcontextprotocol"
+    },
+    {
+      "id": "goose",
+      "name": "Goose",
+      "repo": "aaif-goose/goose"
+    },
+    {
+      "id": "skills",
+      "name": "Agent Skills",
+      "repo": "agentskills/agentskills"
+    },
+    {
+      "id": "responses",
+      "name": "Open Responses",
+      "repo": "openresponses/openresponses"
+    },
+    {
+      "id": "router",
+      "name": "Agent Router",
+      "repo": "theagentrouter/agent-router"
+    },
+    {
+      "id": "gateway",
+      "name": "agentgateway",
+      "repo": "agentgateway/agentgateway"
+    }
+  ],
+  "syncedAt": "2026-12-23T13:47:29.110Z",
+  "warnings": [
+    "initial"
+  ],
+  "items": [
+    {
+      "id": "a2aproject/a2a-samples#827",
+      "repo": "a2aproject/a2a-samples",
+      "number": 827,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "fix(cli): send push notifications through the SDK message configuration",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:18:42Z",
+      "updated": "2026-12-23T13:37:53Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        825
+      ]
+    },
+    {
+      "id": "a2aproject/a2a-samples#826",
+      "repo": "a2aproject/a2a-samples",
+      "number": 826,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "fix(cli): propagate send failures and follow-up exits to the Python host",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:18:21Z",
+      "updated": "2026-12-23T13:37:53Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        824
+      ]
+    },
+    {
+      "id": "openenv/openenv#1938",
+      "repo": "openenv/OpenEnv",
+      "number": 1938,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(containers): bound Docker health checks by the remaining wait time",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:18:02Z",
+      "updated": "2026-12-23T13:18:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1937
+      ]
+    },
+    {
+      "id": "a2aproject/a2a-samples#825",
+      "repo": "a2aproject/a2a-samples",
+      "number": 825,
+      "project": "a2a",
+      "kind": "issue",
+      "title": "[Bug]: Enabling push notifications in the Python host CLI prevents sending a message",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:15:35Z",
+      "updated": "2026-12-23T13:15:35Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "a2aproject/a2a-samples#824",
+      "repo": "a2aproject/a2a-samples",
+      "number": 824,
+      "project": "a2a",
+      "kind": "issue",
+      "title": "[Bug]: Python host CLI continues after a failed request or a quit during follow-up",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:15:02Z",
+      "updated": "2026-12-23T13:15:02Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "openenv/openenv#1937",
+      "repo": "openenv/OpenEnv",
+      "number": 1937,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "Docker and Swarm can report readiness after the requested timeout",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:14:22Z",
+      "updated": "2026-12-23T13:14:22Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "opensandbox-group/opensandbox#4105",
+      "repo": "opensandbox-group/OpenSandbox",
+      "number": 4105,
+      "project": "sandbox",
+      "kind": "pr",
+      "title": "fix(cli): read multiline metrics events in sandbox watch",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:11:16Z",
+      "updated": "2026-12-23T13:14:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "opensandbox-group/opensandbox#4104",
+      "repo": "opensandbox-group/OpenSandbox",
+      "number": 4104,
+      "project": "sandbox",
+      "kind": "pr",
+      "title": "fix(cli): preserve escape sequences in redirected raw text",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:10:53Z",
+      "updated": "2026-12-23T13:14:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "opensandbox-group/opensandbox#4103",
+      "repo": "opensandbox-group/OpenSandbox",
+      "number": 4103,
+      "project": "sandbox",
+      "kind": "pr",
+      "title": "test(cli): account for macOS PENDIN after restoring a PTY",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:10:25Z",
+      "updated": "2026-12-23T13:12:09Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "openenv/openenv#1935",
+      "repo": "openenv/OpenEnv",
+      "number": 1935,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(harness): finish cleanup after a denied process group probe",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T13:10:08Z",
+      "updated": "2026-12-23T13:10:25Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1931
+      ]
+    },
+    {
+      "id": "openenv/openenv#1934",
+      "repo": "openenv/OpenEnv",
+      "number": 1934,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(harness): require finite positive startup and session timeouts",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:57:47Z",
+      "updated": "2026-12-23T12:58:03Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1930
+      ]
+    },
+    {
+      "id": "agentsmd/agents.md#276",
+      "repo": "agentsmd/agents.md",
+      "number": 276,
+      "project": "agents",
+      "kind": "pr",
+      "title": "fix: offer selectable Markdown when clipboard access fails",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:57:00Z",
+      "updated": "2026-12-23T12:57:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        275
+      ]
+    },
+    {
+      "id": "a2aproject/a2a-js#909",
+      "repo": "a2aproject/a2a-js",
+      "number": 909,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "fix(server): sort in-memory task pages by instant",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:56:39Z",
+      "updated": "2026-12-23T12:59:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        908
+      ]
+    },
+    {
+      "id": "openenv/openenv#1931",
+      "repo": "openenv/OpenEnv",
+      "number": 1931,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "HarnessProcess.stop can abandon cleanup on a transient permission error",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:53:34Z",
+      "updated": "2026-12-23T12:53:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "openenv/openenv#1930",
+      "repo": "openenv/OpenEnv",
+      "number": 1930,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "HarnessConfig accepts unbounded or expired timeouts",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:53:21Z",
+      "updated": "2026-12-23T12:53:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "agentsmd/agents.md#275",
+      "repo": "agentsmd/agents.md",
+      "number": 275,
+      "project": "agents",
+      "kind": "issue",
+      "title": "Copy buttons give no feedback when clipboard access is blocked",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:53:04Z",
+      "updated": "2026-12-23T12:53:04Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "a2aproject/a2a-js#908",
+      "repo": "a2aproject/a2a-js",
+      "number": 908,
+      "project": "a2a",
+      "kind": "issue",
+      "title": "[Bug]: InMemoryTaskStore can put older updates on the first page",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:52:50Z",
+      "updated": "2026-12-23T12:52:50Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "agentsmd/agents.md#274",
+      "repo": "agentsmd/agents.md",
+      "number": 274,
+      "project": "agents",
+      "kind": "pr",
+      "title": "fix: keep supported agent links reachable by keyboard and with reduced motion",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:18:31Z",
+      "updated": "2026-12-23T12:18:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        273
+      ]
+    },
+    {
+      "id": "openenv/openenv#1928",
+      "repo": "openenv/OpenEnv",
+      "number": 1928,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(client): append the WebSocket route before the URL query",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:18:15Z",
+      "updated": "2026-12-23T12:18:33Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1927
+      ]
+    },
+    {
+      "id": "a2aproject/a2a-samples#823",
+      "repo": "a2aproject/a2a-samples",
+      "number": 823,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "fix(dice): check odd divisors in both Python dice agents",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:14:52Z",
+      "updated": "2026-12-23T12:14:52Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        808
+      ]
+    },
+    {
+      "id": "a2aproject/a2a-samples#822",
+      "repo": "a2aproject/a2a-samples",
+      "number": 822,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "fix(js): mount agent card and JSON-RPC middleware in the Express samples",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:14:32Z",
+      "updated": "2026-12-23T12:14:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        427
+      ]
+    },
+    {
+      "id": "a2aproject/a2a-samples#821",
+      "repo": "a2aproject/a2a-samples",
+      "number": 821,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "fix(js): keep task and context IDs from streamed status updates",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:12:00Z",
+      "updated": "2026-12-23T12:12:00Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        119
+      ]
+    },
+    {
+      "id": "a2aproject/a2a#2706",
+      "repo": "a2aproject/A2A",
+      "number": 2706,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "docs: put SDK installation before feature cards on the homepage",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:11:39Z",
+      "updated": "2026-12-23T12:11:41Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1650
+      ]
+    },
+    {
+      "id": "agentsmd/agents.md#273",
+      "repo": "agentsmd/agents.md",
+      "number": 273,
+      "project": "agents",
+      "kind": "issue",
+      "title": "Supported agents repeat in keyboard navigation and clip with reduced motion",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:11:19Z",
+      "updated": "2026-12-23T12:11:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "openenv/openenv#1927",
+      "repo": "openenv/OpenEnv",
+      "number": 1927,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "EnvClient appends the WebSocket endpoint to the last query value",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:10:58Z",
+      "updated": "2026-12-23T12:10:58Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "openenv/openenv#1926",
+      "repo": "openenv/OpenEnv",
+      "number": 1926,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(rubrics): reject invalid weights and checkpoint discounts",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:10:35Z",
+      "updated": "2026-12-23T12:10:53Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1925
+      ]
+    },
+    {
+      "id": "openenv/openenv#1925",
+      "repo": "openenv/OpenEnv",
+      "number": 1925,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "Rubrics accept NaN weight totals and invalid checkpoint discounts",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T12:01:44Z",
+      "updated": "2026-12-23T12:01:44Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "openenv/openenv#1923",
+      "repo": "openenv/OpenEnv",
+      "number": 1923,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(maze_env): apply the revisit penalty on the first return to start",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T11:56:26Z",
+      "updated": "2026-12-23T11:56:47Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1921
+      ]
+    },
+    {
+      "id": "openenv/openenv#1921",
+      "repo": "openenv/OpenEnv",
+      "number": 1921,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "maze_env: first return to the starting cell gets the ordinary move penalty",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T00:32:31Z",
+      "updated": "2026-12-23T00:32:31Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "a2aproject/a2a#2702",
+      "repo": "a2aproject/A2A",
+      "number": 2702,
+      "project": "a2a",
+      "kind": "pr",
+      "title": "docs: illustrate how A2A clients handle Message and Task responses",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-22T16:55:34Z",
+      "updated": "2026-12-22T16:58:15Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1651
+      ]
+    },
+    {
+      "id": "openenv/openenv#1915",
+      "repo": "openenv/OpenEnv",
+      "number": 1915,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-22T16:48:08Z",
+      "updated": "2026-12-22T16:48:30Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1914
+      ]
+    },
+    {
+      "id": "openenv/openenv#1914",
+      "repo": "openenv/OpenEnv",
+      "number": 1914,
+      "project": "openenv",
+      "kind": "issue",
+      "title": "FinQA grades 12% as 12 when the percent sign is wrapped in LaTeX text",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-22T16:37:12Z",
+      "updated": "2026-12-22T16:44:46Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    }
+  ],
+  "events": [
+    {
+      "id": "a2aproject/a2a-samples:pr:827",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T13:18:42Z",
+      "kind": "pr",
+      "title": "fix(cli): send push notifications through the SDK message configuration",
+      "url": "https://github.com/a2aproject/a2a-samples/pull/827",
+      "ref": "a2aproject/a2a-samples#827"
+    },
+    {
+      "id": "a2aproject/a2a-samples:pr:826",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T13:18:21Z",
+      "kind": "pr",
+      "title": "fix(cli): propagate send failures and follow-up exits to the Python host",
+      "url": "https://github.com/a2aproject/a2a-samples/pull/826",
+      "ref": "a2aproject/a2a-samples#826"
+    },
+    {
+      "id": "openenv/openenv:pr:1938",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T13:18:02Z",
+      "kind": "pr",
+      "title": "fix(containers): bound Docker health checks by the remaining wait time",
+      "url": "https://github.com/openenv/OpenEnv/pull/1938",
+      "ref": "openenv/openenv#1938"
+    },
+    {
+      "id": "a2aproject/a2a-samples:issue:825",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T13:15:35Z",
+      "kind": "issue",
+      "title": "[Bug]: Enabling push notifications in the Python host CLI prevents sending a message",
+      "url": "https://github.com/a2aproject/a2a-samples/issues/825",
+      "ref": "a2aproject/a2a-samples#825"
+    },
+    {
+      "id": "a2aproject/a2a-samples:issue:824",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T13:15:02Z",
+      "kind": "issue",
+      "title": "[Bug]: Python host CLI continues after a failed request or a quit during follow-up",
+      "url": "https://github.com/a2aproject/a2a-samples/issues/824",
+      "ref": "a2aproject/a2a-samples#824"
+    },
+    {
+      "id": "openenv/openenv:issue:1937",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T13:14:22Z",
+      "kind": "issue",
+      "title": "Docker and Swarm can report readiness after the requested timeout",
+      "url": "https://github.com/openenv/OpenEnv/issues/1937",
+      "ref": "openenv/openenv#1937"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:pr:4105",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-23T13:11:16Z",
+      "kind": "pr",
+      "title": "fix(cli): read multiline metrics events in sandbox watch",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4105",
+      "ref": "opensandbox-group/opensandbox#4105"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:pr:4104",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-23T13:10:53Z",
+      "kind": "pr",
+      "title": "fix(cli): preserve escape sequences in redirected raw text",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4104",
+      "ref": "opensandbox-group/opensandbox#4104"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:pr:4103",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-23T13:10:25Z",
+      "kind": "pr",
+      "title": "test(cli): account for macOS PENDIN after restoring a PTY",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4103",
+      "ref": "opensandbox-group/opensandbox#4103"
+    },
+    {
+      "id": "openenv/openenv:pr:1935",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T13:10:08Z",
+      "kind": "pr",
+      "title": "fix(harness): finish cleanup after a denied process group probe",
+      "url": "https://github.com/openenv/OpenEnv/pull/1935",
+      "ref": "openenv/openenv#1935"
+    },
+    {
+      "id": "openenv/openenv:pr:1934",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:57:47Z",
+      "kind": "pr",
+      "title": "fix(harness): require finite positive startup and session timeouts",
+      "url": "https://github.com/openenv/OpenEnv/pull/1934",
+      "ref": "openenv/openenv#1934"
+    },
+    {
+      "id": "agentsmd/agents.md:pr:276",
+      "project": "agents",
+      "repo": "agentsmd/agents.md",
+      "at": "2026-12-23T12:57:00Z",
+      "kind": "pr",
+      "title": "fix: offer selectable Markdown when clipboard access fails",
+      "url": "https://github.com/agentsmd/agents.md/pull/276",
+      "ref": "agentsmd/agents.md#276"
+    },
+    {
+      "id": "a2aproject/a2a-js:pr:909",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-js",
+      "at": "2026-12-23T12:56:39Z",
+      "kind": "pr",
+      "title": "fix(server): sort in-memory task pages by instant",
+      "url": "https://github.com/a2aproject/a2a-js/pull/909",
+      "ref": "a2aproject/a2a-js#909"
+    },
+    {
+      "id": "openenv/openenv:issue:1931",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:53:34Z",
+      "kind": "issue",
+      "title": "HarnessProcess.stop can abandon cleanup on a transient permission error",
+      "url": "https://github.com/openenv/OpenEnv/issues/1931",
+      "ref": "openenv/openenv#1931"
+    },
+    {
+      "id": "openenv/openenv:issue:1930",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:53:21Z",
+      "kind": "issue",
+      "title": "HarnessConfig accepts unbounded or expired timeouts",
+      "url": "https://github.com/openenv/OpenEnv/issues/1930",
+      "ref": "openenv/openenv#1930"
+    },
+    {
+      "id": "agentsmd/agents.md:issue:275",
+      "project": "agents",
+      "repo": "agentsmd/agents.md",
+      "at": "2026-12-23T12:53:04Z",
+      "kind": "issue",
+      "title": "Copy buttons give no feedback when clipboard access is blocked",
+      "url": "https://github.com/agentsmd/agents.md/issues/275",
+      "ref": "agentsmd/agents.md#275"
+    },
+    {
+      "id": "a2aproject/a2a-js:issue:908",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-js",
+      "at": "2026-12-23T12:52:50Z",
+      "kind": "issue",
+      "title": "[Bug]: InMemoryTaskStore can put older updates on the first page",
+      "url": "https://github.com/a2aproject/a2a-js/issues/908",
+      "ref": "a2aproject/a2a-js#908"
+    },
+    {
+      "id": "agentsmd/agents.md:pr:274",
+      "project": "agents",
+      "repo": "agentsmd/agents.md",
+      "at": "2026-12-23T12:18:31Z",
+      "kind": "pr",
+      "title": "fix: keep supported agent links reachable by keyboard and with reduced motion",
+      "url": "https://github.com/agentsmd/agents.md/pull/274",
+      "ref": "agentsmd/agents.md#274"
+    },
+    {
+      "id": "openenv/openenv:pr:1928",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:18:15Z",
+      "kind": "pr",
+      "title": "fix(client): append the WebSocket route before the URL query",
+      "url": "https://github.com/openenv/OpenEnv/pull/1928",
+      "ref": "openenv/openenv#1928"
+    },
+    {
+      "id": "a2aproject/a2a-samples:pr:823",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T12:14:52Z",
+      "kind": "pr",
+      "title": "fix(dice): check odd divisors in both Python dice agents",
+      "url": "https://github.com/a2aproject/a2a-samples/pull/823",
+      "ref": "a2aproject/a2a-samples#823"
+    },
+    {
+      "id": "a2aproject/a2a-samples:pr:822",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T12:14:32Z",
+      "kind": "pr",
+      "title": "fix(js): mount agent card and JSON-RPC middleware in the Express samples",
+      "url": "https://github.com/a2aproject/a2a-samples/pull/822",
+      "ref": "a2aproject/a2a-samples#822"
+    },
+    {
+      "id": "a2aproject/a2a-samples:pr:821",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T12:12:00Z",
+      "kind": "pr",
+      "title": "fix(js): keep task and context IDs from streamed status updates",
+      "url": "https://github.com/a2aproject/a2a-samples/pull/821",
+      "ref": "a2aproject/a2a-samples#821"
+    },
+    {
+      "id": "a2aproject/a2a:pr:2706",
+      "project": "a2a",
+      "repo": "a2aproject/A2A",
+      "at": "2026-12-23T12:11:39Z",
+      "kind": "pr",
+      "title": "docs: put SDK installation before feature cards on the homepage",
+      "url": "https://github.com/a2aproject/A2A/pull/2706",
+      "ref": "a2aproject/a2a#2706"
+    },
+    {
+      "id": "agentsmd/agents.md:issue:273",
+      "project": "agents",
+      "repo": "agentsmd/agents.md",
+      "at": "2026-12-23T12:11:19Z",
+      "kind": "issue",
+      "title": "Supported agents repeat in keyboard navigation and clip with reduced motion",
+      "url": "https://github.com/agentsmd/agents.md/issues/273",
+      "ref": "agentsmd/agents.md#273"
+    },
+    {
+      "id": "openenv/openenv:issue:1927",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:10:58Z",
+      "kind": "issue",
+      "title": "EnvClient appends the WebSocket endpoint to the last query value",
+      "url": "https://github.com/openenv/OpenEnv/issues/1927",
+      "ref": "openenv/openenv#1927"
+    },
+    {
+      "id": "openenv/openenv:pr:1926",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:10:35Z",
+      "kind": "pr",
+      "title": "fix(rubrics): reject invalid weights and checkpoint discounts",
+      "url": "https://github.com/openenv/OpenEnv/pull/1926",
+      "ref": "openenv/openenv#1926"
+    },
+    {
+      "id": "openenv/openenv:issue:1925",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T12:01:44Z",
+      "kind": "issue",
+      "title": "Rubrics accept NaN weight totals and invalid checkpoint discounts",
+      "url": "https://github.com/openenv/OpenEnv/issues/1925",
+      "ref": "openenv/openenv#1925"
+    },
+    {
+      "id": "openenv/openenv:pr:1923",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T11:56:26Z",
+      "kind": "pr",
+      "title": "fix(maze_env): apply the revisit penalty on the first return to start",
+      "url": "https://github.com/openenv/OpenEnv/pull/1923",
+      "ref": "openenv/openenv#1923"
+    },
+    {
+      "id": "openenv/openenv:issue:1921",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-23T00:32:31Z",
+      "kind": "issue",
+      "title": "maze_env: first return to the starting cell gets the ordinary move penalty",
+      "url": "https://github.com/openenv/OpenEnv/issues/1921",
+      "ref": "openenv/openenv#1921"
+    },
+    {
+      "id": "a2aproject/a2a:pr:2702",
+      "project": "a2a",
+      "repo": "a2aproject/A2A",
+      "at": "2026-12-22T16:55:34Z",
+      "kind": "pr",
+      "title": "docs: illustrate how A2A clients handle Message and Task responses",
+      "url": "https://github.com/a2aproject/A2A/pull/2702",
+      "ref": "a2aproject/a2a#2702"
+    },
+    {
+      "id": "openenv/openenv:pr:1915",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-22T16:48:08Z",
+      "kind": "pr",
+      "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
+      "url": "https://github.com/openenv/OpenEnv/pull/1915",
+      "ref": "openenv/openenv#1915"
+    },
+    {
+      "id": "openenv/openenv:issue:1914",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-22T16:37:12Z",
+      "kind": "issue",
+      "title": "FinQA grades 12% as 12 when the percent sign is wrapped in LaTeX text",
+      "url": "https://github.com/openenv/OpenEnv/issues/1914",
+      "ref": "openenv/openenv#1914"
+    }
+  ]
+}

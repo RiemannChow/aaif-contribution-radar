@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a65">
+  <meta name="description" content="RiemannChow 在 AAIF 项目的公开贡献，追踪 Pull Request、Issue、审查、合并与最新动态。">
+  <title>AAIF Radar · RiemannChow 贡献看板</title>
+  <link rel="icon" href="assets/radar.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#records">跳至贡献记录</a>
+  <aside id="side">
+    <a class="brand" href="./"><img src="assets/radar.svg" alt="">AAIF Radar</a>
+    <nav id="nav" aria-label="看板导航"></nav>
+    <div class="section-name">关注项目 <small>PR 数</small></div>
+    <nav id="projects" aria-label="按项目筛选"></nav>
+    <a class="profile" target="_blank" rel="noopener" href="https://github.com/RiemannChow">
+      <span class="avatar">RC</span><span>RiemannChow<small>GitHub 个人主页</small></span><i data-icon="external"></i>
+    </a>
+  </aside>
+  <button id="shade" aria-label="关闭侧栏" hidden></button>
+  <main>
+    <header>
+      <button id="menu" aria-label="展开导航" aria-controls="side" aria-expanded="false"><i data-icon="menu"></i></button>
+      <h1 id="title">贡献概览</h1>
+      <button id="sync" aria-label="查看同步状态">正在读取数据</button>
+      <div class="controls">
+        <label class="select"><i data-icon="calendar"></i>
+          <select aria-label="时间范围" id="period">
+            <option value="0">全部时间</option><option value="2">近 2 天</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option>
+          </select><i data-icon="down"></i>
+        </label>
+        <button id="export" class="control" title="导出当前结果为 CSV" aria-label="导出 CSV"><i data-icon="download"></i><span>导出</span></button>
+      </div>
+    </header>
+    <div id="notice" role="status"></div>
+    <section id="hero" aria-label="贡献统计" hidden></section>
+    <section id="workspace">
+      <article class="panel" id="records" tabindex="-1">
+        <div class="toolbar">
+          <div id="tabs"></div>
+          <div class="filters">
+            <label class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="搜索标题、仓库或编号" aria-label="搜索标题、仓库或编号"></label>
+            <label class="select"><select aria-label="筛选状态或动态类型" id="filter"></select><i data-icon="down"></i></label>
+          </div>
+        </div>
+        <div id="list" aria-live="polite"><div class="empty">正在载入贡献记录…</div></div>
+        <div id="pager"></div>
+      </article>
+      <section class="panel" id="latest" aria-label="最近动态"></section>
+    </section>
+    <footer>
+      <a href="https://github.com/RiemannChow/aaif-contribution-radar" target="_blank" rel="noopener"><i data-icon="code"></i>看板源码</a>
+      <span>GitHub 公开数据 · 北京时间</span>
+    </footer>
+    <noscript>此看板需要 JavaScript。你也可以<a href="data.json">查看贡献数据</a>。</noscript>
+  </main>
+  <dialog id="modal" aria-labelledby="modalTitle"><form method="dialog"><button aria-label="关闭" class="close"><i data-icon="x"></i></button></form><div id="detail"></div></dialog>
+</body>
+</html>

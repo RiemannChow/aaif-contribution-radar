@@ -1,0 +1,150 @@
+import { readFile, writeFile, rename } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import {
+  config, scope, classify, itemKey, updatePull, checkState, reviewState,
+  fromPublicEvent, fromCommit, interaction, snapshot, publicRepo, event
+} from './radar.mjs';
+
+const file = new URL('../site/data.json',import.meta.url);
+const delay = ms => new Promise(resolve=>setTimeout(resolve,ms));
+const limit = 720;
+let budget = limit;
+
+async function request(path) {
+  if (--budget < 0) throw new Error('request budget exhausted');
+  const headers = {Accept:'application/vnd.github+json', 'User-Agent':'aaif-contribution-radar'};
+  if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  for (let i=0;i<3;i++) {
+    const res = await fetch('https://api.github.com'+path,{headers,signal:AbortSignal.timeout(22000)});
+    if (res.ok) return res.json();
+    if (res.headers.get('x-ratelimit-remaining') === '0') budget=0;
+    if (res.status < 500 || i===2) throw new Error('HTTP '+res.status);
+    await delay(1200*(i+1));
+  }
+}
+
+async function pages(path, field, max=10, get=request) {
+  const entries=[];
+  for (let page=1;page<=max;page++) {
+    const res=await get(path+(path.includes('?')?'&':'?')+'per_page=100&page='+page);
+    const list=field?res[field]:res;
+    if (!Array.isArray(list) || res.incomplete_results) throw new Error('incomplete result');
+    entries.push(...list);
+    if (list.length<100 || res.total_count<=entries.length) break;
+    if (page===max && max!==3) throw new Error('too many results');
+  }
+  return entries;
+}
+
+// GitHub Search returns at most 1,000 hits. Split large ranges into smaller windows.
+export async function search(type, query, get=request, start, end) {
+  const iso=n=>new Date(n).toISOString().slice(0,19)+'Z';
+  const range=start==null?'':(type==='issues'?' created:':' author-date:')+iso(start)+'..'+iso(end);
+  const scoped=query+' '+scope+(type==='issues'?' is:public':'')+range;
+  const path='/search/'+type+'?q='+encodeURIComponent(scoped)+'&per_page=100';
+  const first=await get(path+'&page=1');
+  if (first.incomplete_results || !Array.isArray(first.items)) throw new Error('incomplete search');
+  if (first.total_count>1000) {
+    start??=Date.UTC(2008,0);
+    end??=Date.now();
+    const middle=Math.floor((start+end)/2000)*1000;
+    if (middle<=start || middle>=end) throw new Error('unsplittable result');
+    return [...await search(type,query,get,start,middle), ...await search(type,query,get,middle+1000,end)];
+  }
+  const rows=first.items;
+  for (let page=2;page<=Math.ceil(first.total_count/100);page++) {
+    const res=await get(path+'&page='+page);
+    if(res.incomplete_results) throw new Error('incomplete page');
+    rows.push(...res.items);
+  }
+  return rows;
+}
+
+export async function collect(old, get=request) {
+  const rows=new Map(old.items.map(r=>[r.id,r]));
+  const previous=new Map(old.items.map(r=>[r.id,r.updated]));
+  const extra=[...old.events];
+  const warnings=new Set();
+  const attempt=async (label,run) => {
+    try {return await run()} catch (e) {
+      if (!warnings.has(label)) console.warn(label+': '+e.message);
+      warnings.add(label); return null;
+    }
+  };
+  const {user}=config;
+  const own=await search('issues','author:'+user,get);
+  if (!own.length && old.items.length) throw new Error('empty search, preserving last snapshot');
+  const activity=await attempt('involvement',()=>search('issues','involves:'+user,get));
+  const reviews=await attempt('reviews',()=>search('issues','is:pr reviewed-by:'+user,get));
+  const touched=new Set();
+  for (const x of [...own,...(activity||[]),...(reviews||[])]) {
+    const repo=x.repository_url?.split('/repos/')[1];
+    if(!publicRepo(repo)) continue;
+    const id=itemKey(repo,x.number);
+    if(touched.has(id)) continue;
+    touched.add(id);
+    const item=classify(x,rows.get(id));
+    if(item) rows.set(id,item);
+  }
+  const commits=await attempt('commits',()=>search('commits','author:'+user,get));
+  if(commits) extra.push(...commits.map(fromCommit));
+  const feed=await attempt('events',()=>pages('/users/'+user+'/events/public',null,3,get));
+  if(feed) extra.push(...feed.map(fromPublicEvent));
+
+  // Review and comment history is fetched on change. Recheck all active PRs for CI changes.
+  const daily=!old.refreshed || Date.now()-Date.parse(old.refreshed)>86400000;
+  const candidates=[...rows.values()].sort((a,b)=>b.updated.localeCompare(a.updated));
+  for (const row of candidates) {
+    if (budget<8) { warnings.add('budget'); break; }
+    const root='/repos/'+row.repo;
+    const pull=root+'/pulls/'+row.number;
+    const changed=previous.get(row.id)!==row.updated || daily || old.warnings?.length;
+    const active=['open','draft'].includes(row.state);
+    if (!changed && !(row.kind==='pr' && row.own && active)) continue;
+    if (changed && row.comments) {
+      const replies=await attempt('comments',()=>pages(root+'/issues/'+row.number+'/comments',null,10,get));
+      if(replies) extra.push(...replies.map(c=>interaction(row,c,'comment')));
+    }
+    if(row.kind!=='pr') continue;
+    const before=row.detail?.sha;
+    const pr=await attempt('pulls',()=>get(pull));
+    if(!pr) continue;
+    if(row.own) {
+      updatePull(row,pr);
+      if(before && before!==row.detail.sha) extra.push(event('push',row.repo,pr.updated_at,
+        row.detail.sha,row.title,pr.html_url+'/commits/'+row.detail.sha,row.id,user));
+    }
+    if(changed || !row.detail || row.detail.sha!==before) {
+      const ratings=await attempt('reviews',()=>pages(pull+'/reviews',null,10,get));
+      if(ratings){
+        if(row.detail) row.detail.review=reviewState(ratings);
+        extra.push(...ratings.map(r=>interaction(row,r,'review')));
+      }
+      if(pr.review_comments) {
+        const threads=await attempt('comments',()=>pages(pull+'/comments',null,10,get));
+        if(threads) extra.push(...threads.map(c=>interaction(row,c,'comment')));
+      }
+    }
+    if(row.own && pr.state==='open') {
+      const head=root+'/commits/'+pr.head.sha;
+      const checks=await attempt('checks',()=>pages(head+'/check-runs','check_runs',10,get));
+      const status=await attempt('status',()=>get(head+'/status'));
+      if(checks || status) row.detail.ci=checkState(checks || [],status?.statuses || []);
+    }
+  }
+  const result=snapshot([...rows.values()],extra,new Date().toISOString(),[...warnings]);
+  result.refreshed=daily && !warnings.size ? result.syncedAt : old.refreshed || null;
+  return result;
+}
+
+if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
+  const old=JSON.parse(await readFile(file,'utf8'));
+  const data=await collect(old);
+  const comparable=({syncedAt, ...rest})=>JSON.stringify(rest);
+  if(comparable(data)!==comparable(old) || process.argv.includes('--stamp')) {
+    const tmp=new URL('data.json.tmp',file);
+    await writeFile(tmp,JSON.stringify(data,null,2)+'\n');
+    await rename(tmp,file);
+  }
+  console.log(data.items.length+' contributions, '+data.events.length+' events. Warnings: '+(data.warnings.join(', ')||'none'));
+}

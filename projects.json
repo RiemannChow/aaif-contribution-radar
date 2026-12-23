@@ -1,0 +1,15 @@
+{
+  "user": "RiemannChow",
+  "projects": [
+    {"id":"a2a","name":"A2A","repo":"a2aproject/A2A"},
+    {"id":"openenv","name":"OpenEnv","repo":"openenv/OpenEnv"},
+    {"id":"sandbox","name":"OpenSandbox","repo":"opensandbox-group/OpenSandbox"},
+    {"id":"agents","name":"AGENTS.md","repo":"agentsmd/agents.md"},
+    {"id":"mcp","name":"MCP","repo":"modelcontextprotocol/modelcontextprotocol"},
+    {"id":"goose","name":"Goose","repo":"aaif-goose/goose"},
+    {"id":"skills","name":"Agent Skills","repo":"agentskills/agentskills"},
+    {"id":"responses","name":"Open Responses","repo":"openresponses/openresponses"},
+    {"id":"router","name":"Agent Router","repo":"theagentrouter/agent-router"},
+    {"id":"gateway","name":"agentgateway","repo":"agentgateway/agentgateway"}
+  ]
+}

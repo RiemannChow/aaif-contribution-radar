@@ -1,0 +1,118 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { config, projectOf, classify, updatePull, reviewState, checkState, interaction,
+  fromCommit, fromPublicEvent, itemEvents, snapshot } from '../scripts/radar.mjs';
+import { collect, search } from '../scripts/sync.mjs';
+import { escape } from '../site/graphics.js';
+
+const repo='a2aproject/a2a-js', url='https://github.com/'+repo+'/pull/7';
+const t='2026-01-01T00:00:00Z', later='2026-01-02T00:00:00Z';
+const user={login:config.user}, other={login:'reviewer'};
+const raw={number:7,title:'One',user,created_at:t,updated_at:t,state:'open',pull_request:{},
+  repository_url:'https://api.github.com/repos/'+repo,body:'Fixes #6 and resolves #6'};
+const pull={head:{sha:'abc'},html_url:url,updated_at:later,state:'open',mergeable:true};
+const row=classify(raw);
+const initial=snapshot([row],[],t);
+
+test('all project organizations, SDKs, samples and AAIF itself are included',()=>{
+  assert.equal(config.projects.length,10);
+  for(const p of config.projects)assert.equal(projectOf(p.repo),p.id);
+  assert.equal(projectOf('A2Aproject/a2a-samples'),'a2a');
+  assert.equal(projectOf('aaif/community'),'radar');
+  assert.equal(projectOf('RiemannChow/a2a-js'),undefined);
+  assert.equal(classify({...raw,repository:{private:true}}),undefined);
+  assert.equal(classify({...raw,repository_url:'https://api.github.com/repos/other/a2a-js'}),undefined);
+  assert.deepEqual(row.related,[6]);
+  assert.equal('body' in row,false);
+});
+
+test('a closed PR, a draft and a confirmed merge have distinct states and events',()=>{
+  const draft=classify({...raw,draft:true});
+  assert.equal(draft.state,'draft');
+  const closed=classify({...raw,state:'closed',closed_at:later});
+  assert.equal(closed.state,'closed');
+  assert.deepEqual(itemEvents(closed).map(e=>e.kind),['pr','closed']);
+  updatePull(draft,{...pull,state:'closed',closed_at:later,merged_at:later});
+  assert.equal(draft.state,'merged');
+  assert.deepEqual(itemEvents(draft).map(e=>e.kind),['pr','merged']);
+  assert.equal(classify(raw,draft).state,'merged');
+});
+
+test('CI reports combined status, excludes skipped checks and never implies merge',()=>{
+  assert.equal(checkState([],[]),null);
+  assert.equal(checkState([{conclusion:'skipped'}],[]).state,'skipped');
+  assert.equal(checkState([{conclusion:'success'}],[{state:'pending'}]).state,'pending');
+  assert.equal(checkState([{conclusion:'failure'}],[{state:'success'}]).state,'failure');
+  const r=classify(raw);
+  updatePull(r,pull);
+  r.detail.ci=checkState([{conclusion:'success'}],[]);
+  updatePull(r,{...pull,head:{sha:'def'}});
+  assert.equal(r.detail.ci,null);
+  assert.equal(r.state,'open');
+});
+
+test('use latest human decision for each reviewer and keep comments as metadata',()=>{
+  const request={user:other,id:1,submitted_at:t,state:'CHANGES_REQUESTED',html_url:url+'#pullrequestreview-1',body:'not exported'};
+  assert.equal(reviewState([request,{...request,user:{login:'bot',type:'Bot'},state:'APPROVED'}]),'changes');
+  assert.equal(reviewState([request,{...request,id:2,state:'APPROVED'}]),'approved');
+  assert.equal(reviewState([request,{...request,id:2,state:'DISMISSED'}]),null);
+  const e=interaction(row,request,'review');
+  assert.equal(e.kind,'changes');
+  assert.equal('body' in e,false);
+  assert.equal(interaction({...row,own:false},request,'review'),undefined);
+  assert.equal(interaction(row,{...request,html_url:'https://example.com'},'review'),undefined);
+});
+
+test('public events and commits are scoped, de-duplicated and persist across refreshes',()=>{
+  const star={actor:user,created_at:t,id:'star',repo:{name:repo},type:'WatchEvent',public:true};
+  const commit={author:user,repository:{full_name:repo},commit:{author:{date:t},message:'commit\nsecond'},html_url:url,sha:'123'};
+  const e=fromPublicEvent(star);
+  assert.equal(e.kind,'star');
+  assert.equal(fromPublicEvent({...star,public:false}),undefined);
+  assert.equal(fromPublicEvent({...star,actor:other}),undefined);
+  assert.equal(fromCommit({...commit,author:other}),undefined);
+  assert.equal(fromCommit(commit).title,'commit');
+  const history=snapshot([row],[e,e,...initial.events,fromCommit(commit)],later);
+  assert.equal(history.events.length,3);
+  assert.deepEqual(snapshot([row],history.events,later),history);
+});
+
+test('split searches above 1000, abort on incomplete result',async()=>{
+  const hits=await search('issues','author:'+config.user,async path=>{
+    assert.match(decodeURIComponent(path),/org:aaif is:public/);
+    return path.includes('created')?{total_count:1,items:[1]}:{total_count:1001,items:[]};
+  });
+  assert.deepEqual(hits,[1,1]);
+  await assert.rejects(()=>search('issues','q',async()=>({incomplete_results:true})));
+});
+
+test('multiple searches never double-count a PR and optional outages preserve history',async()=>{
+  const mock=async path=>{
+    if(path.startsWith('/search/issues'))return {total_count:1,items:[raw]};
+    if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
+    if(path.includes('events/public'))return [];
+    if(path.endsWith('/pulls/7'))return pull;
+    if(path.includes('/reviews'))return [];
+    if(path.includes('check-runs'))return {check_runs:[{conclusion:'success'}]};
+    if(path.endsWith('/status'))return {statuses:[]};
+    throw new Error('unexpected endpoint '+path);
+  };
+  const data=await collect(initial,mock);
+  assert.equal(data.items.length,1);
+  assert.deepEqual(data.warnings,[]);
+  assert.equal(data.items[0].detail.ci.state,'success');
+  const again=await collect(data,mock);
+  assert.deepEqual(again.events,data.events);
+  assert.deepEqual(again.items,data.items);
+  const partial=await collect(data,async path=>{
+    if(path.includes('events/public'))throw new Error('test outage');
+    return mock(path);
+  });
+  assert.deepEqual(partial.warnings,['events']);
+  assert.deepEqual(partial.events,data.events);
+  await assert.rejects(()=>collect(data,async()=>({items:[],total_count:0})),/preserving/);
+});
+
+test('untrusted titles render as plain text',()=>{
+  assert.equal(escape('<b title="a&b">'), '&lt;b title=&quot;a&amp;b&quot;&gt;');
+});

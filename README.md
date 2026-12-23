@@ -1,0 +1,33 @@
+# AAIF Contribution Radar
+
+[打开贡献看板](https://riemannchow.github.io/aaif-contribution-radar/) · [查看同步记录](https://github.com/RiemannChow/aaif-contribution-radar/actions/workflows/radar.yml) · [公开数据快照](site/data.json)
+
+RiemannChow 在 [AAIF](https://github.com/aaif) 的个人开源贡献记录。点击项目名筛选，选择「近 2 天」回看最近 48 小时，在 PR 的「需跟进」中查看修改请求、冲突与失败的检查。点击记录查看详情和原始 GitHub 链接。导出 CSV 包括当前筛选结果的全部页。
+
+## 统计口径
+
+- [项目清单](projects.json) 收录 10 个项目。以各自组织为范围，覆盖主仓库、SDK、示例等公开仓库。AAIF 组织本身的活动另列。个人 fork 的推送不计为上游贡献，已知 PR 的新提交会按 head 变化记录。
+- PR、Issue 按作者和创建时间统计。只有 GitHub 返回合并时间才标为已合并。CI 汇总已报告的 checks 和 statuses，审查展示人工反馈。两者都不能替代上游维护者的合并决定。
+- 动态按发生时间展示，包括本人新建的 PR、Issue，相关评论、审查、关闭和合并，以及能够检索到的公开提交与事件。机器人评论默认排除。时间以北京时间显示。
+- 数据只保留必要的公开元数据和链接，不保存评论正文、完整事件载荷或访问令牌。搜索有索引延迟。[公开事件接口](https://docs.github.com/en/rest/activity/events) 的历史窗口和事件类型有限，短时间内多次更新可能合并成一次。已归档历史不会因搜索暂时漏项而自动清除。
+
+## 同步与部署
+
+[GitHub Actions](.github/workflows/radar.yml) 在 main 分支推送时及每小时第 17、47 分钟计划运行，也可以在 Actions 中选择 **Run workflow**。实际执行可能受排队影响。页面打开时每 5 分钟重新读取已发布的快照。数据有变化或完成每日复查时会提交归档，页面上的同步时间以部署时的实际轮询结果为准。
+
+工作流使用仓库自带的临时 GITHUB_TOKEN。采集任务仅需写入本仓库内容，发布任务使用 Pages 和 OIDC 权限。Pages 来源为 GitHub Actions，仅发布 site 目录。核心查询失败时保留上一次快照，辅助接口异常时在同步详情列出缺失项。页面不直接调用 GitHub API。
+
+## 本地开发
+
+使用 Node.js 24，无第三方运行时依赖。在仓库根目录运行测试并预览已保存的快照。
+
+```sh
+node --test tests/*.test.mjs
+python3 -m http.server 8000 --directory site --bind 127.0.0.1
+```
+
+打开 [本地看板](http://127.0.0.1:8000/)。如需重新采集可运行 `node scripts/sync.mjs --stamp`。未认证的公共 API 额度有限，推荐通过 Actions 执行完整同步。不要把令牌放入 site 或提交到仓库。
+
+## 授权与来源
+
+本项目为个人看板，与 AAIF 官方无隶属关系。代码采用 [MIT](LICENSE) 许可。项目标识用于识别相应项目，来源为 [AAIF 项目目录](https://aaif.io/projects) 和 [OpenEnv](https://github.com/openenv/OpenEnv/blob/main/docs/pages/favicon.svg)，权利归各自所有者。Instrument Sans 字体附带 [OFL 许可](site/assets/InstrumentSans-OFL.txt)。

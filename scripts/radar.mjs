@@ -1,0 +1,148 @@
+import { readFile } from 'node:fs/promises';
+
+export const config = JSON.parse(await readFile(new URL('../projects.json', import.meta.url)));
+const { user, projects } = config;
+const lower = s => s?.toLowerCase();
+const orgs = new Map(projects.map(p => [lower(p.repo.split('/')[0]), p.id]));
+orgs.set('aaif','radar');
+export const scope = [...orgs.keys()].map(o => 'org:' + o).join(' ');
+export const mine = login => lower(login) === lower(user);
+export const projectOf = repo => orgs.get(lower(repo?.split('/')[0]));
+export const byDate = (a, b) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id);
+export const itemKey = (repo, n) => lower(repo) + '#' + n;
+export const publicRepo = repo => /^[\w.-]+\/[\w.-]+$/.test(repo) && !!projectOf(repo);
+const trim = s => String(s || '').replace(/\s+/g,' ').trim().slice(0, 280);
+export const repoUrl = repo => 'https://github.com/' + repo;
+export const itemUrl = item => repoUrl(item.repo) + (item.kind === 'pr' ? '/pull/' : '/issues/') + item.number;
+
+export function classify(raw, previous) {
+  const repo = raw.repository_url?.split('/repos/')[1];
+  if (!publicRepo(repo) || raw.repository?.private || !Number.isInteger(raw.number)) return;
+  const pr = raw.pull_request;
+  const mergedAt = pr?.merged_at || previous?.mergedAt || null;
+  const localLinks = [...(raw.body || '').matchAll(/\b(?:fix(?:es|ed)?|close[sd]?|resolve[sd]?)\s+#(\d+)/ig)];
+  const item = {
+    id: itemKey(repo, raw.number), repo, number:raw.number, project:projectOf(repo),
+    kind:pr ? 'pr' : 'issue', title:trim(raw.title), own:mine(raw.user?.login),
+    state:mergedAt ? 'merged' : raw.state === 'closed' ? 'closed' : raw.draft ? 'draft' : 'open',
+    created:raw.created_at, updated:raw.updated_at, closed:raw.closed_at || null, mergedAt,
+    comments:raw.comments || 0, related:[...new Set(localLinks.map(m => +m[1]))]
+  };
+  // A search index may lag behind a more recent pull request response.
+  if (previous && previous.updated > item.updated) return structuredClone(previous);
+  if (pr && previous?.detail) item.detail = previous.detail;
+  return item;
+}
+
+export function updatePull(item, pr) {
+  if (pr.merged_at) item.mergedAt = pr.merged_at;
+  item.state = item.mergedAt ? 'merged' : pr.state === 'closed' ? 'closed' : pr.draft ? 'draft' : 'open';
+  item.closed = pr.closed_at || null;
+  item.updated = pr.updated_at || item.updated;
+  const prior = item.detail || {};
+  item.detail = {
+    sha:pr.head.sha, additions:pr.additions, deletions:pr.deletions, files:pr.changed_files,
+    commits:pr.commits, conflict:pr.mergeable === false && pr.state === 'open',
+    review:prior.review || null, ci:prior.sha === pr.head.sha ? prior.ci || null : null
+  };
+}
+
+export function checkState(runs, statuses) {
+  const states = runs.map(r => r.conclusion || r.status);
+  for (const s of statuses) states.push(s.state);
+  if (!states.length) return null;
+  const bad = states.filter(x => ['failure','error','timed_out','action_required','startup_failure'].includes(x)).length;
+  const pending = states.filter(x => ['pending','in_progress','queued','waiting','requested','expected'].includes(x)).length;
+  const good = states.filter(x => x === 'success').length;
+  return {state:bad ? 'failure' : pending ? 'pending' : states.includes('cancelled') ? 'cancelled' : good ? 'success' : 'skipped',
+    total:states.length, bad, pending, good};
+}
+
+export function reviewState(reviews) {
+  const latest = new Map();
+  for (const r of [...reviews].sort((a,b) => a.id-b.id)) {
+    const who = r.user?.login;
+    if (!who || r.user.type === 'Bot' || mine(who)) continue;
+    if (r.state === 'DISMISSED') latest.delete(who);
+    if (['APPROVED','CHANGES_REQUESTED'].includes(r.state)) latest.set(who, r.state);
+  }
+  const decisions = [...latest.values()];
+  return decisions.includes('CHANGES_REQUESTED') ? 'changes' : decisions.includes('APPROVED') ? 'approved' : null;
+}
+
+// Store metadata only. Never persist GitHub bodies, tokens, or raw event payloads.
+export function event(kind, repo, at, key, title, url, ref, actor) {
+  if (!publicRepo(repo) || !at || !Number.isFinite(Date.parse(at))) return;
+  if (!url?.toLowerCase().startsWith(repoUrl(repo).toLowerCase() + '/') && url !== repoUrl(repo)) return;
+  return { id:lower(repo) + ':' + kind + ':' + key, project:projectOf(repo), repo, at, kind,
+    title:trim(title), url, ...(ref ? {ref} : {}), ...(actor ? {actor} : {}) };
+}
+
+export function itemEvents(row) {
+  if (!row.own) return [];
+  const url = itemUrl(row);
+  const e = (kind, at) => event(kind, row.repo, at, row.number, row.title, url, row.id);
+  return [e(row.kind, row.created), row.mergedAt ? e('merged', row.mergedAt) :
+    row.closed ? e('closed', row.closed) : null].filter(Boolean);
+}
+
+export function interaction(row, obj, kind) {
+  const who = obj.user?.login;
+  if (!who || (!row.own && !mine(who)) || obj.user.type === 'Bot' || /\[bot\]$/.test(who)) return;
+  const action = kind === 'review' && obj.state === 'APPROVED' ? 'approved' :
+    kind === 'review' && obj.state === 'CHANGES_REQUESTED' ? 'changes' : kind;
+  return event(action, row.repo, obj.submitted_at || obj.created_at, obj.id,
+    row.title, obj.html_url, row.id, who);
+}
+
+export function fromPublicEvent(e) {
+  const repo = e.repo?.name;
+  if (!publicRepo(repo) || !e.public || !mine(e.actor?.login)) return;
+  const p = e.payload || {}, base = repoUrl(repo);
+  const raw = p.issue || p.pull_request || p.discussion;
+  const num = raw?.number || p.number;
+  const ref = num ? itemKey(repo, num) : undefined;
+  const create = (kind, title, url = base, key = e.id) =>
+    event(kind, repo, e.created_at, key, title || repo, url, ref, user);
+  const ext = p.comment || p.review;
+  if (ext && raw && ['created','submitted'].includes(p.action)) {
+    const kind = p.review ? 'review' : p.discussion ? 'discussion' : 'comment';
+    return p.discussion ? create(kind, raw.title, ext.html_url, ext.id) :
+      interaction({repo,id:ref,title:raw.title}, {...ext, user:e.actor, created_at:e.created_at}, kind);
+  }
+  switch (e.type) {
+    case 'PushEvent': return create('push', (p.ref || '').replace(/^refs\/heads\//,''), p.head ? base + '/commit/' + p.head : base);
+    case 'CreateEvent': return create('create', p.ref || repo);
+    case 'DeleteEvent': return create('delete', p.ref);
+    case 'WatchEvent': return create('star', repo);
+    case 'ForkEvent': return create('fork', repo);
+    case 'ReleaseEvent': return create('release', p.release?.name || p.release?.tag_name,p.release?.html_url);
+    case 'DiscussionEvent': return create('discussion', raw?.title,raw?.html_url);
+    case 'CommitCommentEvent': return create('comment',p.comment?.commit_id?.slice(0,7),p.comment?.html_url,p.comment?.id);
+    case 'MemberEvent':
+    case 'PublicEvent': return create('update',repo);
+    case 'GollumEvent': return create('wiki',p.pages?.[0]?.title,p.pages?.[0]?.html_url);
+    case 'PullRequestEvent':
+    case 'IssuesEvent':
+      if (p.action === 'opened' || (p.action === 'closed' && mine(raw?.user?.login))) return;
+      if (num) return create(p.action === 'reopened' ? 'reopened' : 'update', raw?.title || '#' + num,
+        raw?.html_url || base + (p.issue ? '/issues/' : '/pull/') + num);
+  }
+}
+
+export function fromCommit(c) {
+  const repo = c.repository?.full_name;
+  if (!publicRepo(repo) || c.repository.private || !mine(c.author?.login)) return;
+  return event('commit',repo,c.commit.author.date,c.sha,c.commit.message.split('\n')[0],c.html_url);
+}
+
+export function snapshot(rows, events, syncedAt, warnings=[]) {
+  const valid = rows.filter(i => publicRepo(i.repo));
+  const all = new Map();
+  for (const e of [...events, ...valid.flatMap(itemEvents)]) {
+    if (e && publicRepo(e.repo)) all.set(e.id,e);
+  }
+  return {...config, syncedAt, warnings:[...new Set(warnings)].sort(),
+    items:valid.filter(r=>r.own).sort((a,b)=>b.created.localeCompare(a.created)||a.id.localeCompare(b.id)),
+    events:[...all.values()].sort(byDate)};
+}
