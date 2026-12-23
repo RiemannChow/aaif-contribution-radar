@@ -52,7 +52,7 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T14:25:28.496Z",
+  "syncedAt": "2026-12-23T14:30:45.240Z",
   "warnings": [],
   "items": [
     {
@@ -978,15 +978,6 @@
   ],
   "events": [
     {
-      "id": "a2aproject/a2a-js:commit:5e23fb60dbd79121f54b4ede75c0ef56c2fb0a1c",
-      "project": "a2a",
-      "repo": "a2aproject/a2a-js",
-      "at": "2026-12-23T22:19:44.000+08:00",
-      "kind": "commit",
-      "title": "fix(server): sort in-memory task pages by instant (#909)",
-      "url": "https://github.com/a2aproject/a2a-js/commit/5e23fb60dbd79121f54b4ede75c0ef56c2fb0a1c"
-    },
-    {
       "id": "a2aproject/a2a-js:closed:908-2026-12-23T14:19:46Z",
       "project": "a2a",
       "repo": "a2aproject/a2a-js",
@@ -1007,15 +998,13 @@
       "ref": "a2aproject/a2a-js#909"
     },
     {
-      "id": "a2aproject/a2a-js:update:24587737832",
+      "id": "a2aproject/a2a-js:commit:5e23fb60dbd79121f54b4ede75c0ef56c2fb0a1c",
       "project": "a2a",
       "repo": "a2aproject/a2a-js",
-      "at": "2026-12-23T14:19:45Z",
-      "kind": "update",
-      "title": "#909",
-      "url": "https://github.com/a2aproject/a2a-js/pull/909",
-      "ref": "a2aproject/a2a-js#909",
-      "actor": "RiemannChow"
+      "at": "2026-12-23T22:19:44.000+08:00",
+      "kind": "commit",
+      "title": "fix(server): sort in-memory task pages by instant (#909)",
+      "url": "https://github.com/a2aproject/a2a-js/commit/5e23fb60dbd79121f54b4ede75c0ef56c2fb0a1c"
     },
     {
       "id": "a2aproject/a2a-js:approved:6480935068",
