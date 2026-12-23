@@ -52,10 +52,8 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T13:47:29.110Z",
-  "warnings": [
-    "initial"
-  ],
+  "syncedAt": "2026-12-23T14:15:31.891Z",
+  "warnings": [],
   "items": [
     {
       "id": "a2aproject/a2a-samples#827",
@@ -73,7 +71,23 @@
       "comments": 0,
       "related": [
         825
-      ]
+      ],
+      "detail": {
+        "sha": "cf517bd8bf3785b1ae9a6968901646fd5bf235aa",
+        "additions": 169,
+        "deletions": 147,
+        "files": 2,
+        "commits": 3,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2
+        }
+      }
     },
     {
       "id": "a2aproject/a2a-samples#826",
@@ -91,7 +105,23 @@
       "comments": 0,
       "related": [
         824
-      ]
+      ],
+      "detail": {
+        "sha": "10e7ff2c13c1b3e426cb27c421d15bd3fa6a327f",
+        "additions": 182,
+        "deletions": 154,
+        "files": 2,
+        "commits": 3,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2
+        }
+      }
     },
     {
       "id": "openenv/openenv#1938",
@@ -109,7 +139,23 @@
       "comments": 0,
       "related": [
         1937
-      ]
+      ],
+      "detail": {
+        "sha": "a119f63167913b5448cad64053904d99495a2b84",
+        "additions": 60,
+        "deletions": 40,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "a2aproject/a2a-samples#825",
@@ -173,7 +219,23 @@
       "closed": null,
       "mergedAt": null,
       "comments": 1,
-      "related": []
+      "related": [],
+      "detail": {
+        "sha": "65307e636e8a7a28dcc003c9dd7d1747ab64d678",
+        "additions": 41,
+        "deletions": 9,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2
+        }
+      }
     },
     {
       "id": "opensandbox-group/opensandbox#4104",
@@ -189,7 +251,23 @@
       "closed": null,
       "mergedAt": null,
       "comments": 1,
-      "related": []
+      "related": [],
+      "detail": {
+        "sha": "9b2db26fa23c3067316385b661297511c5b08a01",
+        "additions": 26,
+        "deletions": 2,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2
+        }
+      }
     },
     {
       "id": "opensandbox-group/opensandbox#4103",
@@ -205,7 +283,23 @@
       "closed": null,
       "mergedAt": null,
       "comments": 1,
-      "related": []
+      "related": [],
+      "detail": {
+        "sha": "47b5dc4640c6787dc2dc5eab93d0e2dcb1a83c86",
+        "additions": 8,
+        "deletions": 1,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2
+        }
+      }
     },
     {
       "id": "openenv/openenv#1935",
@@ -223,7 +317,23 @@
       "comments": 0,
       "related": [
         1931
-      ]
+      ],
+      "detail": {
+        "sha": "de304ff1e7f82dc2c6a335c09f188ef075405a59",
+        "additions": 31,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "openenv/openenv#1934",
@@ -241,7 +351,23 @@
       "comments": 0,
       "related": [
         1930
-      ]
+      ],
+      "detail": {
+        "sha": "a904ad28d4ebca140d3b54cb1d1b9929318a860a",
+        "additions": 15,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "agentsmd/agents.md#276",
@@ -259,7 +385,23 @@
       "comments": 1,
       "related": [
         275
-      ]
+      ],
+      "detail": {
+        "sha": "3d881bb4934f385bb2173e6536117b68660d6903",
+        "additions": 35,
+        "deletions": 8,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 2,
+          "pending": 0,
+          "good": 0
+        }
+      }
     },
     {
       "id": "a2aproject/a2a-js#909",
@@ -277,7 +419,23 @@
       "comments": 1,
       "related": [
         908
-      ]
+      ],
+      "detail": {
+        "sha": "abf4ee4b2ec914c00942a897852c330a331bd749",
+        "additions": 47,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 19,
+          "bad": 0,
+          "pending": 0,
+          "good": 19
+        }
+      }
     },
     {
       "id": "openenv/openenv#1931",
@@ -359,7 +517,23 @@
       "comments": 1,
       "related": [
         273
-      ]
+      ],
+      "detail": {
+        "sha": "ec1eb47dc7cc8c1624e614c24fd3f3c4aaa0b2e6",
+        "additions": 36,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 2,
+          "pending": 0,
+          "good": 0
+        }
+      }
     },
     {
       "id": "openenv/openenv#1928",
@@ -377,7 +551,23 @@
       "comments": 0,
       "related": [
         1927
-      ]
+      ],
+      "detail": {
+        "sha": "465c0ce97aeca73f6befc4f9a0f8ed15a3c8cab8",
+        "additions": 22,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "a2aproject/a2a-samples#823",
@@ -395,7 +585,23 @@
       "comments": 0,
       "related": [
         808
-      ]
+      ],
+      "detail": {
+        "sha": "0d52d5f8cf25df11244d50d4dd243250e5a0b8fe",
+        "additions": 36,
+        "deletions": 2,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 1,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "a2aproject/a2a-samples#822",
@@ -413,7 +619,23 @@
       "comments": 0,
       "related": [
         427
-      ]
+      ],
+      "detail": {
+        "sha": "32ec1e34a60ac7c81730e0afda6c99b85234e50b",
+        "additions": 62,
+        "deletions": 185,
+        "files": 5,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 1,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "a2aproject/a2a-samples#821",
@@ -431,7 +653,23 @@
       "comments": 0,
       "related": [
         119
-      ]
+      ],
+      "detail": {
+        "sha": "1f72ed79f28a3a9fbdc35d0a512bf44b5ef78981",
+        "additions": 13,
+        "deletions": 11,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 1,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "a2aproject/a2a#2706",
@@ -449,7 +687,23 @@
       "comments": 0,
       "related": [
         1650
-      ]
+      ],
+      "detail": {
+        "sha": "6350e9926f47dea2a93d2bd02753e7ab36993ab3",
+        "additions": 66,
+        "deletions": 65,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 7,
+          "bad": 1,
+          "pending": 0,
+          "good": 5
+        }
+      }
     },
     {
       "id": "agentsmd/agents.md#273",
@@ -499,7 +753,23 @@
       "comments": 0,
       "related": [
         1925
-      ]
+      ],
+      "detail": {
+        "sha": "5b773b854c306a78f3e34e9e4c8f74baf9842be2",
+        "additions": 35,
+        "deletions": 5,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "openenv/openenv#1925",
@@ -533,7 +803,23 @@
       "comments": 0,
       "related": [
         1921
-      ]
+      ],
+      "detail": {
+        "sha": "49e0b749cb8f05bf374d4d994f40fc800fe0b3b8",
+        "additions": 18,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "openenv/openenv#1921",
@@ -567,7 +853,23 @@
       "comments": 0,
       "related": [
         1651
-      ]
+      ],
+      "detail": {
+        "sha": "d68bbf92ebd0da91e77b1b14b54d8474ce8b3bbc",
+        "additions": 23,
+        "deletions": 0,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 8,
+          "bad": 1,
+          "pending": 0,
+          "good": 6
+        }
+      }
     },
     {
       "id": "openenv/openenv#1915",
@@ -585,7 +887,23 @@
       "comments": 0,
       "related": [
         1914
-      ]
+      ],
+      "detail": {
+        "sha": "9524326036828118ee6b1df82ed10e62595836e2",
+        "additions": 10,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1
+        }
+      }
     },
     {
       "id": "openenv/openenv#1914",
@@ -776,6 +1094,16 @@
       "ref": "a2aproject/a2a-js#908"
     },
     {
+      "id": "a2aproject/a2a-js:fork:24576432213",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-js",
+      "at": "2026-12-23T12:52:17Z",
+      "kind": "fork",
+      "title": "a2aproject/a2a-js",
+      "url": "https://github.com/a2aproject/a2a-js",
+      "actor": "RiemannChow"
+    },
+    {
       "id": "agentsmd/agents.md:pr:274",
       "project": "agents",
       "repo": "agentsmd/agents.md",
@@ -886,6 +1214,16 @@
       "ref": "openenv/openenv#1923"
     },
     {
+      "id": "a2aproject/a2a-samples:fork:24569319052",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T11:53:58Z",
+      "kind": "fork",
+      "title": "a2aproject/a2a-samples",
+      "url": "https://github.com/a2aproject/a2a-samples",
+      "actor": "RiemannChow"
+    },
+    {
       "id": "openenv/openenv:issue:1921",
       "project": "openenv",
       "repo": "openenv/OpenEnv",
@@ -896,6 +1234,16 @@
       "ref": "openenv/openenv#1921"
     },
     {
+      "id": "agentsmd/agents.md:fork:24496756778",
+      "project": "agents",
+      "repo": "agentsmd/agents.md",
+      "at": "2026-12-23T00:30:24Z",
+      "kind": "fork",
+      "title": "agentsmd/agents.md",
+      "url": "https://github.com/agentsmd/agents.md",
+      "actor": "RiemannChow"
+    },
+    {
       "id": "a2aproject/a2a:pr:2702",
       "project": "a2a",
       "repo": "a2aproject/A2A",
@@ -904,6 +1252,16 @@
       "title": "docs: illustrate how A2A clients handle Message and Task responses",
       "url": "https://github.com/a2aproject/A2A/pull/2702",
       "ref": "a2aproject/a2a#2702"
+    },
+    {
+      "id": "a2aproject/a2a:fork:24440588021",
+      "project": "a2a",
+      "repo": "a2aproject/A2A",
+      "at": "2026-12-22T16:52:17Z",
+      "kind": "fork",
+      "title": "a2aproject/A2A",
+      "url": "https://github.com/a2aproject/A2A",
+      "actor": "RiemannChow"
     },
     {
       "id": "openenv/openenv:pr:1915",
@@ -924,6 +1282,17 @@
       "title": "FinQA grades 12% as 12 when the percent sign is wrapped in LaTeX text",
       "url": "https://github.com/openenv/OpenEnv/issues/1914",
       "ref": "openenv/openenv#1914"
+    },
+    {
+      "id": "openenv/openenv:fork:24437897778",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-22T16:32:18Z",
+      "kind": "fork",
+      "title": "openenv/OpenEnv",
+      "url": "https://github.com/openenv/OpenEnv",
+      "actor": "RiemannChow"
     }
-  ]
+  ],
+  "refreshed": "2026-12-23T14:15:31.891Z"
 }
