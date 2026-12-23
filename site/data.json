@@ -52,7 +52,7 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T14:30:45.240Z",
+  "syncedAt": "2026-12-23T15:58:13.910Z",
   "warnings": [],
   "items": [
     {
@@ -607,10 +607,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-23T12:14:52Z",
-      "updated": "2026-12-23T12:14:52Z",
+      "updated": "2026-12-23T15:56:13Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [
         808
       ],
@@ -977,6 +977,17 @@
     }
   ],
   "events": [
+    {
+      "id": "a2aproject/a2a-samples:comment:7999197831",
+      "project": "a2a",
+      "repo": "a2aproject/a2a-samples",
+      "at": "2026-12-23T15:56:13Z",
+      "kind": "comment",
+      "title": "fix(dice): check odd divisors in both Python dice agents",
+      "url": "https://github.com/a2aproject/a2a-samples/pull/823#issuecomment-7999197831",
+      "ref": "a2aproject/a2a-samples#823",
+      "actor": "Chamudu"
+    },
     {
       "id": "a2aproject/a2a-js:closed:908-2026-12-23T14:19:46Z",
       "project": "a2a",
