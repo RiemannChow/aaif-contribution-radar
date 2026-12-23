@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import {
-  config, scope, classify, itemKey, updatePull, checkState, reviewState,
+  config, scope, classify, itemKey, itemUrl, updatePull, checkState, reviewState,
   fromPublicEvent, fromCommit, interaction, snapshot, publicRepo, event
 } from './radar.mjs';
 
@@ -61,8 +61,8 @@ export async function search(type, query, get=request, start, end) {
 }
 
 export async function collect(old, get=request) {
-  const rows=new Map(old.items.map(r=>[r.id,r]));
-  const previous=new Map(old.items.map(r=>[r.id,r.updated]));
+  const previous=new Map(old.items.map(r=>[r.id,r]));
+  const rows=new Map(structuredClone(previous));
   const extra=[...old.events];
   const warnings=new Set();
   const attempt=async (label,run) => {
@@ -98,9 +98,13 @@ export async function collect(old, get=request) {
     if (budget<8) { warnings.add('budget'); break; }
     const root='/repos/'+row.repo;
     const pull=root+'/pulls/'+row.number;
-    const changed=previous.get(row.id)!==row.updated || daily || old.warnings?.length;
+    const prior=previous.get(row.id);
+    const changed=prior?.updated!==row.updated || daily || old.warnings?.length;
     const active=['open','draft'].includes(row.state);
     if (!changed && !(row.kind==='pr' && row.own && active)) continue;
+    if (prior?.state==='closed' && active && !extra.some(e=>e.kind==='reopened'&&e.ref===row.id&&e.at>prior.closed)) {
+      extra.push(event('reopened',row.repo,row.updated,row.number+'-'+row.updated,row.title,itemUrl(row),row.id));
+    }
     if (changed && row.comments) {
       const replies=await attempt('comments',()=>pages(root+'/issues/'+row.number+'/comments',null,10,get));
       if(replies) extra.push(...replies.map(c=>interaction(row,c,'comment')));
@@ -129,7 +133,15 @@ export async function collect(old, get=request) {
       const head=root+'/commits/'+pr.head.sha;
       const checks=await attempt('checks',()=>pages(head+'/check-runs','check_runs',10,get));
       const status=await attempt('status',()=>get(head+'/status'));
-      if(checks || status) row.detail.ci=checkState(checks || [],status?.statuses || []);
+      if(checks && status) {
+        const ci=checkState(checks,status.statuses || []);
+        row.detail.ci=ci;
+        const prev=prior?.detail?.ci;
+        if(prev && 'blocked' in prev && ci && prev.state!==ci.state) {
+          const at=new Date().toISOString();
+          extra.push(event('ci_'+ci.state,row.repo,at,row.number+'-'+at,row.title,itemUrl(row)+'/checks',row.id));
+        }
+      }
     }
   }
   const result=snapshot([...rows.values()],extra,new Date().toISOString(),[...warnings]);

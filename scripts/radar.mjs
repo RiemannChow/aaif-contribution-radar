@@ -48,14 +48,23 @@ export function updatePull(item, pr) {
 }
 
 export function checkState(runs, statuses) {
-  const states = runs.map(r => r.conclusion || r.status);
-  for (const s of statuses) states.push(s.state);
+  const entries=runs.map(r=>({name:trim(r.name), state:r.conclusion || r.status}));
+  for (const s of statuses) {
+    const requiresAccess=['failure','error'].includes(s.state) && /authorization required to deploy/i.test(s.description || '');
+    entries.push({name:trim(s.context),state:requiresAccess?'authorization':s.state});
+  }
+  const states=entries.map(c=>c.state);
   if (!states.length) return null;
-  const bad = states.filter(x => ['failure','error','timed_out','action_required','startup_failure'].includes(x)).length;
+  const failures=['failure','error','timed_out','startup_failure'];
+  const bad = states.filter(x => failures.includes(x)).length;
+  const blocked=states.filter(x=>x==='authorization'||x==='action_required').length;
   const pending = states.filter(x => ['pending','in_progress','queued','waiting','requested','expected'].includes(x)).length;
   const good = states.filter(x => x === 'success').length;
-  return {state:bad ? 'failure' : pending ? 'pending' : states.includes('cancelled') ? 'cancelled' : good ? 'success' : 'skipped',
-    total:states.length, bad, pending, good};
+  const state=bad?'failure':states.includes('action_required')?'action':blocked?'authorization':
+    pending?'pending':states.includes('cancelled')?'cancelled':good?'success':'skipped';
+  const problems=entries.filter(c=>[...failures,'authorization','action_required'].includes(c.state))
+    .map(c=>c.name).filter(Boolean).sort().slice(0,10);
+  return {state,total:states.length,bad,pending,good,blocked,problems};
 }
 
 export function reviewState(reviews) {
@@ -81,7 +90,7 @@ export function event(kind, repo, at, key, title, url, ref, actor) {
 export function itemEvents(row) {
   if (!row.own) return [];
   const url = itemUrl(row);
-  const e = (kind, at) => event(kind, row.repo, at, row.number, row.title, url, row.id);
+  const e = (kind, at) => event(kind, row.repo, at, kind==='closed'?row.number+'-'+at:row.number, row.title, url, row.id);
   return [e(row.kind, row.created), row.mergedAt ? e('merged', row.mergedAt) :
     row.closed ? e('closed', row.closed) : null].filter(Boolean);
 }

@@ -258,3 +258,22 @@ dialog .control{display:inline-flex;height:41px;margin-top:12px}
   .controls .control{padding-inline:7px}
   .metrics:has(button:nth-child(5)) .dot{display:none}
 }
+.wait{color:#9b5d06}
+@media(min-width:941px) and (max-width:1320px){
+  #side{padding-inline:11px}
+  #projects button{padding-inline:10px;gap:8px;font-size:13px}
+}
+@media(min-width:941px) and (max-height:825px){
+  .brand{padding-block:17px 20px}
+  nav button{height:36px}
+  .section-name{margin-top:14px;padding-top:13px}
+  #projects{gap:2px;padding-bottom:13px}
+  #projects button{height:clamp(29px,4.4vh,36px)}
+  .profile{padding-block:12px}
+}
+@media(min-width:941px) and (max-height:730px){
+  .brand{padding-block:12px}
+  nav button{height:33px}
+  .section-name{margin-block:10px 8px;padding-top:10px}
+  #projects{padding-bottom:9px}
+}

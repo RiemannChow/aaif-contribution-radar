@@ -10,7 +10,8 @@ const states={open:'进行中',merged:'已合并',closed:'已关闭',draft:'草�
 const actions={pr:'提交 PR',issue:'创建 Issue',merged:'合并 PR',closed:'关闭',reopened:'重新打开',
   changes:'要求修改',approved:'批准 PR',review:'提交审查',comment:'发表评论',commit:'提交代码',push:'推送代码',
   create:'创建引用',delete:'删除引用',star:'标星',fork:'Fork 仓库',release:'发布版本',discussion:'参与讨论',wiki:'更新 Wiki',update:'更新'};
-const ciText={failure:'检查失败',pending:'检查中',success:'检查通过',skipped:'检查跳过',cancelled:'检查取消'};
+const ciText={failure:'检查失败',pending:'检查中',success:'检查通过',skipped:'检查跳过',cancelled:'检查取消',authorization:'部署待授权',action:'检查待处理'};
+for(const [state,label] of Object.entries(ciText)) actions['ci_'+state]=label;
 const reviewText={changes:'收到修改请求',approved:'收到批准'};
 const notes={initial:'等待首次完整同步',offline:'本次同步失败，显示上次快照',involvement:'参与记录',reviews:'审查',comments:'评论',events:'公开事件',pulls:'PR 详情',checks:'自动检查',status:'提交状态',commits:'提交记录',budget:'请求额度不足'};
 const when=s=>new Date(+new Date(s)+28800000).toISOString().slice(0,16).replace('T',' ');
@@ -84,7 +85,7 @@ function render(){
 
 function needsAttention(i) {
   const d=i.detail;
-  return ['draft','open'].includes(i.state) && (d?.conflict || d?.review==='changes'||d?.ci?.state==='failure');
+  return ['draft','open'].includes(i.state) && (d?.conflict || d?.review==='changes'||['failure','authorization','action'].includes(d?.ci?.state));
 }
 function rowHTML(i){
   const feed=type==='activity';
@@ -92,11 +93,12 @@ function rowHTML(i){
   const symbol=feed?eventIcon(i):kindOf(i);
   const d=i.detail;
   const tag=d?.conflict?'存在冲突':d?.review==='changes'?'要求修改':d?.ci?ciText[d.ci.state]:'';
+  const tone=['authorization','action'].includes(d?.ci?.state)?'wait':needsAttention(i)?'bad':d?.ci?.state;
   const desc=`<span class="rowIcon ${feed?symbol:i.state}">${icon(symbol)}</span>
       <span class="copy"><strong>${esc(feed?eventName(i)+' · '+eventTitle(i):i.title)}</strong>
       <span class="meta"><span>${esc(meta)}</span><em>·</em>${stamp(feed?i.at:i.created)}
       ${!feed && i.comments?' <span class="comments">'+icon('comment')+i.comments+'</span>':''}
-      ${tag?' <span class="ci '+(needsAttention(i)?'bad':d.ci?.state)+'">'+tag+'</span>':''}</span></span>`;
+      ${tag?' <span class="ci '+tone+'">'+tag+'</span>':''}</span></span>`;
   if(feed) return link(i.url,desc+icon('external'),'row');
   return `<button class="row" data-id="${esc(i.id)}">${desc}${badge(i)}${icon('right')}</button>`;
 }
@@ -111,6 +113,13 @@ function renderList(){
   });
   const pages=Math.max(1,Math.ceil(results.length/pagesize));
   page=Math.min(pages,page);
+  const params=new URLSearchParams();
+  if(view!=='home') params.set('view',view);
+  if(view==='home'&&type==='issue')params.set('tab',type);
+  if(project)params.set('project',project);
+  if(days)params.set('days',String(days));
+  if(f)params.set('status',f);
+  history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));
   $('list').innerHTML=results.slice((page-1)*pagesize,page*pagesize).map(rowHTML).join('')||empty('当前筛选下没有记录');
   $('export').disabled=!results.length;
   $('pager').innerHTML=`<span>共 ${results.length} 条</span>
@@ -135,7 +144,8 @@ function detail(i) {
     ${refs.length?attr(i.kind==='pr'?'关联 Issue':'关联 PR',refs.join(' ')):''}
     ${d?attr('代码变更',`${d.commits} 个提交 · ${d.files} 个文件 <span class="success">+${d.additions}</span> <span class="bad">−${d.deletions}</span>`)
       +attr('审查',reviewText[d.review]||'暂无明确审查结论')
-      +attr('CI',link(url+'/checks',ci?`${ciText[ci.state]} · ${ci.good} 成功 / ${ci.bad} 失败 / ${ci.total} 共计`:'查看 GitHub 检查'))
+      +attr('CI',link(url+'/checks',ci?`${ciText[ci.state]} · 共 ${ci.total} 项`:'查看 GitHub 检查'))
+      +(ci?.problems?.length?attr('待处理检查',ci.problems.map(esc).join('<br>')):'')
       +(d.conflict?attr('合并','存在冲突'):''):''}</dl>
     <h3>相关动态</h3>${ev.map(e=>link(e.url,esc(eventName(e))+stamp(e.at,true),'log')).join('')}
     ${link(url,'在 GitHub 查看 '+icon('external'),'primary')}`);
@@ -145,7 +155,7 @@ function syncInfo(){
     ${data.warnings.length?`<p class="bad">待更新 · ${data.warnings.map(k=>esc(notes[k]||k)).join('、')}</p>`:''}
     <p>GitHub Actions 每 30 分钟计划同步一次，排队和索引可能造成延迟。此页每 5 分钟重新读取已发布的快照。</p>
     <p>统计 @${esc(data.user)} 在 AAIF 和 ${data.projects.length} 个项目组织下的公开记录。PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
-    <p>“需跟进”包含有冲突、收到修改请求或检查失败的开放 PR。CI 汇总仅反映已报告的检查。</p>
+    <p>“需跟进”包含有冲突、收到修改请求、检查失败或等待授权的开放 PR。CI 汇总仅反映已报告的检查，时间线记录观察到状态变化的时间。</p>
     ${link(repoURL+'/actions/workflows/radar.yml','查看同步任务 '+icon('external'),'primary')}
     <button id="reload" class="control">${icon('refresh')}重新读取快照</button>`);
 }
@@ -212,8 +222,22 @@ async function load(){
     if(!response.ok)throw new Error('fetch failed');
     const next=await response.json();
     if(!Array.isArray(next.items)||!Array.isArray(next.events))throw new Error('bad data');
-    data=next;
-    render();
+    if(!data) {
+      data=next;
+      const params=new URLSearchParams(location.search);
+      if(groups().some(p=>p.id===params.get('project')))project=params.get('project');
+      if(Object.hasOwn(nav,params.get('view')))view=params.get('view');
+      type=view==='home'?(params.get('tab')==='issue'?'issue':'pr'):view;
+      if([2,7,30,90].includes(+params.get('days')))days=+params.get('days');
+      $('period').value=String(days);
+      render();
+      if([...$('filter').options].some(o=>o.value===params.get('status'))){
+        $('filter').value=params.get('status');renderList();
+      }
+    }else{
+      data=next;
+      render();
+    }
   }catch(error){
     console.error(error);
     $('sync').innerHTML='读取失败';

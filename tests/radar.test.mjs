@@ -116,3 +116,39 @@ test('multiple searches never double-count a PR and optional outages preserve hi
 test('untrusted titles render as plain text',()=>{
   assert.equal(escape('<b title="a&b">'), '&lt;b title=&quot;a&amp;b&quot;&gt;');
 });
+
+test('deployment authorization and checks needing action differ from test failures',()=>{
+  const access={context:'Preview',state:'failure',description:'Authorization required to deploy.'};
+  const wait=checkState([], [access]);
+  assert.equal(wait.state,'authorization');
+  assert.equal(wait.blocked,1);
+  assert.equal(wait.bad,0);
+  assert.deepEqual(wait.problems,['Preview']);
+  assert.equal(checkState([{conclusion:'action_required'}],[]).state,'action');
+  const mixed=checkState([{name:'build',conclusion:'failure'}],[access]);
+  assert.equal(mixed.state,'failure');
+  assert.deepEqual(mixed.problems,['Preview','build']);
+});
+
+test('only actual CI state transitions add events, even if the PR update date is unchanged',async()=>{
+  const r=classify(raw);
+  updatePull(r,pull);
+  r.detail.ci=checkState([{conclusion:'failure'}],[]);
+  const data=snapshot([r],[],t);
+  data.refreshed=new Date().toISOString();
+  const mock=async path=>{
+    if(path.startsWith('/search/issues'))return {total_count:1,items:[raw]};
+    if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
+    if(path.includes('events/public'))return [];
+    if(path.endsWith('/pulls/7'))return pull;
+    if(path.includes('check-runs'))return {check_runs:[{conclusion:'success'}]};
+    if(path.endsWith('/status'))return {statuses:[]};
+    throw new Error('unexpected endpoint '+path);
+  };
+  const result=await collect(data,mock);
+  assert.equal(result.events[0].kind,'ci_success');
+  assert.equal(result.events[0].ref,r.id);
+  assert.equal(data.items[0].detail.ci.state,'failure');
+  const next=await collect(result,mock);
+  assert.deepEqual(result.events,next.events);
+});
