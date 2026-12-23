@@ -1,6 +1,46 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'modelcontextprotocol/registry#2052': [
+    'fix(validators): decode JSON Pointer tokens in schema error paths',
+    '修复元数据校验错误中的转义字段路径'
+  ],
+  'modelcontextprotocol/registry#2051': [
+    'fix(publisher): read the PyPI identifier from project metadata',
+    '从 pyproject.toml 正确读取 PyPI 包名'
+  ],
+  'theagentrouter/agent-router#3350': [
+    'test: use loopback URLs for local HTTP fixtures',
+    '避免本地测试请求误发到系统代理'
+  ],
+  'theagentrouter/agent-router#3349': [
+    'fix(translator): match the Bedrock embedding error media type exactly',
+    '准确识别 Bedrock 向量请求的 JSON 错误响应'
+  ],
+  'openresponses/openresponses#101': [
+    '[openresponses] Reject invalid compliance CLI arguments before running tests',
+    '修复合规测试参数写错后仍运行全部用例的问题'
+  ],
+  'theagentrouter/agent-router#3348': [
+    'fix(translator): apply Vertex Predict titles after task overrides',
+    '根据最终任务类型传递 Vertex 向量请求的文档标题'
+  ],
+  'agentskills/agentskills#735': [
+    'docs: keep duplicate client logos out of keyboard navigation',
+    '修复首页轮播重复聚焦并支持减少动态效果'
+  ],
+  'openresponses/openresponses#100': [
+    '[openresponses] Keep documentation links in llms.txt when a page fetch fails',
+    '页面获取失败时保留 llms.txt 中的文档链接'
+  ],
+  'openresponses/openresponses#99': [
+    '[openresponses] Reject boolean and numeric changes to dated OpenAPI releases',
+    '阻止布尔值与数字混淆导致的错误归档校验'
+  ],
+  'agentskills/agentskills#734': [
+    'docs: isolate the no-skill baseline from automatic discovery',
+    '避免无技能评测自动加载待测技能'
+  ],
   'a2aproject/a2a-samples#827': [
     'fix(cli): send push notifications through the SDK message configuration',
     '通过 SDK 消息配置发送推送通知'

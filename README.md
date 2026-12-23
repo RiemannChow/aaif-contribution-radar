@@ -2,7 +2,7 @@
 
 [打开贡献看板](https://riemannchow.github.io/aaif-contribution-radar/) · [近两天的 PR](https://riemannchow.github.io/aaif-contribution-radar/?days=2) · [需跟进的 PR](https://riemannchow.github.io/aaif-contribution-radar/?view=pr&status=attention) · [同步记录](https://github.com/RiemannChow/aaif-contribution-radar/actions/workflows/radar.yml) · [公开数据快照](site/data.json)
 
-RiemannChow 在 [AAIF](https://github.com/aaif) 的个人开源贡献记录。在「全部项目」中选择项目，或点击雷达上的项目标签。雷达展示所选时间段内 PR 数量最多的四个项目。选择「近 2 天」回看最近 48 小时，在「需跟进」中查看修改请求、冲突、待授权和失败的检查。点击记录查看详情和原始 GitHub 链接。可直接收藏当前项目、状态和日期筛选的链接。导出 CSV 包括当前筛选结果的全部页。
+RiemannChow 在 [AAIF](https://github.com/aaif) 的个人开源贡献记录。桌面端左侧的「项目贡献」列出全部项目，按当前时间范围内的 PR 数降序排列，零贡献项目也会保留。点击项目名可以筛选概览、PR、Issue 和动态，点击「全部项目」可以恢复。小屏幕上使用顶部的项目选择器。雷达展示所选时间段内 PR 数量最多的四个项目。选择「近 2 天」回看最近 48 小时，在「需跟进」中查看修改请求、冲突、待授权和失败的检查。点击记录查看详情和原始 GitHub 链接。可直接收藏当前项目、状态和日期筛选的链接。导出 CSV 包括当前筛选结果的全部页。
 
 列表中的部分记录配有中文摘要，可搜索摘要和原始标题。详情和 CSV 保留 GitHub 原文。新记录或标题发生变化时直接显示最新原文。
 
