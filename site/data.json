@@ -52,8 +52,10 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T15:58:13.910Z",
-  "warnings": [],
+  "syncedAt": "2026-12-23T16:20:25.454Z",
+  "warnings": [
+    "commits"
+  ],
   "items": [
     {
       "id": "a2aproject/a2a-samples#827",
