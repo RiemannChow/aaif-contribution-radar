@@ -1,5 +1,6 @@
 import { icon, logo, radar, escape as esc } from './graphics.js?v=sky';
 import { displayTitle } from './titles.js';
+import { projectCounts } from './projects.js';
 const $ = (id) => document.getElementById(id);
 const origin = 'https://github.com/';
 const repoURL = origin + 'RiemannChow/aaif-contribution-radar';
@@ -69,13 +70,6 @@ let data,
   results = [],
   busy = false;
 const mine = () => data.items.filter((r) => within(r.created));
-const groups = () => {
-  const all = [...data.projects];
-  if ([...data.items, ...data.events].some((r) => r.project === 'radar'))
-    all.push({ id: 'radar', name: 'AAIF' });
-  const prs = mine().filter((r) => r.kind === 'pr');
-  return all.map((p) => ({ ...p, n: prs.filter((r) => r.project === p.id).length }));
-};
 const badge = (row) =>
   chip(row.state === 'open' ? row.kind : row.state === 'draft' ? 'clock' : row.state, states[row.state]);
 const empty = (msg) => `<div class="empty">${icon('search')}${msg}</div>`;
@@ -97,21 +91,22 @@ function updateRadarToggle() {
 function renderProjects(projects) {
   const all = { id: '', name: '全部项目', n: projects.reduce((sum, p) => sum + p.n, 0) };
   const panel = $('projects');
-  const focused = panel.contains(document.activeElement);
-  panel.innerHTML = [all, ...projects.slice().sort((a, b) => b.n - a.n)]
+  const focused = panel.contains(document.activeElement) ? document.activeElement.dataset.project : null;
+  panel.innerHTML = [all, ...projects]
     .map(
       (p) =>
-        `<button data-project="${esc(p.id)}" aria-pressed="${project === p.id}">
+        `<button data-project="${esc(p.id)}" aria-pressed="${project === p.id}" aria-label="${esc(p.name)}，${p.n} 个 PR">
       ${p.id ? logo(p) : icon('home')}${esc(p.name)}<b>${p.n}</b>
     </button>`
     )
     .join('');
-  if (focused) panel.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+  if (focused != null)
+    [...panel.children].find((b) => b.dataset.project === focused)?.focus({ preventScroll: true });
 }
 
 function renderHero(rows, projects) {
   const prs = rows.filter((r) => r.kind === 'pr');
-  const active = projects.filter((p) => p.n && (!project || p.id === project)).sort((a, b) => b.n - a.n);
+  const active = projects.filter((p) => p.n && (!project || p.id === project));
   const label = project
     ? esc(projectName(project))
     : `覆盖 <b>${active.length}</b> / ${projects.length} 个项目`;
@@ -170,8 +165,9 @@ function renderLatest() {
 
 function render() {
   if (!data) return;
-  const rows = mine().filter(matchProject),
-    projects = groups(),
+  const inRange = mine(),
+    rows = inRange.filter(matchProject),
+    projects = projectCounts(data, inRange),
     overview = view === 'home';
   $('title').textContent = nav[view];
   $('nav')
@@ -494,7 +490,7 @@ async function load() {
     if (!data) {
       data = next;
       const params = new URLSearchParams(location.search);
-      if (groups().some((p) => p.id === params.get('project'))) project = params.get('project');
+      if (projectCounts(data).some((p) => p.id === params.get('project'))) project = params.get('project');
       if (Object.hasOwn(nav, params.get('view'))) view = params.get('view');
       type = view === 'home' ? (params.get('tab') === 'issue' ? 'issue' : 'pr') : view;
       if ([2, 7, 30, 90].includes(+params.get('days'))) days = +params.get('days');

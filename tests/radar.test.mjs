@@ -5,6 +5,30 @@ import { config, projectOf, classify, updatePull, reviewState, checkState, inter
 import { collect, search } from '../scripts/sync.mjs';
 import {displayTitle} from '../site/titles.js';
 import { escape, radar } from '../site/graphics.js';
+import { projectCounts } from '../site/projects.js';
+
+test('project filters include zero counts and rank only PRs in the selected period',()=>{
+  const projects = [{id:'goose'}, {id:'skills'}, {id:'mcp'}];
+  const items = [
+    {kind:'pr', project:'skills', state:'closed'},
+    {kind:'issue', project:'goose'},
+    {kind:'pr', project:'mcp', state:'merged'},
+    {kind:'pr', project:'mcp', state:'open'}
+  ];
+  const data = {projects, items, events:[]};
+  const counts = rows => projectCounts(data,rows).map(p=>[p.id,p.n]);
+  assert.deepEqual(counts(), [['mcp',2],['skills',1],['goose',0]]);
+  assert.deepEqual(counts(items.slice(0,3)), [['skills',1],['mcp',1],['goose',0]]);
+  assert.deepEqual(counts([]), [['goose',0],['skills',0],['mcp',0]]);
+  assert.deepEqual(projects, [{id:'goose'}, {id:'skills'}, {id:'mcp'}]);
+});
+
+test('foundation activity remains selectable without counting events as PRs',()=>{
+  const data = {projects:config.projects, items:[], events:[{project:'radar'}]};
+  const groups = projectCounts(data);
+  assert.equal(groups.length, config.projects.length+1);
+  assert.deepEqual(groups.at(-1), {id:'radar',name:'AAIF',n:0});
+});
 
 test('each radar echo coincides with the sweep crossing its stationary label',()=>{
   const projects=Array.from({length:5},(_,i)=>({id:'p'+i,name:'Project '+i,n:10-i}));
