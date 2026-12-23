@@ -1572,3 +1572,115 @@ dialog .badge {
     padding-inline: 4px;
   }
 }
+.layout main {
+  min-width: 0;
+}
+.projects {
+  display: none;
+}
+@media (min-width: 1081px) {
+  .bound {
+    width: 94%;
+    max-width: 1580px;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: clamp(198px, 15vw, 228px) minmax(0, 1fr);
+    gap: var(--gap);
+    align-items: start;
+  }
+  .projects {
+    display: block;
+    position: sticky;
+    top: 18px;
+    margin-top: 98px;
+    padding: 12px;
+    max-height: calc(100vh - 36px);
+    overflow: auto;
+  }
+  .projecthead,
+  .projects button {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 11px;
+  }
+  .projecthead {
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 12px;
+    height: 44px;
+    margin-bottom: 8px;
+  }
+  .projecthead h2 {
+    color: var(--ink);
+    font-size: 16px;
+  }
+  .projects button {
+    width: 100%;
+    border-radius: 10px;
+    height: 43px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #455574;
+    white-space: nowrap;
+  }
+  .projects button:first-child {
+    margin-bottom: 6px;
+  }
+  .projects button b {
+    margin-left: auto;
+    color: var(--muted);
+    font-weight: 550;
+  }
+  .projects img,
+  .projects svg {
+    width: 19px;
+    height: 19px;
+    object-fit: contain;
+  }
+  .projects button:hover {
+    background: var(--shade);
+  }
+  .projects button[aria-pressed='true'] {
+    background: #eaf2ff;
+    color: var(--accent);
+  }
+  .projects button[aria-pressed='true'] b {
+    color: inherit;
+  }
+  .controls .projectsel {
+    display: none;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1350px) {
+  .layout {
+    --gap: 16px;
+  }
+  .dashboard {
+    grid-template-columns: minmax(0, 1fr) 286px;
+  }
+  .records .panelhead {
+    flex-wrap: wrap;
+    padding: 14px 16px;
+    gap: 10px;
+  }
+  .readout {
+    padding-left: 22px;
+  }
+  .metric {
+    padding-left: 12px;
+  }
+  .map-tag {
+    font-size: 12px;
+    padding: 7px;
+    gap: 4px;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1530px) {
+  .map-tag {
+    font-size: 12px;
+    padding: 8px;
+    gap: 4px;
+  }
+}

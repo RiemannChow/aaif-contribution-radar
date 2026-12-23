@@ -94,6 +94,21 @@ function updateRadarToggle() {
   toggle.innerHTML = icon(paused ? 'play' : 'pause');
 }
 
+function renderProjects(projects) {
+  const all = { id: '', name: '全部项目', n: projects.reduce((sum, p) => sum + p.n, 0) };
+  const panel = $('projects');
+  const focused = panel.contains(document.activeElement);
+  panel.innerHTML = [all, ...projects.slice().sort((a, b) => b.n - a.n)]
+    .map(
+      (p) =>
+        `<button data-project="${esc(p.id)}" aria-pressed="${project === p.id}">
+      ${p.id ? logo(p) : icon('home')}${esc(p.name)}<b>${p.n}</b>
+    </button>`
+    )
+    .join('');
+  if (focused) panel.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+}
+
 function renderHero(rows, projects) {
   const prs = rows.filter((r) => r.kind === 'pr');
   const active = projects.filter((p) => p.n && (!project || p.id === project)).sort((a, b) => b.n - a.n);
@@ -166,6 +181,7 @@ function render() {
       b.classList.toggle('chosen', selected);
       b.setAttribute('aria-pressed', String(selected));
     });
+  renderProjects(projects);
   $('project').innerHTML =
     '<option value="">全部项目</option>' +
     projects.map((p) => `<option value="${esc(p.id)}">${esc(p.name)} · ${p.n}</option>`).join('');
@@ -402,8 +418,8 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b) return;
   if (b.id === 'refresh') return load();
-  if (b.hasAttribute('data-reset-project')) {
-    project = '';
+  if (b.hasAttribute('data-reset-project') || b.hasAttribute('data-project')) {
+    project = b.dataset.project || '';
     page = 1;
     render();
     return;

@@ -11,8 +11,8 @@
     <title>AAIF Radar · RiemannChow 贡献看板</title>
     <link rel="icon" href="assets/AAIF_Symbol_Black.svg" />
     <link rel="icon" href="assets/AAIF_Symbol_White.svg" media="(prefers-color-scheme: dark)" />
-    <link rel="stylesheet" href="style.css?v=sky" />
-    <script type="module" src="app.js?v=sky"></script>
+    <link rel="stylesheet" href="style.css?v=sky-projects" />
+    <script type="module" src="app.js?v=sky-projects"></script>
   </head>
   <body>
     <a class="skip" href="#records">跳至贡献记录</a>
@@ -50,68 +50,83 @@
         </a>
       </div>
     </div>
-    <main class="bound">
-      <header>
-        <h1 id="title">贡献概览</h1>
-        <div class="spacer"></div>
-        <div class="controls">
-          <label class="ctrl projectsel"
-            ><i data-icon="box"></i>
-            <select aria-label="筛选项目" id="project">
-              <option value="">全部项目</option></select
-            ><i data-icon="down"></i>
-          </label>
-          <label class="ctrl"
-            ><i data-icon="calendar"></i>
-            <select aria-label="时间范围" id="period">
-              <option value="0">全部时间</option>
-              <option value="2">近 2 天</option>
-              <option value="7">近 7 天</option>
-              <option value="30">近 30 天</option>
-              <option value="90">近 90 天</option></select
-            ><i data-icon="down"></i>
-          </label>
-          <button id="export" class="ctrl export" title="导出当前结果为 CSV" aria-label="导出 CSV" disabled>
-            <i data-icon="download"></i><span>导出</span>
-          </button>
+    <div class="layout bound">
+      <aside class="projects card" aria-label="项目贡献">
+        <div class="projecthead">
+          <h2>项目贡献</h2>
+          <span>PR 数</span>
         </div>
-      </header>
-      <div id="notice" role="status"></div>
-      <div class="dashboard" id="workspace">
-        <section class="sky card" id="hero" aria-label="贡献统计" hidden></section>
-        <article class="records card" id="records" tabindex="-1" aria-label="贡献记录">
-          <div class="panelhead">
-            <h2 id="section-title">贡献记录</h2>
-            <div id="tabs" class="tabs"></div>
-            <label class="finder"
-              ><i data-icon="search"></i
-              ><input
-                id="search"
-                type="search"
-                placeholder="搜索标题或编号"
-                aria-label="搜索标题、仓库或编号"
-            /></label>
-            <label class="ctrl" id="refine"
-              ><select aria-label="筛选状态或动态类型" id="filter"></select
-              ><i data-icon="down"></i
-            ></label>
+        <div id="projects"></div>
+      </aside>
+      <main>
+        <header>
+          <h1 id="title">贡献概览</h1>
+          <div class="spacer"></div>
+          <div class="controls">
+            <label class="ctrl projectsel"
+              ><i data-icon="box"></i>
+              <select aria-label="筛选项目" id="project">
+                <option value="">全部项目</option></select
+              ><i data-icon="down"></i>
+            </label>
+            <label class="ctrl"
+              ><i data-icon="calendar"></i>
+              <select aria-label="时间范围" id="period">
+                <option value="0">全部时间</option>
+                <option value="2">近 2 天</option>
+                <option value="7">近 7 天</option>
+                <option value="30">近 30 天</option>
+                <option value="90">近 90 天</option></select
+              ><i data-icon="down"></i>
+            </label>
+            <button
+              id="export"
+              class="ctrl export"
+              title="导出当前结果为 CSV"
+              aria-label="导出 CSV"
+              disabled
+            >
+              <i data-icon="download"></i><span>导出</span>
+            </button>
           </div>
-          <div id="list" aria-live="polite"><div class="empty">正在载入贡献记录…</div></div>
-          <div id="pager"></div>
-        </article>
-        <section class="feed card" id="latest" aria-label="最近动态" hidden></section>
-      </div>
-      <footer>
-        <a href="https://github.com/RiemannChow/aaif-contribution-radar" target="_blank" rel="noopener"
-          ><i data-icon="code"></i>看板源码</a
-        >
-        <span>个人贡献看板 · GitHub 公开数据 · 北京时间</span>
-        <a class="attribution" href="https://aaif.io/brand" target="_blank" rel="noopener"
-          >AAIF 及其标志为 Linux Foundation 的注册商标</a
-        >
-      </footer>
-      <noscript>此看板需要 JavaScript。你也可以<a href="data.json">查看贡献数据</a>。</noscript>
-    </main>
+        </header>
+        <div id="notice" role="status"></div>
+        <div class="dashboard" id="workspace">
+          <section class="sky card" id="hero" aria-label="贡献统计" hidden></section>
+          <article class="records card" id="records" tabindex="-1" aria-label="贡献记录">
+            <div class="panelhead">
+              <h2 id="section-title">贡献记录</h2>
+              <div id="tabs" class="tabs"></div>
+              <label class="finder"
+                ><i data-icon="search"></i
+                ><input
+                  id="search"
+                  type="search"
+                  placeholder="搜索标题或编号"
+                  aria-label="搜索标题、仓库或编号"
+              /></label>
+              <label class="ctrl" id="refine"
+                ><select aria-label="筛选状态或动态类型" id="filter"></select
+                ><i data-icon="down"></i
+              ></label>
+            </div>
+            <div id="list" aria-live="polite"><div class="empty">正在载入贡献记录…</div></div>
+            <div id="pager"></div>
+          </article>
+          <section class="feed card" id="latest" aria-label="最近动态" hidden></section>
+        </div>
+        <footer>
+          <a href="https://github.com/RiemannChow/aaif-contribution-radar" target="_blank" rel="noopener"
+            ><i data-icon="code"></i>看板源码</a
+          >
+          <span>个人贡献看板 · GitHub 公开数据 · 北京时间</span>
+          <a class="attribution" href="https://aaif.io/brand" target="_blank" rel="noopener"
+            >AAIF 及其标志为 Linux Foundation 的注册商标</a
+          >
+        </footer>
+        <noscript>此看板需要 JavaScript。你也可以<a href="data.json">查看贡献数据</a>。</noscript>
+      </main>
+    </div>
     <dialog id="modal" aria-labelledby="modalTitle">
       <form method="dialog">
         <button aria-label="关闭" class="close"><i data-icon="x"></i></button>
