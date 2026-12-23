@@ -152,3 +152,13 @@ test('only actual CI state transitions add events, even if the PR update date is
   const next=await collect(result,mock);
   assert.deepEqual(result.events,next.events);
 });
+
+test('sort offset commit times by instant and avoid a duplicate update on merge',()=>{
+  const merged=classify({...raw,state:'closed',closed_at:later,pull_request:{merged_at:later}});
+  const update=fromPublicEvent({actor:user,created_at:later,id:'close',repo:{name:repo},type:'PullRequestEvent',
+    public:true,payload:{action:'closed',number:7}});
+  const commit=fromCommit({author:user,repository:{full_name:repo},sha:'abc',html_url:url,
+    commit:{author:{date:'2026-01-02T07:59:59+08:00'},message:'change'}});
+  const result=snapshot([merged],[update,commit],later);
+  assert.deepEqual(result.events.map(e=>e.kind),['merged','commit','pr']);
+});

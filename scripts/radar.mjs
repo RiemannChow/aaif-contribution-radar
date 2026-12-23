@@ -8,7 +8,7 @@ orgs.set('aaif','radar');
 export const scope = [...orgs.keys()].map(o => 'org:' + o).join(' ');
 export const mine = login => lower(login) === lower(user);
 export const projectOf = repo => orgs.get(lower(repo?.split('/')[0]));
-export const byDate = (a, b) => b.at.localeCompare(a.at) || a.id.localeCompare(b.id);
+export const byDate = (a, b) => Date.parse(b.at)-Date.parse(a.at) || a.id.localeCompare(b.id);
 export const itemKey = (repo, n) => lower(repo) + '#' + n;
 export const publicRepo = repo => /^[\w.-]+\/[\w.-]+$/.test(repo) && !!projectOf(repo);
 const trim = s => String(s || '').replace(/\s+/g,' ').trim().slice(0, 280);
@@ -29,7 +29,7 @@ export function classify(raw, previous) {
     comments:raw.comments || 0, related:[...new Set(localLinks.map(m => +m[1]))]
   };
   // A search index may lag behind a more recent pull request response.
-  if (previous && previous.updated > item.updated) return structuredClone(previous);
+  if (previous && Date.parse(previous.updated) > Date.parse(item.updated)) return structuredClone(previous);
   if (pr && previous?.detail) item.detail = previous.detail;
   return item;
 }
@@ -148,10 +148,15 @@ export function fromCommit(c) {
 export function snapshot(rows, events, syncedAt, warnings=[]) {
   const valid = rows.filter(i => publicRepo(i.repo));
   const all = new Map();
-  for (const e of [...events, ...valid.flatMap(itemEvents)]) {
-    if (e && publicRepo(e.repo)) all.set(e.id,e);
+  const lifecycle=valid.flatMap(itemEvents);
+  // The public feed may provide a second, title-less PR update for a merge.
+  const changes=new Set(lifecycle.map(e=>e.ref+'@'+Date.parse(e.at)));
+  for (const e of [...events, ...lifecycle]) {
+    if (!e || !publicRepo(e.repo)) continue;
+    if (e.kind==='update' && changes.has(e.ref+'@'+Date.parse(e.at))) continue;
+    all.set(e.id,e);
   }
   return {...config, syncedAt, warnings:[...new Set(warnings)].sort(),
-    items:valid.filter(r=>r.own).sort((a,b)=>b.created.localeCompare(a.created)||a.id.localeCompare(b.id)),
+    items:valid.filter(r=>r.own).sort((a,b)=>Date.parse(b.created)-Date.parse(a.created)||a.id.localeCompare(b.id)),
     events:[...all.values()].sort(byDate)};
 }

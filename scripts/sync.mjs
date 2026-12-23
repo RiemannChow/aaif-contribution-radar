@@ -93,7 +93,7 @@ export async function collect(old, get=request) {
 
   // Review and comment history is fetched on change. Recheck all active PRs for CI changes.
   const daily=!old.refreshed || Date.now()-Date.parse(old.refreshed)>86400000;
-  const candidates=[...rows.values()].sort((a,b)=>b.updated.localeCompare(a.updated));
+  const candidates=[...rows.values()].sort((a,b)=>Date.parse(b.updated)-Date.parse(a.updated));
   for (const row of candidates) {
     if (budget<8) { warnings.add('budget'); break; }
     const root='/repos/'+row.repo;
