@@ -52,11 +52,357 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T16:20:25.454Z",
-  "warnings": [
-    "commits"
-  ],
+  "syncedAt": "2026-12-23T18:27:29.870Z",
+  "warnings": [],
   "items": [
+    {
+      "id": "modelcontextprotocol/registry#2052",
+      "repo": "modelcontextprotocol/registry",
+      "number": 2052,
+      "project": "mcp",
+      "kind": "pr",
+      "title": "fix(validators): decode JSON Pointer tokens in schema error paths",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T18:22:41Z",
+      "updated": "2026-12-23T18:22:41Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "a12d678077cd313af4265fe26df28b3faa69f32e",
+        "additions": 20,
+        "deletions": 44,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 1,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "modelcontextprotocol/registry#2051",
+      "repo": "modelcontextprotocol/registry",
+      "number": 2051,
+      "project": "mcp",
+      "kind": "pr",
+      "title": "fix(publisher): read the PyPI identifier from project metadata",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T18:20:06Z",
+      "updated": "2026-12-23T18:20:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "2e305cd777d3c469408c30fb5808201497286acd",
+        "additions": 41,
+        "deletions": 12,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 1,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "theagentrouter/agent-router#3350",
+      "repo": "theagentrouter/agent-router",
+      "number": 3350,
+      "project": "router",
+      "kind": "pr",
+      "title": "test: use loopback URLs for local HTTP fixtures",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T18:08:45Z",
+      "updated": "2026-12-23T18:10:37Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "4976162cd6da6d104e9a7e3a60a574a044da9040",
+        "additions": 5,
+        "deletions": 4,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "openresponses/openresponses#101",
+      "repo": "openresponses/openresponses",
+      "number": 101,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Reject invalid compliance CLI arguments before running tests",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T18:06:11Z",
+      "updated": "2026-12-23T18:06:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "0e1329c846658e61ad6c50719d7f7bb610a920c5",
+        "additions": 50,
+        "deletions": 7,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "theagentrouter/agent-router#3349",
+      "repo": "theagentrouter/agent-router",
+      "number": 3349,
+      "project": "router",
+      "kind": "pr",
+      "title": "fix(translator): match the Bedrock embedding error media type exactly",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T18:00:09Z",
+      "updated": "2026-12-23T18:01:30Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "647ba06ac9c33e12e79e2520a445269839a4819e",
+        "additions": 35,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "openresponses/openresponses#100",
+      "repo": "openresponses/openresponses",
+      "number": 100,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Keep documentation links in llms.txt when a page fetch fails",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T17:40:43Z",
+      "updated": "2026-12-23T17:40:48Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "054c76a02b100feaa5ddb5be02f6561dc25795e8",
+        "additions": 39,
+        "deletions": 21,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "agentskills/agentskills#735",
+      "repo": "agentskills/agentskills",
+      "number": 735,
+      "project": "skills",
+      "kind": "pr",
+      "title": "docs: keep duplicate client logos out of keyboard navigation",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T17:38:39Z",
+      "updated": "2026-12-23T17:38:45Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "5998f9e5f594b6377e83f4064d9192525dddb220",
+        "additions": 16,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "skipped",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "theagentrouter/agent-router#3348",
+      "repo": "theagentrouter/agent-router",
+      "number": 3348,
+      "project": "router",
+      "kind": "pr",
+      "title": "fix(translator): apply Vertex Predict titles after task overrides",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T17:33:50Z",
+      "updated": "2026-12-23T17:35:28Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "ae5f5bf654aa8c82149c3d3222c7c04d6eccec4d",
+        "additions": 49,
+        "deletions": 30,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "openresponses/openresponses#99",
+      "repo": "openresponses/openresponses",
+      "number": 99,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Reject boolean and numeric changes to dated OpenAPI releases",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T17:31:48Z",
+      "updated": "2026-12-23T17:31:52Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "ee54f96a573b0e16d765128eb6ec1776d8a52743",
+        "additions": 24,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "agentskills/agentskills#734",
+      "repo": "agentskills/agentskills",
+      "number": 734,
+      "project": "skills",
+      "kind": "pr",
+      "title": "docs: isolate the no-skill baseline from automatic discovery",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-23T17:24:21Z",
+      "updated": "2026-12-23T17:24:27Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        732
+      ],
+      "detail": {
+        "sha": "370a8784efc354bdbb3a75e267b99dc7d811641c",
+        "additions": 2,
+        "deletions": 0,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "skipped",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "a2aproject/a2a-samples#827",
       "repo": "a2aproject/a2a-samples",
@@ -223,7 +569,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-23T13:11:16Z",
-      "updated": "2026-12-23T13:14:56Z",
+      "updated": "2026-12-23T18:11:57Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -979,6 +1325,167 @@
     }
   ],
   "events": [
+    {
+      "id": "modelcontextprotocol/registry:pr:2052",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-23T18:22:41Z",
+      "kind": "pr",
+      "title": "fix(validators): decode JSON Pointer tokens in schema error paths",
+      "url": "https://github.com/modelcontextprotocol/registry/pull/2052",
+      "ref": "modelcontextprotocol/registry#2052"
+    },
+    {
+      "id": "modelcontextprotocol/registry:pr:2051",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-23T18:20:06Z",
+      "kind": "pr",
+      "title": "fix(publisher): read the PyPI identifier from project metadata",
+      "url": "https://github.com/modelcontextprotocol/registry/pull/2051",
+      "ref": "modelcontextprotocol/registry#2051"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:review:6484554774",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-23T18:11:56Z",
+      "kind": "review",
+      "title": "fix(cli): read multiline metrics events in sandbox watch",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4105#pullrequestreview-6484554774",
+      "ref": "opensandbox-group/opensandbox#4105",
+      "actor": "noxlys"
+    },
+    {
+      "id": "theagentrouter/agent-router:pr:3350",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2026-12-23T18:08:45Z",
+      "kind": "pr",
+      "title": "test: use loopback URLs for local HTTP fixtures",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3350",
+      "ref": "theagentrouter/agent-router#3350"
+    },
+    {
+      "id": "openresponses/openresponses:pr:101",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-23T18:06:11Z",
+      "kind": "pr",
+      "title": "[openresponses] Reject invalid compliance CLI arguments before running tests",
+      "url": "https://github.com/openresponses/openresponses/pull/101",
+      "ref": "openresponses/openresponses#101"
+    },
+    {
+      "id": "theagentrouter/agent-router:pr:3349",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2026-12-23T18:00:09Z",
+      "kind": "pr",
+      "title": "fix(translator): match the Bedrock embedding error media type exactly",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3349",
+      "ref": "theagentrouter/agent-router#3349"
+    },
+    {
+      "id": "modelcontextprotocol/registry:fork:24616368599",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-23T17:55:05Z",
+      "kind": "fork",
+      "title": "modelcontextprotocol/registry",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "openresponses/openresponses:pr:100",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-23T17:40:43Z",
+      "kind": "pr",
+      "title": "[openresponses] Keep documentation links in llms.txt when a page fetch fails",
+      "url": "https://github.com/openresponses/openresponses/pull/100",
+      "ref": "openresponses/openresponses#100"
+    },
+    {
+      "id": "agentskills/agentskills:pr:735",
+      "project": "skills",
+      "repo": "agentskills/agentskills",
+      "at": "2026-12-23T17:38:39Z",
+      "kind": "pr",
+      "title": "docs: keep duplicate client logos out of keyboard navigation",
+      "url": "https://github.com/agentskills/agentskills/pull/735",
+      "ref": "agentskills/agentskills#735"
+    },
+    {
+      "id": "theagentrouter/agent-router:pr:3348",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2026-12-23T17:33:50Z",
+      "kind": "pr",
+      "title": "fix(translator): apply Vertex Predict titles after task overrides",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3348",
+      "ref": "theagentrouter/agent-router#3348"
+    },
+    {
+      "id": "openresponses/openresponses:pr:99",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-23T17:31:48Z",
+      "kind": "pr",
+      "title": "[openresponses] Reject boolean and numeric changes to dated OpenAPI releases",
+      "url": "https://github.com/openresponses/openresponses/pull/99",
+      "ref": "openresponses/openresponses#99"
+    },
+    {
+      "id": "agentskills/agentskills:pr:734",
+      "project": "skills",
+      "repo": "agentskills/agentskills",
+      "at": "2026-12-23T17:24:21Z",
+      "kind": "pr",
+      "title": "docs: isolate the no-skill baseline from automatic discovery",
+      "url": "https://github.com/agentskills/agentskills/pull/734",
+      "ref": "agentskills/agentskills#734"
+    },
+    {
+      "id": "theagentrouter/agent-router:fork:24610615247",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2026-12-23T17:10:37Z",
+      "kind": "fork",
+      "title": "theagentrouter/agent-router",
+      "url": "https://github.com/theagentrouter/agent-router",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "modelcontextprotocol/typescript-sdk:fork:24610257892",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "at": "2026-12-23T17:07:55Z",
+      "kind": "fork",
+      "title": "modelcontextprotocol/typescript-sdk",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "openresponses/openresponses:fork:24609634941",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-23T17:03:15Z",
+      "kind": "fork",
+      "title": "openresponses/openresponses",
+      "url": "https://github.com/openresponses/openresponses",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentskills/agentskills:fork:24609218862",
+      "project": "skills",
+      "repo": "agentskills/agentskills",
+      "at": "2026-12-23T17:00:05Z",
+      "kind": "fork",
+      "title": "agentskills/agentskills",
+      "url": "https://github.com/agentskills/agentskills",
+      "actor": "RiemannChow"
+    },
     {
       "id": "a2aproject/a2a-samples:comment:7999197831",
       "project": "a2a",
