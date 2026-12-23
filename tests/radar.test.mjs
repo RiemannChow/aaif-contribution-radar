@@ -3,7 +3,22 @@ import assert from 'node:assert/strict';
 import { config, projectOf, classify, updatePull, reviewState, checkState, interaction,
   fromCommit, fromPublicEvent, itemEvents, snapshot } from '../scripts/radar.mjs';
 import { collect, search } from '../scripts/sync.mjs';
-import { escape } from '../site/graphics.js';
+import { escape, radar } from '../site/graphics.js';
+
+test('each radar echo coincides with the sweep crossing its stationary label',()=>{
+  const projects=Array.from({length:5},(_,i)=>({name:'Project '+i,n:10-i}));
+  const svg=radar(projects);
+  const start=Number(svg.match(/rotate\(([-\d.]+)\)">\s*<g class="radar-sweep"/)[1]);
+  const points=[...svg.matchAll(/translate\(([-\d]+) ([-\d]+)\)" style="--phase:([-\d.]+)"/g)];
+  assert.equal(points.length,4);
+  for (const [,x,y,phase] of points) {
+    const theta=(start+360*(1+Number(phase)))*Math.PI/180;
+    assert.ok(Math.abs(Math.cos(theta)*Math.hypot(x,y)-x)<.001);
+    assert.ok(Math.abs(Math.sin(theta)*Math.hypot(x,y)-y)<.001);
+  }
+  assert.equal((radar(projects.slice(0,1)).match(/class="radar-echo"/g)||[]).length,1);
+  assert.doesNotMatch(radar([]),/class="radar-echo"/);
+});
 
 const repo='a2aproject/a2a-js', url='https://github.com/'+repo+'/pull/7';
 const t='2026-01-01T00:00:00Z', later='2026-01-02T00:00:00Z';

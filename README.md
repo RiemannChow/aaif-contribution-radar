@@ -30,4 +30,4 @@ python3 -m http.server 8000 --directory site --bind 127.0.0.1
 
 ## 授权与来源
 
-本项目为个人看板，与 AAIF 官方无隶属关系。代码采用 [MIT](LICENSE) 许可。项目标识用于识别相应项目，来源为 [AAIF 项目目录](https://aaif.io/projects) 和 [OpenEnv](https://github.com/openenv/OpenEnv/blob/main/docs/pages/favicon.svg)，权利归各自所有者。Instrument Sans 字体附带 [OFL 许可](site/assets/InstrumentSans-OFL.txt)。
+本项目为个人看板，与 AAIF 官方无隶属关系。代码采用 [MIT](LICENSE) 许可。侧栏及浏览器标签页使用 [AAIF 官方品牌包](https://aaif.io/brand) 中的原版黑白标志。AAIF 及其标志为 Linux Foundation 的注册商标。项目标识用于识别相应项目，来源为 [AAIF 项目目录](https://aaif.io/projects) 和 [OpenEnv](https://github.com/openenv/OpenEnv/blob/main/docs/pages/favicon.svg)，权利归各自所有者。Instrument Sans 字体附带 [OFL 许可](site/assets/InstrumentSans-OFL.txt)。

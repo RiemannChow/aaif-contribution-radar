@@ -35,6 +35,14 @@ const eventRef=e=>e.ref?' #'+e.ref.split('#').at(-1):'';
 const eventName=e=> (e.actor && e.actor!==data.user ? '@'+e.actor+' ' : '')+(actions[e.kind]||'更新');
 const eventIcon=e=> ['review','changes','discussion'].includes(e.kind)?'comment':e.kind;
 
+function updateRadarToggle(){
+  const paused=$('hero').classList.contains('paused');
+  const toggle=$('radar-toggle');
+  toggle.title=paused?'继续雷达扫描':'暂停雷达扫描';
+  toggle.setAttribute('aria-label',toggle.title);
+  toggle.innerHTML=icon(paused?'play':'pause');
+}
+
 function renderHero(rows,projects){
   const prs=rows.filter(r=>r.kind==='pr');
   const count=key=>key==='issue'?rows.length-prs.length:prs.filter(r=>r.state===key).length;
@@ -46,7 +54,9 @@ function renderHero(rows,projects){
       <div class="total"><strong>${prs.length}</strong><span>${esc(scope)}</span></div>
       <div class="metrics">${metrics.map(key=>button('metric',key,
         `<span class="label"><b class="dot ${key}"></b>${states[key]||'Issues'}</span><strong>${count(key)}</strong>`)).join('')}</div>
-    </div>${radar(active)}`;
+    </div>${radar(active)}
+    <button id="radar-toggle" class="radar-toggle" type="button"></button>`;
+  updateRadarToggle();
 }
 function render(){
   if(!data) return;
@@ -191,6 +201,10 @@ document.addEventListener('click',e=>{
   if(!data)return;
   if(b.id==='export')return download();
   if(b.id==='sync')return syncInfo();
+  if(b.id==='radar-toggle'){
+    $('hero').classList.toggle('paused');
+    return updateRadarToggle();
+  }
   const d=b.dataset;
   if(d.id)return detail(data.items.find(i=>i.id===d.id));
   if(d.page){page+=Number(d.page);renderList();$('records').scrollIntoView({block:'start'});return}
