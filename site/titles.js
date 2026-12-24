@@ -1,6 +1,42 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'openresponses/openresponses#103': [
+    '[openresponses] Report SSE event names that disagree with the payload type',
+    '检测 SSE 事件名与正文类型不一致的问题'
+  ],
+  'aaif-goose/vscode-goose#89': [
+    'fix: keep the active Goose chat local to its VS Code workspace',
+    '按 VS Code 工作区保存当前 Goose 会话，避免跨窗口串线'
+  ],
+  'openenv/openenv#1944': [
+    'fix(envs): use environment build contexts in five Docker workflows',
+    '修正 5 个环境的 Docker 构建目录'
+  ],
+  'theagentrouter/agent-router#3357': [
+    'fix(translator): preserve Mistral context truncation in Messages and Responses',
+    '修复 Mistral 上下文截断被标为正常完成的问题'
+  ],
+  'openresponses/openresponses#102': [
+    '[openresponses] Preserve HTTP error bodies when streaming cannot start',
+    '在流式响应开始前保留服务端返回的 HTTP 错误详情'
+  ],
+  'modelcontextprotocol/registry#2055': [
+    'fix(publisher): normalize GitHub SSH and shorthand package repositories',
+    '支持从 npm 包的 SSH 地址和简写中识别 GitHub 仓库'
+  ],
+  'modelcontextprotocol/registry#2054': [
+    'fix(publisher): reject ambiguous validate arguments before reading a file',
+    '校验发布工具参数，避免误读其他文件'
+  ],
+  'aaif-goose/vscode-goose#88': [
+    'fix(context): exclude unselected lines from editor attachments',
+    '修复在编辑器中附加选区时多带下一行的问题'
+  ],
+  'aaif-goose/vscode-goose#87': [
+    'fix(acp): preserve UTF-8 across stdout chunk boundaries',
+    '修复 Goose 分段读取消息时出现的中文和表情乱码'
+  ],
   'modelcontextprotocol/registry#2052': [
     'fix(validators): decode JSON Pointer tokens in schema error paths',
     '修复元数据校验错误中的转义字段路径'
