@@ -3,11 +3,27 @@ import { readFile } from 'node:fs/promises';
 export const config = JSON.parse(await readFile(new URL('../projects.json', import.meta.url)));
 const { user, projects } = config;
 const lower = s => s?.toLowerCase();
-const orgs = new Map(projects.map(p => [lower(p.repo.split('/')[0]), p.id]));
-orgs.set('aaif','radar');
-export const scope = [...orgs.keys()].map(o => 'org:' + o).join(' ');
+// Dedicated organizations include their SDKs and companion repositories. A
+// shared owner such as apache must never become a catch-all project.
+const orgs = new Map(), repositories = new Map();
+const batches = new Map();
+for (const p of projects) {
+  const exact = p.scope === 'repo';
+  const key = lower(exact ? p.repo : p.repo.split('/')[0]);
+  const lookup = exact ? repositories : orgs;
+  if (lookup.has(key)) throw new Error('Duplicate project scope: ' + key);
+  lookup.set(key, p.id);
+  // Keep repo: and org: queries separate. GitHub applies different qualifiers
+  // together, which would exclude the independent project in the Apache + list.
+  const batch = p.independent ? p.id : p.group;
+  if (!batches.has(batch)) batches.set(batch, []);
+  batches.get(batch).push((exact ? 'repo:' : 'org:') + key);
+}
+orgs.set('aaif', 'radar');
+batches.get('aaif').push('org:aaif');
+export const scopes = [...batches].map(([id, terms]) => ({id, query:terms.join(' ')}));
 export const mine = login => lower(login) === lower(user);
-export const projectOf = repo => orgs.get(lower(repo?.split('/')[0]));
+export const projectOf = repo => repositories.get(lower(repo)) ?? orgs.get(lower(repo?.split('/')[0]));
 export const byDate = (a, b) => Date.parse(b.at)-Date.parse(a.at) || a.id.localeCompare(b.id);
 export const itemKey = (repo, n) => lower(repo) + '#' + n;
 export const publicRepo = repo => /^[\w.-]+\/[\w.-]+$/.test(repo) && !!projectOf(repo);
@@ -146,7 +162,7 @@ export function fromCommit(c) {
 }
 
 export function snapshot(rows, events, syncedAt, warnings=[]) {
-  const valid = rows.filter(i => publicRepo(i.repo));
+  const valid = rows.filter(i => publicRepo(i.repo)).map(i => ({...i,project:projectOf(i.repo)}));
   const all = new Map();
   const lifecycle=valid.flatMap(itemEvents);
   // The public feed may provide a second, title-less PR update for a merge.
@@ -154,7 +170,7 @@ export function snapshot(rows, events, syncedAt, warnings=[]) {
   for (const e of [...events, ...lifecycle]) {
     if (!e || !publicRepo(e.repo)) continue;
     if (e.kind==='update' && changes.has(e.ref+'@'+Date.parse(e.at))) continue;
-    all.set(e.id,e);
+    all.set(e.id,{...e,project:projectOf(e.repo)});
   }
   return {...config, syncedAt, warnings:[...new Set(warnings)].sort(),
     items:valid.filter(r=>r.own).sort((a,b)=>Date.parse(b.created)-Date.parse(a.created)||a.id.localeCompare(b.id)),

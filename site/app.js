@@ -1,6 +1,6 @@
-import { icon, logo, radar, escape as esc } from './graphics.js?v=sky';
-import { displayTitle } from './titles.js';
-import { projectCounts } from './projects.js';
+import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-1';
+import { displayTitle } from './titles.js?v=groups-1';
+import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-1';
 const $ = (id) => document.getElementById(id);
 const origin = 'https://github.com/';
 const repoURL = origin + 'RiemannChow/aaif-contribution-radar';
@@ -43,6 +43,7 @@ const ciText = {
 for (const [state, label] of Object.entries(ciText)) actions['ci_' + state] = label;
 const reviewText = { changes: '收到修改请求', approved: '收到批准' };
 const notes = {
+  own: 'PR 和 Issue',
   initial: '等待首次完整同步',
   offline: '本次同步失败，显示上次快照',
   involvement: '参与记录',
@@ -59,9 +60,21 @@ const when = (s) => new Date(+new Date(s) + 28800000).toISOString().slice(0, 16)
 const stamp = (s, full = false) =>
   `<time datetime="${esc(s)}" title="${when(s)} 北京时间">${full ? when(s) : when(s).slice(5).replace('-', '/')}</time>`;
 const projectName = (p) => data.projects.find((x) => x.id === p)?.name || 'AAIF';
-const matchProject = (i) => !project || project === i.project;
+const matchGroup = (i) => !group || groupOf(data, i.project) === group;
+const matchProject = (i) => matchGroup(i) && (!project || project === i.project);
+const affiliation = (id) => {
+  if (data.projects.find((p) => p.id === id)?.independent) return '独立项目';
+  return data.groups.find((g) => g.id === groupOf(data, id))?.name || '';
+};
+const warningName = (key) => {
+  const [source, kind] = key.split(':');
+  if (!kind) return notes[key] || key;
+  const name = data.groups.find((g) => g.id === source)?.name || projectName(source);
+  return name + ' · ' + (notes[kind] || kind);
+};
 const within = (s) => !days || +new Date(s) >= Date.now() - days * 86400000;
 let data,
+  group = '',
   project = '',
   days = 0,
   page = 1,
@@ -88,31 +101,56 @@ function updateRadarToggle() {
   toggle.innerHTML = icon(paused ? 'play' : 'pause');
 }
 
+function renderGroups(counts) {
+  const bar = $('groups');
+  const focused = document.activeElement.dataset.scope;
+  bar.innerHTML = [{ id: '', name: '全部' }, ...data.groups].map((g) => {
+    const members = counts.filter((p) => !g.id || groupOf(data, p.id) === g.id);
+    const n = totalPRs(members);
+    const label = g.note || g.name;
+    return `<button data-scope="${esc(g.id)}" aria-pressed="${group === g.id}"
+      title="${esc(label)} · ${n} 个 PR" aria-label="${esc(g.label || g.name)}，${n} 个 PR">
+      ${g.id ? logo(g) : icon('home')}${esc(g.label || g.name)}<b>${n}</b></button>`;
+  }).join('');
+  if (focused != null)
+    [...bar.children].find((b) => b.dataset.scope === focused)?.focus({ preventScroll: true });
+}
+
 function renderProjects(projects) {
-  const all = { id: '', name: '全部项目', n: projects.reduce((sum, p) => sum + p.n, 0) };
+  const all = { id: '', name: '全部项目', n: totalPRs(projects) };
   const panel = $('projects');
   const focused = panel.contains(document.activeElement) ? document.activeElement.dataset.project : null;
-  panel.innerHTML = [all, ...projects]
-    .map(
-      (p) =>
-        `<button data-project="${esc(p.id)}" aria-pressed="${project === p.id}" aria-label="${esc(p.name)}，${p.n} 个 PR">
-      ${p.id ? logo(p) : icon('home')}${esc(p.name)}<b>${p.n}</b>
-    </button>`
-    )
-    .join('');
+  const sections = projectSections(data, projects, group);
+  const button = (p) =>
+    `<button data-project="${esc(p.id)}" aria-pressed="${project === p.id}" aria-label="${esc(p.name)}，${p.n} 个 PR">
+      ${p.id ? logo(p) : icon('home')}<span>${esc(p.name)}</span><b>${p.n}</b></button>`;
+  panel.innerHTML = button(all) + sections.map((s) =>
+    `<section aria-label="${esc(s.name)}">
+      <div class="grouphead">${s.id === 'independent' ? icon('box') : logo(s)}
+        ${esc(s.name)}<small>${totalPRs(s.projects)}</small></div>
+      ${s.projects.map(button).join('')}</section>`
+  ).join('');
   if (focused != null)
-    [...panel.children].find((b) => b.dataset.project === focused)?.focus({ preventScroll: true });
+    [...panel.querySelectorAll('button')].find((b) => b.dataset.project === focused)?.focus({ preventScroll: true });
+  $('project').innerHTML = '<option value="">全部项目</option>' + sections.map((s) =>
+    `<optgroup label="${esc(s.name)}">${s.projects.map((p) =>
+      `<option value="${esc(p.id)}">${esc(p.name)} · ${p.n}</option>`).join('')}</optgroup>`
+  ).join('');
+  $('project').value = project;
+  $('project').closest('label').classList.toggle('selected', Boolean(project));
+  return sections;
 }
 
 function renderHero(rows, projects) {
   const prs = rows.filter((r) => r.kind === 'pr');
-  const active = projects.filter((p) => p.n && (!project || p.id === project));
+  const tracked = projects.filter((p) => p.id !== 'radar');
+  const active = tracked.filter((p) => p.n && (!project || p.id === project));
   const label = project
     ? esc(projectName(project))
-    : `覆盖 <b>${active.length}</b> / ${projects.length} 个项目`;
+    : `覆盖 <b>${active.length}</b> / ${tracked.length} 个项目`;
   const stripes = project
     ? ''
-    : `<div class="stripes" aria-hidden="true">${projects.map((_, i) => `<i class="${i < active.length ? 'hit' : ''}"></i>`).join('')}</div>`;
+    : `<div class="stripes" aria-hidden="true">${tracked.map((_, i) => `<i class="${i < active.length ? 'hit' : ''}"></i>`).join('')}</div>`;
   const metrics = [
     ['open', 'pr', '进行中', prs.filter((i) => i.state === 'open').length],
     ['merged', 'merged', '已合并', prs.filter((i) => i.state === 'merged').length],
@@ -167,7 +205,8 @@ function render() {
   if (!data) return;
   const inRange = mine(),
     rows = inRange.filter(matchProject),
-    projects = projectCounts(data, inRange),
+    counts = projectCounts(data, inRange),
+    projects = counts.filter((p) => !group || groupOf(data, p.id) === group),
     overview = view === 'home';
   $('title').textContent = nav[view];
   $('nav')
@@ -177,21 +216,26 @@ function render() {
       b.classList.toggle('chosen', selected);
       b.setAttribute('aria-pressed', String(selected));
     });
-  renderProjects(projects);
-  $('project').innerHTML =
-    '<option value="">全部项目</option>' +
-    projects.map((p) => `<option value="${esc(p.id)}">${esc(p.name)} · ${p.n}</option>`).join('');
-  $('project').value = project;
-  $('project').closest('label').classList.toggle('selected', Boolean(project));
+  renderGroups(counts);
+  const sections = renderProjects(projects);
   const stale = Date.now() - Date.parse(data.syncedAt) > 3 * 3600000;
   const warning = stale || data.warnings.length;
   $('sync').classList.toggle('warning', !!warning);
   $('sync').innerHTML =
     `<i></i>${warning ? (stale ? '更新延迟' : '部分数据待更新') : '同步于'} ${stamp(data.syncedAt)}`;
   $('notice').replaceChildren();
-  if (project)
+  if (project) {
+    const current = data.projects.find((p) => p.id === project);
     $('notice').innerHTML =
-      `<button data-reset-project title="清除项目筛选">${esc(projectName(project))} ${icon('x')}</button>`;
+      `<button data-reset-project title="清除项目筛选">${esc(projectName(project))} ${icon('x')}</button>` +
+      (current ? link(origin + current.repo, esc(current.repo) + icon('external'), 'upstream') : '');
+  } else if (group && sections.length > 1) {
+    $('notice').textContent = sections.map((s) => {
+      const name = s.id === 'independent' ? s.projects.map((p) => p.name).join('、') + '（独立项目）'
+        : s.name + ' ' + s.projects.length + ' 个项目';
+      return name + ' ' + totalPRs(s.projects) + ' PR';
+    }).join('　·　');
+  }
   $('hero').hidden = !overview;
   $('latest').hidden = !overview;
   $('workspace').classList.toggle('single', !overview);
@@ -205,7 +249,7 @@ function render() {
   const prev = $('filter').value;
   const options =
     type === 'activity'
-      ? Object.entries(actions).filter(([k]) => data.events.some((e) => e.kind === k))
+      ? Object.entries(actions).filter(([k]) => data.events.some((e) => matchProject(e) && e.kind === k))
       : Object.entries(states).filter(([k]) => type === 'pr' || ['closed', 'open'].includes(k));
   if (type === 'pr') options.push(['attention', '需跟进']);
   $('filter').innerHTML =
@@ -267,6 +311,21 @@ function rowHTML(i) {
     ${check}${state}${icon('right')}</button>`;
 }
 
+function emptyRecords(filtered) {
+  if (filtered || (!group && !project) || type === 'activity' ||
+      data.items.some((i) => matchProject(i) && i.kind === type))
+    return empty('当前筛选下没有记录');
+  const projects = data.projects.filter((p) => (!group || p.group === group) && (!project || p.id === project));
+  if (!projects.length) return empty('当前筛选下没有记录');
+  const name = type === 'pr' ? 'PR' : 'Issue';
+  const links = projects.map((p) =>
+    link(origin + p.repo + '/issues', logo(p) + esc(p.name) + icon('external'), 'issue-link')
+  ).join('');
+  return `<div class="tracking"><strong>暂无 ${name} 记录</strong>
+    <p>已跟踪 ${projects.length} 个项目，公开贡献会在下一次同步后显示。</p>
+    <h3>查看 GitHub Issues</h3><div class="issue-links">${links}</div></div>`;
+}
+
 function renderList() {
   if (!data) return;
   const q = $('search').value.trim().toLowerCase(),
@@ -300,6 +359,7 @@ function renderList() {
   const params = new URLSearchParams();
   if (view !== 'home') params.set('view', view);
   if (view === 'home' && type === 'issue') params.set('tab', type);
+  if (group) params.set('group', group);
   if (project) params.set('project', project);
   if (days) params.set('days', String(days));
   if (f) params.set('status', f);
@@ -308,7 +368,7 @@ function renderList() {
     results
       .slice((page - 1) * pagesize, page * pagesize)
       .map(rowHTML)
-      .join('') || empty('当前筛选下没有记录');
+      .join('') || emptyRecords(q || f);
   $('export').disabled = !results.length;
   $('pager').innerHTML = `<span>共 ${results.length} 条</span>
     <button aria-label="上一页" data-page="-1" ${page === 1 ? 'disabled' : ''}>${icon('left')}</button>
@@ -334,7 +394,8 @@ function detail(i) {
       : related.map((p) => link(itemURL(p), '#' + p.number));
   const ev = data.events.filter((e) => e.ref === i.id);
   showDialog(`<div class="sub">${esc(i.repo)} #${i.number}</div><h2 id="modalTitle">${esc(i.title)}</h2>
-    ${badge(i)}<dl>${attr('创建时间', stamp(i.created, true))}${attr('最近更新', stamp(i.updated, true))}
+    ${badge(i)}<dl>${attr('项目', esc(affiliation(i.project) + ' · ' + projectName(i.project)))}
+    ${attr('创建时间', stamp(i.created, true))}${attr('最近更新', stamp(i.updated, true))}
     ${i.mergedAt ? attr('合并时间', stamp(i.mergedAt, true)) : ''}
     ${refs.length ? attr(i.kind === 'pr' ? '关联 Issue' : '关联 PR', refs.join(' ')) : ''}
     ${
@@ -357,9 +418,10 @@ function detail(i) {
 }
 function syncInfo() {
   showDialog(`<h2 id="modalTitle">同步状态</h2><p>上次获取于 ${stamp(data.syncedAt, true)}（北京时间）。</p>
-    ${data.warnings.length ? `<p class="bad">待更新 · ${data.warnings.map((k) => esc(notes[k] || k)).join('、')}</p>` : ''}
+    ${data.warnings.length ? `<p class="bad">待更新 · ${data.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
     <p>GitHub Actions 每 30 分钟计划同步一次，排队和索引可能造成延迟。此页每 5 分钟重新读取已发布的快照。</p>
-    <p>统计 @${esc(data.user)} 在 AAIF 和 ${data.projects.length} 个项目组织下的公开记录。PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
+    <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF 和 CNCF 按项目组织追踪，Apache 按选定仓库追踪。AgentScope 单独统计。</p>
+    <p>PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
     <p>“需跟进”包含有冲突、收到修改请求、检查失败或等待授权的开放 PR。CI 汇总仅反映已报告的检查，时间线记录观察到状态变化的时间。</p>
     ${link(repoURL + '/actions/workflows/radar.yml', '查看同步任务 ' + icon('external'), 'primary')}
     <button id="reload" class="ctrl">${icon('refresh')}重新读取快照</button>`);
@@ -367,10 +429,11 @@ function syncInfo() {
 function download() {
   const feed = type === 'activity';
   const header = feed
-    ? ['时间（北京时间）', '项目', '仓库', '动态', '标题', '链接']
-    : ['创建时间（北京时间）', '项目', '仓库', '编号', '标题', '状态', 'CI', '链接'];
+    ? ['时间（北京时间）', '归属', '项目', '仓库', '动态', '标题', '链接']
+    : ['创建时间（北京时间）', '归属', '项目', '仓库', '编号', '标题', '状态', 'CI', '链接'];
   const rows = results.map((i) => [
     when(feed ? i.at : i.created),
+    affiliation(i.project),
     projectName(i.project),
     i.repo,
     ...(feed
@@ -386,7 +449,8 @@ function download() {
   const csv = [header, ...rows].map((r) => r.map(quote).join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
-  a.download = 'AAIF-' + type + '-' + when(data.syncedAt).slice(0, 10) + '.csv';
+  a.download = (project || (group === 'apache' ? 'apache-plus' : group) || 'contributions') +
+    '-' + type + '-' + when(data.syncedAt).slice(0, 10) + '.csv';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
@@ -414,6 +478,16 @@ document.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b) return;
   if (b.id === 'refresh') return load();
+  if (b.hasAttribute('data-scope')) {
+    group = b.dataset.scope;
+    project = '';
+    $('search').value = '';
+    $('filter').value = '';
+    $('projects').parentElement.scrollTop = 0;
+    page = 1;
+    render();
+    return;
+  }
   if (b.hasAttribute('data-reset-project') || b.hasAttribute('data-project')) {
     project = b.dataset.project || '';
     page = 1;
@@ -486,11 +560,17 @@ async function load() {
     const response = await fetch('data.json', { cache: 'no-store' });
     if (!response.ok) throw new Error('fetch failed');
     const next = await response.json();
-    if (!Array.isArray(next.items) || !Array.isArray(next.events)) throw new Error('bad data');
+    if (!Array.isArray(next.items) || !Array.isArray(next.events) || !Array.isArray(next.projects))
+      throw new Error('bad data');
+    // A cached snapshot from before the group rollout only contains AAIF.
+    if (!next.groups) {
+      next.groups = [{ id: 'aaif', name: 'AAIF' }];
+      next.projects.forEach((p) => (p.group = 'aaif'));
+    }
     if (!data) {
       data = next;
       const params = new URLSearchParams(location.search);
-      if (projectCounts(data).some((p) => p.id === params.get('project'))) project = params.get('project');
+      ({ group, project } = selection(data, params));
       if (Object.hasOwn(nav, params.get('view'))) view = params.get('view');
       type = view === 'home' ? (params.get('tab') === 'issue' ? 'issue' : 'pr') : view;
       if ([2, 7, 30, 90].includes(+params.get('days'))) days = +params.get('days');

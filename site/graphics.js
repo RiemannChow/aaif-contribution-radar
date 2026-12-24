@@ -35,18 +35,22 @@ export const escape = (s) =>
     /[&<>"']/g,
     (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
   );
-export const logo = (p) =>
-  p.id === 'radar'
-    ? '<img class="logo" alt="" src="assets/AAIF_Symbol_Black.svg">'
-    : `<img class="logo" alt="" src="assets/${escape(p.id)}.${p.id === 'openenv' ? 'svg' : 'png'}">`;
+const vectors = new Set(['cncf', 'openenv', 'kubernetes', 'helm', 'argo', 'prometheus',
+  'opentelemetry', 'cert-manager', 'etcd', 'containerd', 'backstage', 'crossplane', 'agentscope']);
+const icons = new Set(['dolphinscheduler', 'flink', 'doris']);
+export function logo({ id }) {
+  const extension = vectors.has(id) ? 'svg' : icons.has(id) ? 'ico' : 'png';
+  const path = id === 'radar' || id === 'aaif' ? 'AAIF_Symbol_Black.svg' : id + '.' + extension;
+  return `<img class="logo" alt="" src="assets/${escape(path)}">`;
+}
 
 // Scale only the sweep and grid. Pin positions and labels use the projected coordinates.
 export function radar(groups) {
   const start = -39;
   const dots = [
-    [-130, -37],
+    [-108, -37],
     [88, -51],
-    [137, 32],
+    [109, 32],
     [-87, 52]
   ];
   const spread = (n, fn) => Array.from({ length: n }, (_, i) => fn(i)).join('');

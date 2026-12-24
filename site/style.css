@@ -142,8 +142,8 @@ svg.icon {
   width: 31px;
 }
 .brand strong {
-  font-size: 23px;
-  letter-spacing: -1.1px;
+  font-size: 21px;
+  letter-spacing: -0.5px;
 }
 nav {
   gap: 32px;
@@ -218,6 +218,7 @@ header {
   gap: 14px;
 }
 h1 {
+  white-space: nowrap;
   font-size: 29px;
   letter-spacing: -1.3px;
   font-weight: 680;
@@ -376,11 +377,12 @@ label.ctrl i:last-child {
 }
 .stripes {
   display: flex;
-  gap: 3px;
+  gap: 2px;
+  max-width: min(156px, 38vw);
   margin: 4px 0 7px;
 }
 .stripes i {
-  width: 10px;
+  flex: 1 1 11px;
   height: 6px;
   border-radius: 2px;
   background: var(--line);
@@ -457,6 +459,7 @@ label.ctrl i:last-child {
   isolation: isolate;
 }
 .scope {
+  container-type: inline-size;
   width: 100%;
   position: absolute;
   top: 50%;
@@ -1308,13 +1311,19 @@ input:focus-visible {
 #notice:not(:empty) {
   display: flex;
   align-items: center;
-  gap: 10px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 13px;
+  text-wrap: balance;
+  gap: 6px 12px;
   margin-bottom: 16px;
 }
-@media (min-width: 511px) {
-  #notice:has([data-reset-project]) {
-    display: none;
-  }
+.upstream {
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+.upstream .icon {
+  width: 14px;
 }
 [data-reset-project] {
   gap: 5px;
@@ -1365,11 +1374,12 @@ input:focus-visible {
   padding-block: 14px;
 }
 .map-tag {
-  max-width: 24%;
+  max-width: 27%;
 }
 .map-tag span {
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
 }
 .map-tag:hover {
   box-shadow:
@@ -1447,9 +1457,6 @@ dialog .badge {
   .top .bound {
     gap: 14px;
   }
-  .map-tag {
-    max-width: 25%;
-  }
   .projectsel {
     width: 155px;
   }
@@ -1457,9 +1464,6 @@ dialog .badge {
 @media (max-width: 940px) {
   .sync {
     display: flex;
-  }
-  .map-tag {
-    max-width: 24%;
   }
 }
 @media (min-width: 761px) and (max-width: 880px) {
@@ -1514,9 +1518,6 @@ dialog .badge {
   }
   dialog .sub {
     padding-right: 32px;
-  }
-  .map-tag {
-    max-width: 25.1%;
   }
   footer {
     gap: 8px 14px;
@@ -1585,7 +1586,7 @@ dialog .badge {
   }
   .layout {
     display: grid;
-    grid-template-columns: clamp(198px, 15vw, 228px) minmax(0, 1fr);
+    grid-template-columns: clamp(217px, 16vw, 244px) minmax(0, 1fr);
     gap: var(--gap);
     align-items: start;
   }
@@ -1625,8 +1626,29 @@ dialog .badge {
     color: #455574;
     white-space: nowrap;
   }
-  .projects button:first-child {
+  #projects > button {
     margin-bottom: 6px;
+  }
+  .projects button span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .projects .grouphead {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 7px 3px 3px;
+    border-top: 1px solid var(--line);
+    padding: 15px 8px 7px;
+    color: var(--ink);
+    font-weight: 670;
+    font-size: 14px;
+  }
+  .grouphead small {
+    margin-left: auto;
+    color: var(--muted);
+    font-weight: 620;
+    font-size: 13px;
   }
   .projects button b {
     margin-left: auto;
@@ -1635,6 +1657,7 @@ dialog .badge {
   }
   .projects img,
   .projects svg {
+    flex-shrink: 0;
     width: 19px;
     height: 19px;
     object-fit: contain;
@@ -1683,4 +1706,162 @@ dialog .badge {
     padding: 8px;
     gap: 4px;
   }
+}
+
+/* Foundation switcher and repository shortcuts */
+@container (max-width: 535px) {
+  .map-tag .logo { display: none; }
+}
+@container (max-width: 405px) {
+  .map-tag { font-size: 10px; gap: 3px; padding: 4px; }
+}
+@container (max-width: 320px) {
+  .map-tag { font-size: 9px; }
+}
+#groups {
+  display: flex;
+  gap: 3px;
+  align-items: stretch;
+  padding: 4px;
+  margin-left: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: 0 1px 3px #19365404;
+}
+#groups:empty {
+  display: none;
+}
+#groups button {
+  gap: 7px;
+  justify-content: center;
+  padding: 0 13px;
+  border-radius: 8px;
+  height: 32px;
+  font-weight: 620;
+  white-space: nowrap;
+  color: #435576;
+  font-size: 14px;
+}
+#groups .logo,
+#groups .icon {
+  width: 16px;
+  height: 16px;
+}
+#groups b {
+  border-radius: 5px;
+  background: var(--bg);
+  padding: 1px 5px;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 560;
+}
+#groups button:hover {
+  color: var(--accent);
+  background: var(--shade);
+}
+#groups button[aria-pressed='true'] {
+  color: #164fce;
+  background: #e8f1ff;
+}
+#groups button[aria-pressed='true'] b {
+  color: inherit;
+  background: #d8e7ff;
+  font-weight: 660;
+}
+.tracking {
+  padding: 30px 26px;
+  font-size: 14px;
+}
+.tracking strong {
+  font-size: 17px;
+}
+.tracking p {
+  margin-top: 6px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.tracking h3 {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 24px 0 10px;
+  font-weight: 560;
+}
+.issue-links {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.issue-link {
+  padding: 10px 13px;
+  font-weight: 570;
+  gap: 9px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.issue-link:hover {
+  background: var(--shade);
+  border-color: #c6d9fe;
+}
+.issue-link .icon {
+  width: 14px;
+  margin-left: auto;
+  color: var(--minor);
+}
+@media (min-width: 761px) and (max-width: 1080px) {
+  header {
+    flex-wrap: wrap;
+    padding-block: 20px;
+    height: auto;
+  }
+  #groups {
+    margin-left: 0;
+    order: 3;
+    width: 100%;
+  }
+  #groups button {
+    flex: 1;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1300px) {
+  #groups { margin-left: 0; }
+  #groups button { padding-inline: 6px; gap: 5px; }
+}
+@media (min-width: 1081px) and (max-width: 1200px) {
+  header { gap: 10px; }
+  h1 { font-size: 24px; }
+  #groups b { display: none; }
+}
+@media (max-width: 760px) {
+  #groups {
+    width: 100%;
+    order: 3;
+    margin: 3px 0 0;
+  }
+  #groups button {
+    flex: 1 1 auto;
+    font-size: 13px;
+    gap: 5px;
+    padding-inline: 5px;
+  }
+  .tracking { padding: 22px 16px; }
+  .tracking p { font-size: 13px; }
+  .issue-link {
+    font-size: 12px;
+    padding: 9px 7px;
+    gap: 6px;
+  }
+  .issue-link .logo { width: 17px; height: 17px; }
+}
+@media (max-width: 465px) {
+  #groups b { display: none; }
+  #groups .logo, #groups .icon { width: 14px; height: 14px; }
+  #groups button { padding-inline: 3px; gap: 4px; }
+  .issue-link .icon { display: none; }
+  #notice:not(:empty) { font-size: 11.5px; }
+}
+@media (max-width: 355px) {
+  h1 { font-size: 19px; }
+  #groups button { font-size: 12px; }
+  .issue-links { grid-template-columns: 1fr; }
 }

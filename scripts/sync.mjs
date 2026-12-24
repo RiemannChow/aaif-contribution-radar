@@ -1,7 +1,7 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import {
-  config, scope, classify, itemKey, itemUrl, updatePull, checkState, reviewState,
+  config, scopes, classify, itemKey, itemUrl, updatePull, checkState, reviewState,
   fromPublicEvent, fromCommit, interaction, snapshot, publicRepo, event
 } from './radar.mjs';
 
@@ -37,7 +37,7 @@ async function pages(path, field, max=10, get=request) {
 }
 
 // GitHub Search returns at most 1,000 hits. Split large ranges into smaller windows.
-export async function search(type, query, get=request, start, end) {
+export async function search(type, query, get=request, scope=scopes[0].query, start, end) {
   const iso=n=>new Date(n).toISOString().slice(0,19)+'Z';
   const range=start==null?'':(type==='issues'?' created:':' author-date:')+iso(start)+'..'+iso(end);
   const scoped=query+' '+scope+(type==='issues'?' is:public':'')+range;
@@ -49,7 +49,7 @@ export async function search(type, query, get=request, start, end) {
     end??=Date.now();
     const middle=Math.floor((start+end)/2000)*1000;
     if (middle<=start || middle>=end) throw new Error('unsplittable result');
-    return [...await search(type,query,get,start,middle), ...await search(type,query,get,middle+1000,end)];
+    return [...await search(type,query,get,scope,start,middle), ...await search(type,query,get,scope,middle+1000,end)];
   }
   const rows=first.items;
   for (let page=2;page<=Math.ceil(first.total_count/100);page++) {
@@ -72,12 +72,27 @@ export async function collect(old, get=request) {
     }
   };
   const {user}=config;
-  const own=await search('issues','author:'+user,get);
+  // One unavailable group should not prevent the others from refreshing.
+  // The original snapshot stays in rows and extra until new records arrive.
+  const searchAll=async (type,query,source) => {
+    const records=[];
+    let successful=0;
+    for (const scope of scopes) {
+      const part=await attempt(scope.id+':'+source,()=>search(type,query,get,scope.query));
+      if (part) {
+        successful++;
+        records.push(...part);
+      }
+    }
+    if (!successful && source==='own') throw new Error('author search failed for all groups');
+    return records;
+  };
+  const own=await searchAll('issues','author:'+user,'own');
   if (!own.length && old.items.length) throw new Error('empty search, preserving last snapshot');
-  const activity=await attempt('involvement',()=>search('issues','involves:'+user,get));
-  const reviews=await attempt('reviews',()=>search('issues','is:pr reviewed-by:'+user,get));
+  const activity=await searchAll('issues','involves:'+user,'involvement');
+  const reviews=await searchAll('issues','is:pr reviewed-by:'+user,'reviews');
   const touched=new Set();
-  for (const x of [...own,...(activity||[]),...(reviews||[])]) {
+  for (const x of [...own,...activity,...reviews]) {
     const repo=x.repository_url?.split('/repos/')[1];
     if(!publicRepo(repo)) continue;
     const id=itemKey(repo,x.number);
@@ -86,8 +101,8 @@ export async function collect(old, get=request) {
     const item=classify(x,rows.get(id));
     if(item) rows.set(id,item);
   }
-  const commits=await attempt('commits',()=>search('commits','author:'+user,get));
-  if(commits) extra.push(...commits.map(fromCommit));
+  const commits=await searchAll('commits','author:'+user,'commits');
+  extra.push(...commits.map(fromCommit));
   const feed=await attempt('events',()=>pages('/users/'+user+'/events/public',null,3,get));
   if(feed) extra.push(...feed.map(fromPublicEvent));
 

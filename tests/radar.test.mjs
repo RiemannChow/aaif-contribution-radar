@@ -71,8 +71,9 @@ const pull={head:{sha:'abc'},html_url:url,updated_at:later,state:'open',mergeabl
 const row=classify(raw);
 const initial=snapshot([row],[],t);
 
-test('all project organizations, SDKs, samples and AAIF itself are included',()=>{
-  assert.equal(config.projects.length,10);
+test('all three groups, SDKs, samples and AAIF itself are included',()=>{
+  assert.equal(config.projects.length,30);
+  assert.deepEqual(config.groups.map(g=>config.projects.filter(p=>p.group===g.id).length),[10,10,10]);
   for(const p of config.projects)assert.equal(projectOf(p.repo),p.id);
   assert.equal(projectOf('A2Aproject/a2a-samples'),'a2a');
   assert.equal(projectOf('aaif/community'),'radar');

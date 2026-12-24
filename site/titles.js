@@ -1,6 +1,18 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'agentscope-ai/agentscope-java#4078': [
+    'fix(core): preserve business tool-use/result pairs in structured-output cleanup',
+    '清理结构化输出时保留业务工具调用及对应结果'
+  ],
+  'agentscope-ai/agentscope-java#3927': [
+    'feat(harness): scope MCP tools per RuntimeContext and manage them at runtime',
+    '按运行上下文隔离 MCP 工具并支持运行时管理'
+  ],
+  'agentscope-ai/agentscope-java#3926': [
+    'perf(core): parse session event payloads only when a reader consumes them',
+    '按需解析会话事件，避免读取前的额外开销'
+  ],
   'opensandbox-group/opensandbox#4120': [
     'fix(cli): keep command log pages without a tail cursor',
     '修复命令日志缺少下一页位置时丢失末页内容的问题'

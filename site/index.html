@@ -6,21 +6,20 @@
     <meta name="theme-color" content="#f5f7fb" />
     <meta
       name="description"
-      content="RiemannChow 在 AAIF 项目的公开贡献，追踪 Pull Request、Issue、审查、合并与最新动态。"
+      content="RiemannChow 在 AAIF、CNCF、Apache 和 AgentScope 的公开开源贡献，追踪 PR、Issue、审查、合并与动态。"
     />
-    <title>AAIF Radar · RiemannChow 贡献看板</title>
-    <link rel="icon" href="assets/AAIF_Symbol_Black.svg" />
-    <link rel="icon" href="assets/AAIF_Symbol_White.svg" media="(prefers-color-scheme: dark)" />
-    <link rel="stylesheet" href="style.css?v=sky-projects" />
-    <script type="module" src="app.js?v=sky-counts"></script>
+    <title>开源贡献雷达 · RiemannChow</title>
+    <link rel="icon" href="assets/radar.svg" />
+    <link rel="stylesheet" href="style.css?v=groups-1" />
+    <script type="module" src="app.js?v=groups-1"></script>
   </head>
   <body>
     <a class="skip" href="#records">跳至贡献记录</a>
     <div class="top">
       <div class="bound">
         <a class="brand" href="./"
-          ><img class="logo" src="assets/AAIF_Symbol_Black.svg" width="31" height="31" alt="" /><strong
-            >AAIF Radar</strong
+          ><img class="logo" src="assets/radar.svg" width="31" height="31" alt="" /><strong
+            >开源雷达</strong
           ></a
         >
         <nav id="nav" aria-label="看板导航">
@@ -61,6 +60,7 @@
       <main>
         <header>
           <h1 id="title">贡献概览</h1>
+          <div id="groups" role="group" aria-label="项目分组"></div>
           <div class="spacer"></div>
           <div class="controls">
             <label class="ctrl projectsel"
@@ -120,8 +120,8 @@
             ><i data-icon="code"></i>看板源码</a
           >
           <span>个人贡献看板 · GitHub 公开数据 · 北京时间</span>
-          <a class="attribution" href="https://aaif.io/brand" target="_blank" rel="noopener"
-            >AAIF 及其标志为 Linux Foundation 的注册商标</a
+          <a class="attribution" href="https://github.com/RiemannChow/aaif-contribution-radar#credits" target="_blank" rel="noopener"
+            >项目标识与来源</a
           >
         </footer>
         <noscript>此看板需要 JavaScript。你也可以<a href="data.json">查看贡献数据</a>。</noscript>

@@ -1,15 +1,42 @@
 {
   "user": "RiemannChow",
+  "groups": [
+    {"id":"aaif","name":"AAIF"},
+    {"id":"cncf","name":"CNCF"},
+    {"id":"apache","name":"Apache","label":"Apache +","note":"9 个 Apache 项目和独立项目 AgentScope"}
+  ],
   "projects": [
-    {"id":"a2a","name":"A2A","repo":"a2aproject/A2A"},
-    {"id":"openenv","name":"OpenEnv","repo":"openenv/OpenEnv"},
-    {"id":"sandbox","name":"OpenSandbox","repo":"opensandbox-group/OpenSandbox"},
-    {"id":"agents","name":"AGENTS.md","repo":"agentsmd/agents.md"},
-    {"id":"mcp","name":"MCP","repo":"modelcontextprotocol/modelcontextprotocol"},
-    {"id":"goose","name":"Goose","repo":"aaif-goose/goose"},
-    {"id":"skills","name":"Agent Skills","repo":"agentskills/agentskills"},
-    {"id":"responses","name":"Open Responses","repo":"openresponses/openresponses"},
-    {"id":"router","name":"Agent Router","repo":"theagentrouter/agent-router"},
-    {"id":"gateway","name":"agentgateway","repo":"agentgateway/agentgateway"}
+    {"id":"a2a","group":"aaif","name":"A2A","repo":"a2aproject/A2A"},
+    {"id":"openenv","group":"aaif","name":"OpenEnv","repo":"openenv/OpenEnv"},
+    {"id":"sandbox","group":"aaif","name":"OpenSandbox","repo":"opensandbox-group/OpenSandbox"},
+    {"id":"agents","group":"aaif","name":"AGENTS.md","repo":"agentsmd/agents.md"},
+    {"id":"mcp","group":"aaif","name":"MCP","repo":"modelcontextprotocol/modelcontextprotocol"},
+    {"id":"goose","group":"aaif","name":"Goose","repo":"aaif-goose/goose"},
+    {"id":"skills","group":"aaif","name":"Agent Skills","repo":"agentskills/agentskills"},
+    {"id":"responses","group":"aaif","name":"Open Responses","repo":"openresponses/openresponses"},
+    {"id":"router","group":"aaif","name":"Agent Router","repo":"theagentrouter/agent-router"},
+    {"id":"gateway","group":"aaif","name":"agentgateway","repo":"agentgateway/agentgateway"},
+
+    {"id":"kubernetes","group":"cncf","name":"Kubernetes","repo":"kubernetes/kubernetes"},
+    {"id":"helm","group":"cncf","name":"Helm","repo":"helm/helm"},
+    {"id":"argo","group":"cncf","name":"Argo","repo":"argoproj/argo-cd"},
+    {"id":"prometheus","group":"cncf","name":"Prometheus","repo":"prometheus/prometheus"},
+    {"id":"opentelemetry","group":"cncf","name":"OpenTelemetry","repo":"open-telemetry/opentelemetry-collector"},
+    {"id":"cert-manager","group":"cncf","name":"cert-manager","repo":"cert-manager/cert-manager"},
+    {"id":"etcd","group":"cncf","name":"etcd","repo":"etcd-io/etcd"},
+    {"id":"containerd","group":"cncf","name":"containerd","repo":"containerd/containerd"},
+    {"id":"backstage","group":"cncf","name":"Backstage","repo":"backstage/backstage"},
+    {"id":"crossplane","group":"cncf","name":"Crossplane","repo":"crossplane/crossplane"},
+
+    {"id":"superset","group":"apache","name":"Superset","repo":"apache/superset","scope":"repo"},
+    {"id":"airflow","group":"apache","name":"Airflow","repo":"apache/airflow","scope":"repo"},
+    {"id":"kafka","group":"apache","name":"Kafka","repo":"apache/kafka","scope":"repo"},
+    {"id":"flink","group":"apache","name":"Flink","repo":"apache/flink","scope":"repo"},
+    {"id":"doris","group":"apache","name":"Doris","repo":"apache/doris","scope":"repo"},
+    {"id":"druid","group":"apache","name":"Druid","repo":"apache/druid","scope":"repo"},
+    {"id":"iceberg","group":"apache","name":"Iceberg","repo":"apache/iceberg","scope":"repo"},
+    {"id":"seatunnel","group":"apache","name":"SeaTunnel","repo":"apache/seatunnel","scope":"repo"},
+    {"id":"dolphinscheduler","group":"apache","name":"DolphinScheduler","repo":"apache/dolphinscheduler","scope":"repo"},
+    {"id":"agentscope","group":"apache","name":"AgentScope","repo":"agentscope-ai/agentscope","independent":true}
   ]
 }
