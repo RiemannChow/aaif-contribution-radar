@@ -52,7 +52,7 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-24T01:46:41.041Z",
+  "syncedAt": "2026-12-24T06:48:17.373Z",
   "warnings": [],
   "items": [
     {
@@ -63,11 +63,11 @@
       "kind": "pr",
       "title": "fix(cli): keep command log pages without a tail cursor",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-24T01:44:10Z",
-      "updated": "2026-12-24T01:44:27Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-24T04:50:24Z",
+      "closed": "2026-12-24T04:50:24Z",
+      "mergedAt": "2026-12-24T04:50:24Z",
       "comments": 1,
       "related": [],
       "detail": {
@@ -77,7 +77,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 2,
@@ -961,11 +961,11 @@
       "kind": "pr",
       "title": "test(cli): account for macOS PENDIN after restoring a PTY",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-23T13:10:25Z",
-      "updated": "2026-12-23T20:10:21Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-24T04:53:31Z",
+      "closed": "2026-12-24T04:53:31Z",
+      "mergedAt": "2026-12-24T04:53:31Z",
       "comments": 1,
       "related": [],
       "detail": {
@@ -975,7 +975,7 @@
         "files": 1,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 2,
@@ -1651,6 +1651,77 @@
     }
   ],
   "events": [
+    {
+      "id": "opensandbox-group/opensandbox:merged:4103",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T04:53:31Z",
+      "kind": "merged",
+      "title": "test(cli): account for macOS PENDIN after restoring a PTY",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4103",
+      "ref": "opensandbox-group/opensandbox#4103"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:commit:0c4d05b593e640e07df739b836bca5e32a2aa8c1",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T12:53:30.000+08:00",
+      "kind": "commit",
+      "title": "test(cli): account for macOS PENDIN after restoring a PTY (#4103)",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/commit/0c4d05b593e640e07df739b836bca5e32a2aa8c1"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:approved:6491125670",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T04:53:24Z",
+      "kind": "approved",
+      "title": "test(cli): account for macOS PENDIN after restoring a PTY",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4103#pullrequestreview-6491125670",
+      "ref": "opensandbox-group/opensandbox#4103",
+      "actor": "Pangjiping"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:merged:4120",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T04:50:24Z",
+      "kind": "merged",
+      "title": "fix(cli): keep command log pages without a tail cursor",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4120",
+      "ref": "opensandbox-group/opensandbox#4120"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:commit:87c0a029dd0aa238416ba3e30096ebbb0204972a",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T12:50:23.000+08:00",
+      "kind": "commit",
+      "title": "fix(cli): keep command log pages without a tail cursor (#4120)",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/commit/87c0a029dd0aa238416ba3e30096ebbb0204972a"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:approved:6491094810",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T04:50:17Z",
+      "kind": "approved",
+      "title": "fix(cli): keep command log pages without a tail cursor",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4120#pullrequestreview-6491094810",
+      "ref": "opensandbox-group/opensandbox#4120",
+      "actor": "Pangjiping"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:review:6489801203",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T02:11:01Z",
+      "kind": "review",
+      "title": "fix(cli): keep command log pages without a tail cursor",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4120#pullrequestreview-6489801203",
+      "ref": "opensandbox-group/opensandbox#4120",
+      "actor": "noxlys"
+    },
     {
       "id": "opensandbox-group/opensandbox:pr:4120",
       "project": "sandbox",
