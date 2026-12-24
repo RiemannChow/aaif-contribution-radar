@@ -222,9 +222,43 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T15:52:33.722Z",
+  "syncedAt": "2026-12-24T16:26:25.021Z",
   "warnings": [],
   "items": [
+    {
+      "id": "argoproj/argo-workflows#18265",
+      "repo": "argoproj/argo-workflows",
+      "number": 18265,
+      "project": "argo",
+      "kind": "pr",
+      "title": "fix: preserve whole days in long workflow durations",
+      "own": true,
+      "state": "draft",
+      "created": "2026-12-24T16:22:31Z",
+      "updated": "2026-12-24T16:23:01Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "4d3283a8a3d58447f7520019e2f50098b4a0d037",
+        "additions": 10,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 49,
+          "bad": 0,
+          "pending": 37,
+          "good": 9,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "backstage/backstage#37891",
       "repo": "backstage/backstage",
@@ -2207,6 +2241,16 @@
     }
   ],
   "events": [
+    {
+      "id": "argoproj/argo-workflows:pr:18265",
+      "project": "argo",
+      "repo": "argoproj/argo-workflows",
+      "at": "2026-12-24T16:22:31Z",
+      "kind": "pr",
+      "title": "fix: preserve whole days in long workflow durations",
+      "url": "https://github.com/argoproj/argo-workflows/pull/18265",
+      "ref": "argoproj/argo-workflows#18265"
+    },
     {
       "id": "backstage/backstage:ci_success:37891-2026-12-24T15:51:25.705Z",
       "project": "backstage",
