@@ -1,58 +1,214 @@
 {
   "user": "RiemannChow",
+  "groups": [
+    {
+      "id": "aaif",
+      "name": "AAIF"
+    },
+    {
+      "id": "cncf",
+      "name": "CNCF"
+    },
+    {
+      "id": "apache",
+      "name": "Apache",
+      "label": "Apache +",
+      "note": "9 个 Apache 项目和独立项目 AgentScope"
+    }
+  ],
   "projects": [
     {
       "id": "a2a",
+      "group": "aaif",
       "name": "A2A",
       "repo": "a2aproject/A2A"
     },
     {
       "id": "openenv",
+      "group": "aaif",
       "name": "OpenEnv",
       "repo": "openenv/OpenEnv"
     },
     {
       "id": "sandbox",
+      "group": "aaif",
       "name": "OpenSandbox",
       "repo": "opensandbox-group/OpenSandbox"
     },
     {
       "id": "agents",
+      "group": "aaif",
       "name": "AGENTS.md",
       "repo": "agentsmd/agents.md"
     },
     {
       "id": "mcp",
+      "group": "aaif",
       "name": "MCP",
       "repo": "modelcontextprotocol/modelcontextprotocol"
     },
     {
       "id": "goose",
+      "group": "aaif",
       "name": "Goose",
       "repo": "aaif-goose/goose"
     },
     {
       "id": "skills",
+      "group": "aaif",
       "name": "Agent Skills",
       "repo": "agentskills/agentskills"
     },
     {
       "id": "responses",
+      "group": "aaif",
       "name": "Open Responses",
       "repo": "openresponses/openresponses"
     },
     {
       "id": "router",
+      "group": "aaif",
       "name": "Agent Router",
       "repo": "theagentrouter/agent-router"
     },
     {
       "id": "gateway",
+      "group": "aaif",
       "name": "agentgateway",
       "repo": "agentgateway/agentgateway"
+    },
+    {
+      "id": "kubernetes",
+      "group": "cncf",
+      "name": "Kubernetes",
+      "repo": "kubernetes/kubernetes"
+    },
+    {
+      "id": "helm",
+      "group": "cncf",
+      "name": "Helm",
+      "repo": "helm/helm"
+    },
+    {
+      "id": "argo",
+      "group": "cncf",
+      "name": "Argo",
+      "repo": "argoproj/argo-cd"
+    },
+    {
+      "id": "prometheus",
+      "group": "cncf",
+      "name": "Prometheus",
+      "repo": "prometheus/prometheus"
+    },
+    {
+      "id": "opentelemetry",
+      "group": "cncf",
+      "name": "OpenTelemetry",
+      "repo": "open-telemetry/opentelemetry-collector"
+    },
+    {
+      "id": "cert-manager",
+      "group": "cncf",
+      "name": "cert-manager",
+      "repo": "cert-manager/cert-manager"
+    },
+    {
+      "id": "etcd",
+      "group": "cncf",
+      "name": "etcd",
+      "repo": "etcd-io/etcd"
+    },
+    {
+      "id": "containerd",
+      "group": "cncf",
+      "name": "containerd",
+      "repo": "containerd/containerd"
+    },
+    {
+      "id": "backstage",
+      "group": "cncf",
+      "name": "Backstage",
+      "repo": "backstage/backstage"
+    },
+    {
+      "id": "crossplane",
+      "group": "cncf",
+      "name": "Crossplane",
+      "repo": "crossplane/crossplane"
+    },
+    {
+      "id": "superset",
+      "group": "apache",
+      "name": "Superset",
+      "repo": "apache/superset",
+      "scope": "repo"
+    },
+    {
+      "id": "airflow",
+      "group": "apache",
+      "name": "Airflow",
+      "repo": "apache/airflow",
+      "scope": "repo"
+    },
+    {
+      "id": "kafka",
+      "group": "apache",
+      "name": "Kafka",
+      "repo": "apache/kafka",
+      "scope": "repo"
+    },
+    {
+      "id": "flink",
+      "group": "apache",
+      "name": "Flink",
+      "repo": "apache/flink",
+      "scope": "repo"
+    },
+    {
+      "id": "doris",
+      "group": "apache",
+      "name": "Doris",
+      "repo": "apache/doris",
+      "scope": "repo"
+    },
+    {
+      "id": "druid",
+      "group": "apache",
+      "name": "Druid",
+      "repo": "apache/druid",
+      "scope": "repo"
+    },
+    {
+      "id": "iceberg",
+      "group": "apache",
+      "name": "Iceberg",
+      "repo": "apache/iceberg",
+      "scope": "repo"
+    },
+    {
+      "id": "seatunnel",
+      "group": "apache",
+      "name": "SeaTunnel",
+      "repo": "apache/seatunnel",
+      "scope": "repo"
+    },
+    {
+      "id": "dolphinscheduler",
+      "group": "apache",
+      "name": "DolphinScheduler",
+      "repo": "apache/dolphinscheduler",
+      "scope": "repo"
+    },
+    {
+      "id": "agentscope",
+      "group": "apache",
+      "name": "AgentScope",
+      "repo": "agentscope-ai/agentscope",
+      "independent": true
     }
   ],
-  "syncedAt": "2026-12-24T06:48:17.373Z",
+  "syncedAt": "2026-12-24T13:13:09.674Z",
   "warnings": [],
   "items": [
     {
@@ -940,7 +1096,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -1648,6 +1804,106 @@
       "mergedAt": null,
       "comments": 0,
       "related": []
+    },
+    {
+      "id": "agentscope-ai/agentscope-java#4078",
+      "repo": "agentscope-ai/agentscope-java",
+      "number": 4078,
+      "project": "agentscope",
+      "kind": "pr",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup",
+      "own": true,
+      "state": "merged",
+      "created": "2026-11-08T09:18:19Z",
+      "updated": "2026-11-16T06:45:39Z",
+      "closed": "2026-11-16T06:45:39Z",
+      "mergedAt": "2026-11-16T06:45:39Z",
+      "comments": 1,
+      "related": [
+        4073
+      ],
+      "detail": {
+        "sha": "b8ff78f60f70296caeb4361f9d2d5f3d5864f22b",
+        "additions": 260,
+        "deletions": 0,
+        "files": 2,
+        "commits": 2,
+        "conflict": false,
+        "review": "approved",
+        "ci": null
+      }
+    },
+    {
+      "id": "agentscope-ai/agentscope-java#3927",
+      "repo": "agentscope-ai/agentscope-java",
+      "number": 3927,
+      "project": "agentscope",
+      "kind": "pr",
+      "title": "feat(harness): scope MCP tools per RuntimeContext and manage them at runtime",
+      "own": true,
+      "state": "open",
+      "created": "2026-11-02T06:07:15Z",
+      "updated": "2026-11-03T14:23:26Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        3831
+      ],
+      "detail": {
+        "sha": "fe77478d768ace19128e308c59c4eac6bcefe109",
+        "additions": 1126,
+        "deletions": 10,
+        "files": 9,
+        "commits": 1,
+        "conflict": true,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 6,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "agentscope-ai/agentscope-java#3926",
+      "repo": "agentscope-ai/agentscope-java",
+      "number": 3926,
+      "project": "agentscope",
+      "kind": "pr",
+      "title": "perf(core): parse session event payloads only when a reader consumes them",
+      "own": true,
+      "state": "open",
+      "created": "2026-11-02T05:05:09Z",
+      "updated": "2026-11-03T14:23:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        3813
+      ],
+      "detail": {
+        "sha": "4492b188aa97b270f3076f289f25dcaa3c333ab9",
+        "additions": 168,
+        "deletions": 7,
+        "files": 3,
+        "commits": 1,
+        "conflict": true,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 5,
+          "bad": 0,
+          "pending": 0,
+          "good": 5,
+          "blocked": 0,
+          "problems": []
+        }
+      }
     }
   ],
   "events": [
@@ -2498,6 +2754,99 @@
       "title": "openenv/OpenEnv",
       "url": "https://github.com/openenv/OpenEnv",
       "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:merged:4078",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-16T06:45:39Z",
+      "kind": "merged",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4078",
+      "ref": "agentscope-ai/agentscope-java#4078"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:commit:087f1c828b5f5bf3bf8a193168e6dee7648131de",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-16T14:45:38.000+08:00",
+      "kind": "commit",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup (#4078)",
+      "url": "https://github.com/agentscope-ai/agentscope-java/commit/087f1c828b5f5bf3bf8a193168e6dee7648131de"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:approved:5915907716",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-16T06:34:02Z",
+      "kind": "approved",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4078#pullrequestreview-5915907716",
+      "ref": "agentscope-ai/agentscope-java#4078",
+      "actor": "juruoO-o"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:changes:5857514097",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-11T10:45:14Z",
+      "kind": "changes",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4078#pullrequestreview-5857514097",
+      "ref": "agentscope-ai/agentscope-java#4078",
+      "actor": "juruoO-o"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:comment:6738296710",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-09T10:56:24Z",
+      "kind": "comment",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4078#issuecomment-6738296710",
+      "ref": "agentscope-ai/agentscope-java#4078",
+      "actor": "xihongshichaojidan8"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:pr:4078",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-08T09:18:19Z",
+      "kind": "pr",
+      "title": "fix(core): preserve business tool-use/result pairs in structured-output cleanup",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4078",
+      "ref": "agentscope-ai/agentscope-java#4078"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:pr:3927",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-02T06:07:15Z",
+      "kind": "pr",
+      "title": "feat(harness): scope MCP tools per RuntimeContext and manage them at runtime",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/3927",
+      "ref": "agentscope-ai/agentscope-java#3927"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:comment:6569520013",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-02T05:05:15Z",
+      "kind": "comment",
+      "title": "perf(core): parse session event payloads only when a reader consumes them",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/3926#issuecomment-6569520013",
+      "ref": "agentscope-ai/agentscope-java#3926",
+      "actor": "CLAassistant"
+    },
+    {
+      "id": "agentscope-ai/agentscope-java:pr:3926",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope-java",
+      "at": "2026-11-02T05:05:09Z",
+      "kind": "pr",
+      "title": "perf(core): parse session event payloads only when a reader consumes them",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/3926",
+      "ref": "agentscope-ai/agentscope-java#3926"
     }
   ],
   "refreshed": "2026-12-23T14:15:31.891Z"
