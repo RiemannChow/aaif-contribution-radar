@@ -23,6 +23,9 @@ export function groupOf(data, project) {
 export function selection(data, params) {
   const group = data.groups.find((g) => g.id === params.get('group'))?.id || '';
   const project = projectCounts(data).find((p) => p.id === params.get('project'))?.id || '';
+  // Preserve bookmarks created before AgentScope moved out of Apache +.
+  if (group === 'apache' && project === 'agentscope')
+    return { group: groupOf(data, project), project };
   return { group, project: !group || groupOf(data, project) === group ? project : '' };
 }
 
@@ -31,11 +34,7 @@ export function projectSections(data, counts, group = '') {
   for (const g of data.groups) {
     if (group && g.id !== group) continue;
     const members = counts.filter((p) => groupOf(data, p.id) === g.id);
-    const projects = members.filter((p) => !p.independent);
-    const independent = members.filter((p) => p.independent);
-    sections.push({ ...g, projects });
-    if (independent.length)
-      sections.push({ id: 'independent', name: '独立项目', projects: independent });
+    sections.push({ ...g, projects: members });
   }
   return sections;
 }

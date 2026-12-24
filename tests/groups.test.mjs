@@ -16,15 +16,15 @@ const pr = repo => ({...issue(repo), pull_request:{merged_at:at}, closed_at:at, 
 
 test('all project and group identifiers, names and local icons resolve',async()=>{
   const ids = config.projects.map(p=>p.id);
-  assert.equal(new Set(ids).size,30);
-  for (const p of [...config.groups, ...config.projects]) {
+  assert.equal(new Set(ids).size,31);
+  for (const p of [...config.groups.filter(g=>g.id!=='independent'), ...config.projects]) {
     const filename = logo(p).match(/src="assets\/([^"]+)"/)[1];
     await access(new URL('../site/assets/'+filename,import.meta.url));
   }
 });
 
 test('exact repositories sharing the Apache owner stay separate',()=>{
-  const apache=config.projects.filter(p=>p.scope==='repo');
+  const apache=config.projects.filter(p=>p.group==='apache');
   assert.equal(apache.length,9);
   for(const p of apache) assert.equal(projectOf(p.repo.toUpperCase()),p.id);
   assert.equal(projectOf('apache/spark'),undefined);
@@ -44,18 +44,34 @@ test('project and group filters keep zeroes, distinguish independent projects an
     pr('argoproj/argo-workflows'),issue('apache/kafka'),pr('aaif/site')].map(r=>classify(r));
   const data=snapshot(rows,[],at);
   const counts=projectCounts(data);
-  assert.equal(counts.length,31);
+  assert.equal(counts.length,32);
   assert.equal(totalPRs(counts),5);
   assert.equal(groupOf(data,'radar'),'aaif');
   assert.equal(counts.find(p=>p.id==='argo').n,2);
   assert.equal(counts.find(p=>p.id==='kafka').n,0);
   const sections=projectSections(data,counts,'apache');
   assert.deepEqual(sections.map(s=>[s.id,s.projects.length,totalPRs(s.projects)]),
-    [['apache',9,1],['independent',1,1]]);
+    [['apache',9,1]]);
+  assert.deepEqual(projectSections(data,counts,'independent')[0].projects.map(p=>[p.id,p.n]),
+    [['agentscope',1],['seekdb',0]]);
   const cncf=projectSections(data,projectCounts(data,[]),'cncf');
   assert.equal(cncf[0].projects.length,10);
   assert.equal(totalPRs(cncf[0].projects),0);
-  assert.equal(projectSections(data,counts).flatMap(s=>s.projects).length,31);
+  assert.equal(projectSections(data,counts).flatMap(s=>s.projects).length,32);
+});
+
+test('seekdb and its SDKs share one independent project, excluding unrelated OceanBase repos',()=>{
+  const projects=['seekdb','pyseekdb','seekdb-go','seekdb-js','seekdb-bindings'];
+  const query=scopes.find(s=>s.id==='seekdb').query.split(' ');
+  for (const repo of projects) {
+    assert.equal(projectOf('oceanbase/'+repo),'seekdb');
+    assert.ok(query.includes('repo:oceanbase/'+repo));
+  }
+  assert.equal(projectOf('oceanbase/oceanbase'),undefined);
+  assert.equal(projectOf('oceanbase/docker-images'),undefined);
+  const data=snapshot(projects.map(p=>classify(pr('oceanbase/'+p))),[],at);
+  assert.equal(projectCounts(data).find(p=>p.id==='seekdb').n,5);
+  assert.equal(groupOf(data,'seekdb'),'independent');
 });
 
 test('old bookmarks remain usable, mismatched group and project filters cannot hide all data',()=>{
@@ -64,6 +80,8 @@ test('old bookmarks remain usable, mismatched group and project filters cannot h
   assert.deepEqual(from('project=goose'),{group:'',project:'goose'});
   assert.deepEqual(from('group=cncf&project=helm'),{group:'cncf',project:'helm'});
   assert.deepEqual(from('group=aaif&project=helm'),{group:'aaif',project:''});
+  assert.deepEqual(from('group=apache&project=agentscope'),{group:'independent',project:'agentscope'});
+  assert.deepEqual(from('group=independent&project=seekdb'),{group:'independent',project:'seekdb'});
   assert.deepEqual(from('group=oops&project=oops'),{group:'',project:''});
 });
 

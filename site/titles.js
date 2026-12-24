@@ -1,6 +1,14 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'oceanbase/seekdb#2382': [
+    'feat(hybrid-search): support per-route weights in RRF fusion',
+    '混合检索支持为 RRF 融合的各路结果单独设置权重'
+  ],
+  'oceanbase/pyseekdb#287': [
+    'feat: make the fulltext index optional and allow adding it later',
+    '支持按需创建全文索引，也可以稍后添加'
+  ],
   'agentscope-ai/agentscope-java#4078': [
     'fix(core): preserve business tool-use/result pairs in structured-output cleanup',
     '清理结构化输出时保留业务工具调用及对应结果'

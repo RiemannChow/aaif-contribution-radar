@@ -3,7 +3,8 @@
   "groups": [
     {"id":"aaif","name":"AAIF"},
     {"id":"cncf","name":"CNCF"},
-    {"id":"apache","name":"Apache","label":"Apache +","note":"9 个 Apache 项目和独立项目 AgentScope"}
+    {"id":"apache","name":"Apache"},
+    {"id":"independent","name":"独立项目"}
   ],
   "projects": [
     {"id":"a2a","group":"aaif","name":"A2A","repo":"a2aproject/A2A"},
@@ -37,6 +38,8 @@
     {"id":"iceberg","group":"apache","name":"Iceberg","repo":"apache/iceberg","scope":"repo"},
     {"id":"seatunnel","group":"apache","name":"SeaTunnel","repo":"apache/seatunnel","scope":"repo"},
     {"id":"dolphinscheduler","group":"apache","name":"DolphinScheduler","repo":"apache/dolphinscheduler","scope":"repo"},
-    {"id":"agentscope","group":"apache","name":"AgentScope","repo":"agentscope-ai/agentscope","independent":true}
+    {"id":"agentscope","group":"independent","name":"AgentScope","repo":"agentscope-ai/agentscope"},
+    {"id":"seekdb","group":"independent","name":"OceanBase seekdb","repo":"oceanbase/seekdb","scope":"repo",
+     "relatedRepos":["oceanbase/pyseekdb","oceanbase/seekdb-go","oceanbase/seekdb-js","oceanbase/seekdb-bindings"]}
   ]
 }

@@ -9,15 +9,16 @@ const orgs = new Map(), repositories = new Map();
 const batches = new Map();
 for (const p of projects) {
   const exact = p.scope === 'repo';
-  const key = lower(exact ? p.repo : p.repo.split('/')[0]);
+  const keys = exact ? [p.repo, ...(p.relatedRepos || [])] : [p.repo.split('/')[0]];
   const lookup = exact ? repositories : orgs;
-  if (lookup.has(key)) throw new Error('Duplicate project scope: ' + key);
-  lookup.set(key, p.id);
-  // Keep repo: and org: queries separate. GitHub applies different qualifiers
-  // together, which would exclude the independent project in the Apache + list.
-  const batch = p.independent ? p.id : p.group;
+  // Independent projects may mix organization and exact repository searches.
+  const batch = p.group === 'independent' ? p.id : p.group;
   if (!batches.has(batch)) batches.set(batch, []);
-  batches.get(batch).push((exact ? 'repo:' : 'org:') + key);
+  for (const key of keys.map(lower)) {
+    if (lookup.has(key)) throw new Error('Duplicate project scope: ' + key);
+    lookup.set(key, p.id);
+    batches.get(batch).push((exact ? 'repo:' : 'org:') + key);
+  }
 }
 orgs.set('aaif', 'radar');
 batches.get('aaif').push('org:aaif');

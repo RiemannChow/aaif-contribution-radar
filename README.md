@@ -2,13 +2,14 @@
 
 [打开贡献看板](https://riemannchow.github.io/aaif-contribution-radar/) · [近两天的 PR](https://riemannchow.github.io/aaif-contribution-radar/?days=2) · [需跟进的 PR](https://riemannchow.github.io/aaif-contribution-radar/?view=pr&status=attention) · [同步记录](https://github.com/RiemannChow/aaif-contribution-radar/actions/workflows/radar.yml) · [公开数据快照](site/data.json)
 
-RiemannChow 的个人开源贡献看板，跟踪 3 组共 30 个项目。原来的 GitHub Pages 地址和项目筛选链接继续有效。
+RiemannChow 的个人开源贡献看板，跟踪 4 组共 31 个项目。原来的 GitHub Pages 地址和项目筛选链接继续有效。
 
 | 分组 | 追踪范围 |
 | --- | --- |
 | [AAIF](https://riemannchow.github.io/aaif-contribution-radar/?group=aaif) | A2A、OpenEnv、OpenSandbox、AGENTS.md、MCP、Goose、Agent Skills、Open Responses、Agent Router、agentgateway |
 | [CNCF](https://riemannchow.github.io/aaif-contribution-radar/?group=cncf) | Kubernetes、Helm、Argo、Prometheus、OpenTelemetry、cert-manager、etcd、containerd、Backstage、Crossplane |
-| [Apache +](https://riemannchow.github.io/aaif-contribution-radar/?group=apache) | Superset、Airflow、Kafka、Flink、Doris、Druid、Iceberg、SeaTunnel、DolphinScheduler，以及独立项目 [AgentScope](https://riemannchow.github.io/aaif-contribution-radar/?group=apache&project=agentscope) |
+| [Apache](https://riemannchow.github.io/aaif-contribution-radar/?group=apache) | Superset、Airflow、Kafka、Flink、Doris、Druid、Iceberg、SeaTunnel、DolphinScheduler |
+| [独立项目](https://riemannchow.github.io/aaif-contribution-radar/?group=independent) | [AgentScope](https://riemannchow.github.io/aaif-contribution-radar/?group=independent&project=agentscope)、[OceanBase seekdb](https://riemannchow.github.io/aaif-contribution-radar/?group=independent&project=seekdb) |
 
 点击顶部的分组切换概览、PR、Issue 和动态。左侧项目按组内 PR 数降序排列，零贡献项目也会保留。点击项目名可继续筛选，「全部项目」恢复当前组，「全部」返回跨组视图。小屏幕上使用顶部项目选择器。雷达展示当前范围内 PR 数量最多的四个项目。尚无记录时可以从项目入口查看上游 Issues。
 
@@ -19,7 +20,8 @@ RiemannChow 的个人开源贡献看板，跟踪 3 组共 30 个项目。原来�
 ## 统计口径
 
 - [项目清单](projects.json) 中 AAIF、CNCF 项目按所列 GitHub 组织追踪主仓库、SDK 和示例等公开仓库。例如，Argo 包含 `argoproj` 下的 Argo CD 和 Workflows。AAIF 组织本身的活动另列，不增加项目覆盖数。
-- Apache 下的 9 个项目共用 `apache` 组织，按清单中的完整仓库名匹配。其他 Apache 仓库不计入。第三组还包含独立的 [AgentScope](https://github.com/agentscope-ai)，按 `agentscope-ai` 组织追踪，包括 AgentScope Java。分组总数包含它，Apache 的小计不包含它。
+- Apache 下的 9 个项目共用 `apache` 组织，按清单中的完整仓库名匹配。
+- 「独立项目」包含 [AgentScope](https://github.com/agentscope-ai)，按 `agentscope-ai` 组织追踪，包括 AgentScope Java。[OceanBase seekdb](https://github.com/oceanbase/seekdb) 按主仓库和 pyseekdb、seekdb-go、seekdb-js、seekdb-bindings 追踪。其他 OceanBase 仓库不计入。
 - 个人 fork 的推送不计为上游贡献，已知 PR 的新提交会按 head 变化记录。
 - PR、Issue 按作者和创建时间统计。只有 GitHub 返回合并时间才标为已合并。CI 汇总已报告的 checks 和 statuses，审查展示人工反馈。两者都不能替代上游维护者的合并决定。
 - 动态包括本人新建的 PR、Issue，相关评论、审查、关闭和合并，以及能够检索到的公开提交与事件。机器人评论默认排除。时间以北京时间显示。CI 状态变化按采集程序观察到的时间记录。
@@ -29,7 +31,7 @@ RiemannChow 的个人开源贡献看板，跟踪 3 组共 30 个项目。原来�
 
 [GitHub Actions](.github/workflows/radar.yml) 在 main 分支推送时及每小时第 17、47 分钟计划运行，也可以在 Actions 中选择 **Run workflow**。实际执行可能受排队影响。页面打开时每 5 分钟重新读取已发布的快照。数据有变化或完成每日复查时会提交归档，页面上的同步时间以部署时的实际轮询结果为准。
 
-工作流使用仓库自带的临时 GITHUB_TOKEN。采集任务仅需写入本仓库内容，发布任务使用 Pages 和 OIDC 权限。Pages 来源为 GitHub Actions，仅发布 site 目录。查询按 AAIF、CNCF、Apache、AgentScope 分批执行。单批查询失败会保留原有记录，并在同步详情中提示。作者查询全部失败时保留上一次快照。页面不直接调用 GitHub API。
+工作流使用仓库自带的临时 GITHUB_TOKEN。采集任务仅需写入本仓库内容，发布任务使用 Pages 和 OIDC 权限。Pages 来源为 GitHub Actions，仅发布 site 目录。查询按 AAIF、CNCF、Apache、AgentScope 和 seekdb 分批执行。单批查询失败会保留原有记录，并在同步详情中提示。作者查询全部失败时保留上一次快照。页面不直接调用 GitHub API。
 
 ## 本地开发
 
@@ -50,4 +52,4 @@ python3 -m http.server 8000 --directory site --bind 127.0.0.1
 
 - AAIF 及其标志为 Linux Foundation 的注册商标。分组标识来自 [AAIF 官方品牌包](https://aaif.io/brand)，项目图标来自 [AAIF 项目目录](https://aaif.io/projects) 和 [OpenEnv](https://github.com/openenv/OpenEnv/blob/main/docs/pages/favicon.svg)。
 - CNCF 及其项目图标来自 [CNCF Artwork](https://github.com/cncf/artwork/tree/61532d8121546117e3383c3c1654a22c9eec49a7)。
-- Apache 和独立项目图标来自 [ASF](https://www.apache.org/)、[Superset](https://github.com/apache/superset/blob/master/docs/static/img/favicon.ico)、[Airflow](https://airflow.apache.org/)、[Kafka](https://kafka.apache.org/)、[Flink](https://flink.apache.org/)、[Doris](https://doris.apache.org/)、[Druid](https://druid.apache.org/)、[Iceberg](https://iceberg.apache.org/)、[SeaTunnel](https://seatunnel.apache.org/)、[DolphinScheduler](https://github.com/apache/dolphinscheduler/blob/dev/dolphinscheduler-ui/public/favicon.ico) 和 [AgentScope](https://agentscope.io/)。
+- Apache 和独立项目图标来自 [ASF](https://www.apache.org/)、[Superset](https://github.com/apache/superset/blob/master/docs/static/img/favicon.ico)、[Airflow](https://airflow.apache.org/)、[Kafka](https://kafka.apache.org/)、[Flink](https://flink.apache.org/)、[Doris](https://doris.apache.org/)、[Druid](https://druid.apache.org/)、[Iceberg](https://iceberg.apache.org/)、[SeaTunnel](https://seatunnel.apache.org/)、[DolphinScheduler](https://github.com/apache/dolphinscheduler/blob/dev/dolphinscheduler-ui/public/favicon.ico)、[AgentScope](https://agentscope.io/) 和 [OceanBase seekdb](https://www.seekdb.ai/)。

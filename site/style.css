@@ -1823,11 +1823,11 @@ dialog .badge {
     flex: 1;
   }
 }
-@media (min-width: 1081px) and (max-width: 1300px) {
+@media (min-width: 1081px) and (max-width: 1430px) {
   #groups { margin-left: 0; }
   #groups button { padding-inline: 6px; gap: 5px; }
 }
-@media (min-width: 1081px) and (max-width: 1200px) {
+@media (min-width: 1081px) and (max-width: 1280px) {
   header { gap: 10px; }
   h1 { font-size: 24px; }
   #groups b { display: none; }
@@ -1853,12 +1853,16 @@ dialog .badge {
   }
   .issue-link .logo { width: 17px; height: 17px; }
 }
-@media (max-width: 465px) {
+@media (max-width: 578px) {
   #groups b { display: none; }
   #groups .logo, #groups .icon { width: 14px; height: 14px; }
   #groups button { padding-inline: 3px; gap: 4px; }
   .issue-link .icon { display: none; }
   #notice:not(:empty) { font-size: 11.5px; }
+}
+@media (max-width: 405px) {
+  #groups .icon, #groups .logo { display: none; }
+  #groups button { font-size: 12px; }
 }
 @media (max-width: 355px) {
   h1 { font-size: 19px; }

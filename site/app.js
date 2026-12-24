@@ -1,6 +1,6 @@
-import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-1';
-import { displayTitle } from './titles.js?v=groups-1';
-import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-1';
+import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-2';
+import { displayTitle } from './titles.js?v=groups-2';
+import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-2';
 const $ = (id) => document.getElementById(id);
 const origin = 'https://github.com/';
 const repoURL = origin + 'RiemannChow/aaif-contribution-radar';
@@ -63,7 +63,6 @@ const projectName = (p) => data.projects.find((x) => x.id === p)?.name || 'AAIF'
 const matchGroup = (i) => !group || groupOf(data, i.project) === group;
 const matchProject = (i) => matchGroup(i) && (!project || project === i.project);
 const affiliation = (id) => {
-  if (data.projects.find((p) => p.id === id)?.independent) return '独立项目';
   return data.groups.find((g) => g.id === groupOf(data, id))?.name || '';
 };
 const warningName = (key) => {
@@ -107,10 +106,10 @@ function renderGroups(counts) {
   bar.innerHTML = [{ id: '', name: '全部' }, ...data.groups].map((g) => {
     const members = counts.filter((p) => !g.id || groupOf(data, p.id) === g.id);
     const n = totalPRs(members);
-    const label = g.note || g.name;
+    const mark = !g.id ? icon('home') : g.id === 'independent' ? icon('box') : logo(g);
     return `<button data-scope="${esc(g.id)}" aria-pressed="${group === g.id}"
-      title="${esc(label)} · ${n} 个 PR" aria-label="${esc(g.label || g.name)}，${n} 个 PR">
-      ${g.id ? logo(g) : icon('home')}${esc(g.label || g.name)}<b>${n}</b></button>`;
+      title="${esc(g.name)} · ${n} 个 PR" aria-label="${esc(g.name)}，${n} 个 PR">
+      ${mark}${esc(g.name)}<b>${n}</b></button>`;
   }).join('');
   if (focused != null)
     [...bar.children].find((b) => b.dataset.scope === focused)?.focus({ preventScroll: true });
@@ -138,7 +137,6 @@ function renderProjects(projects) {
   ).join('');
   $('project').value = project;
   $('project').closest('label').classList.toggle('selected', Boolean(project));
-  return sections;
 }
 
 function renderHero(rows, projects) {
@@ -217,7 +215,7 @@ function render() {
       b.setAttribute('aria-pressed', String(selected));
     });
   renderGroups(counts);
-  const sections = renderProjects(projects);
+  renderProjects(projects);
   const stale = Date.now() - Date.parse(data.syncedAt) > 3 * 3600000;
   const warning = stale || data.warnings.length;
   $('sync').classList.toggle('warning', !!warning);
@@ -229,12 +227,6 @@ function render() {
     $('notice').innerHTML =
       `<button data-reset-project title="清除项目筛选">${esc(projectName(project))} ${icon('x')}</button>` +
       (current ? link(origin + current.repo, esc(current.repo) + icon('external'), 'upstream') : '');
-  } else if (group && sections.length > 1) {
-    $('notice').textContent = sections.map((s) => {
-      const name = s.id === 'independent' ? s.projects.map((p) => p.name).join('、') + '（独立项目）'
-        : s.name + ' ' + s.projects.length + ' 个项目';
-      return name + ' ' + totalPRs(s.projects) + ' PR';
-    }).join('　·　');
   }
   $('hero').hidden = !overview;
   $('latest').hidden = !overview;
@@ -420,7 +412,7 @@ function syncInfo() {
   showDialog(`<h2 id="modalTitle">同步状态</h2><p>上次获取于 ${stamp(data.syncedAt, true)}（北京时间）。</p>
     ${data.warnings.length ? `<p class="bad">待更新 · ${data.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
     <p>GitHub Actions 每 30 分钟计划同步一次，排队和索引可能造成延迟。此页每 5 分钟重新读取已发布的快照。</p>
-    <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF 和 CNCF 按项目组织追踪，Apache 按选定仓库追踪。AgentScope 单独统计。</p>
+    <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF、CNCF 和 AgentScope 按项目组织追踪，Apache 和 OceanBase seekdb 按选定仓库追踪。</p>
     <p>PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
     <p>“需跟进”包含有冲突、收到修改请求、检查失败或等待授权的开放 PR。CI 汇总仅反映已报告的检查，时间线记录观察到状态变化的时间。</p>
     ${link(repoURL + '/actions/workflows/radar.yml', '查看同步任务 ' + icon('external'), 'primary')}
@@ -449,7 +441,7 @@ function download() {
   const csv = [header, ...rows].map((r) => r.map(quote).join(',')).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
-  a.download = (project || (group === 'apache' ? 'apache-plus' : group) || 'contributions') +
+  a.download = (project || group || 'contributions') +
     '-' + type + '-' + when(data.syncedAt).slice(0, 10) + '.csv';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
