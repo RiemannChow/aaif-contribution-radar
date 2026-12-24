@@ -222,9 +222,79 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T13:52:00.314Z",
+  "syncedAt": "2026-12-24T14:54:41.807Z",
   "warnings": [],
   "items": [
+    {
+      "id": "helm/helm#33175",
+      "repo": "helm/helm",
+      "number": 33175,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(strvals): pass trailing empty paths to the --set-file reader",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T14:22:02Z",
+      "updated": "2026-12-24T14:22:07Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "3c1b733e6cdce09c9c1a422b0de7a3eee2a8d742",
+        "additions": 19,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "kubernetes/kubernetes#145336",
+      "repo": "kubernetes/kubernetes",
+      "number": 145336,
+      "project": "kubernetes",
+      "kind": "pr",
+      "title": "client-go: search all inline structs in JSONPath field lookup",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T14:22:02Z",
+      "updated": "2026-12-24T14:22:55Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 5,
+      "related": [],
+      "detail": {
+        "sha": "bb8dc928974e02bc0d411ffd9bd02e21ef64e245",
+        "additions": 32,
+        "deletions": 14,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 1,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "EasyCLA"
+          ]
+        }
+      }
+    },
     {
       "id": "opensandbox-group/opensandbox#4120",
       "repo": "opensandbox-group/OpenSandbox",
@@ -1984,6 +2054,66 @@
   ],
   "events": [
     {
+      "id": "helm/helm:pr:33175",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-24T14:22:02Z",
+      "kind": "pr",
+      "title": "fix(strvals): pass trailing empty paths to the --set-file reader",
+      "url": "https://github.com/helm/helm/pull/33175",
+      "ref": "helm/helm#33175"
+    },
+    {
+      "id": "kubernetes/kubernetes:pr:145336",
+      "project": "kubernetes",
+      "repo": "kubernetes/kubernetes",
+      "at": "2026-12-24T14:22:02Z",
+      "kind": "pr",
+      "title": "client-go: search all inline structs in JSONPath field lookup",
+      "url": "https://github.com/kubernetes/kubernetes/pull/145336",
+      "ref": "kubernetes/kubernetes#145336"
+    },
+    {
+      "id": "cert-manager/cert-manager:fork:24742506056",
+      "project": "cert-manager",
+      "repo": "cert-manager/cert-manager",
+      "at": "2026-12-24T14:15:02Z",
+      "kind": "fork",
+      "title": "cert-manager/cert-manager",
+      "url": "https://github.com/cert-manager/cert-manager",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "helm/helm:fork:24742505832",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-24T14:15:02Z",
+      "kind": "fork",
+      "title": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "kubernetes/kubernetes:fork:24742506819",
+      "project": "kubernetes",
+      "repo": "kubernetes/kubernetes",
+      "at": "2026-12-24T14:15:02Z",
+      "kind": "fork",
+      "title": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "prometheus/prometheus:fork:24742506808",
+      "project": "prometheus",
+      "repo": "prometheus/prometheus",
+      "at": "2026-12-24T14:15:02Z",
+      "kind": "fork",
+      "title": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "actor": "RiemannChow"
+    },
+    {
       "id": "opensandbox-group/opensandbox:merged:4103",
       "project": "sandbox",
       "repo": "opensandbox-group/OpenSandbox",
@@ -3008,5 +3138,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "refreshed": "2026-12-23T14:15:31.891Z"
+  "refreshed": "2026-12-24T14:54:41.807Z"
 }
