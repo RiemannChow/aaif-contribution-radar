@@ -11,9 +11,11 @@
     },
     {
       "id": "apache",
-      "name": "Apache",
-      "label": "Apache +",
-      "note": "9 个 Apache 项目和独立项目 AgentScope"
+      "name": "Apache"
+    },
+    {
+      "id": "independent",
+      "name": "独立项目"
     }
   ],
   "projects": [
@@ -202,13 +204,25 @@
     },
     {
       "id": "agentscope",
-      "group": "apache",
+      "group": "independent",
       "name": "AgentScope",
-      "repo": "agentscope-ai/agentscope",
-      "independent": true
+      "repo": "agentscope-ai/agentscope"
+    },
+    {
+      "id": "seekdb",
+      "group": "independent",
+      "name": "OceanBase seekdb",
+      "repo": "oceanbase/seekdb",
+      "scope": "repo",
+      "relatedRepos": [
+        "oceanbase/pyseekdb",
+        "oceanbase/seekdb-go",
+        "oceanbase/seekdb-js",
+        "oceanbase/seekdb-bindings"
+      ]
     }
   ],
-  "syncedAt": "2026-12-24T13:13:09.674Z",
+  "syncedAt": "2026-12-24T13:52:00.314Z",
   "warnings": [],
   "items": [
     {
@@ -1834,6 +1848,40 @@
       }
     },
     {
+      "id": "oceanbase/pyseekdb#287",
+      "repo": "oceanbase/pyseekdb",
+      "number": 287,
+      "project": "seekdb",
+      "kind": "pr",
+      "title": "feat: make the fulltext index optional and allow adding it later",
+      "own": true,
+      "state": "open",
+      "created": "2026-11-03T02:40:52Z",
+      "updated": "2026-12-03T13:23:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "7d73db297febe23c69ae54fc95f704bc77ffa2c7",
+        "additions": 244,
+        "deletions": 8,
+        "files": 5,
+        "commits": 2,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
       "id": "agentscope-ai/agentscope-java#3927",
       "repo": "agentscope-ai/agentscope-java",
       "number": 3927,
@@ -1903,6 +1951,34 @@
           "blocked": 0,
           "problems": []
         }
+      }
+    },
+    {
+      "id": "oceanbase/seekdb#2382",
+      "repo": "oceanbase/seekdb",
+      "number": 2382,
+      "project": "seekdb",
+      "kind": "pr",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "own": true,
+      "state": "merged",
+      "created": "2026-11-02T03:26:56Z",
+      "updated": "2026-11-02T11:53:19Z",
+      "closed": "2026-11-02T10:50:14Z",
+      "mergedAt": "2026-11-02T10:50:14Z",
+      "comments": 2,
+      "related": [
+        2233
+      ],
+      "detail": {
+        "sha": "f290cee43a398071594f7ebc58965123bf576852",
+        "additions": 88,
+        "deletions": 7,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": "approved",
+        "ci": null
       }
     }
   ],
@@ -2818,6 +2894,46 @@
       "ref": "agentscope-ai/agentscope-java#4078"
     },
     {
+      "id": "oceanbase/pyseekdb:pr:287",
+      "project": "seekdb",
+      "repo": "oceanbase/pyseekdb",
+      "at": "2026-11-03T02:40:52Z",
+      "kind": "pr",
+      "title": "feat: make the fulltext index optional and allow adding it later",
+      "url": "https://github.com/oceanbase/pyseekdb/pull/287",
+      "ref": "oceanbase/pyseekdb#287"
+    },
+    {
+      "id": "oceanbase/seekdb:merged:2382",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T10:50:14Z",
+      "kind": "merged",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "url": "https://github.com/oceanbase/seekdb/pull/2382",
+      "ref": "oceanbase/seekdb#2382"
+    },
+    {
+      "id": "oceanbase/seekdb:commit:cfdb1d850f77957151cbca67986bd89585fdf8bb",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T18:50:13.000+08:00",
+      "kind": "commit",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion (#2382)",
+      "url": "https://github.com/oceanbase/seekdb/commit/cfdb1d850f77957151cbca67986bd89585fdf8bb"
+    },
+    {
+      "id": "oceanbase/seekdb:approved:5734913492",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T10:07:35Z",
+      "kind": "approved",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "url": "https://github.com/oceanbase/seekdb/pull/2382#pullrequestreview-5734913492",
+      "ref": "oceanbase/seekdb#2382",
+      "actor": "footka"
+    },
+    {
       "id": "agentscope-ai/agentscope-java:pr:3927",
       "project": "agentscope",
       "repo": "agentscope-ai/agentscope-java",
@@ -2847,6 +2963,49 @@
       "title": "perf(core): parse session event payloads only when a reader consumes them",
       "url": "https://github.com/agentscope-ai/agentscope-java/pull/3926",
       "ref": "agentscope-ai/agentscope-java#3926"
+    },
+    {
+      "id": "oceanbase/seekdb:review:5731855501",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T03:39:04Z",
+      "kind": "review",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "url": "https://github.com/oceanbase/seekdb/pull/2382#pullrequestreview-5731855501",
+      "ref": "oceanbase/seekdb#2382",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "oceanbase/seekdb:comment:4438714899",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T03:39:03Z",
+      "kind": "comment",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "url": "https://github.com/oceanbase/seekdb/pull/2382#discussion_r4438714899",
+      "ref": "oceanbase/seekdb#2382",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "oceanbase/seekdb:comment:6568326310",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T03:27:01Z",
+      "kind": "comment",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "url": "https://github.com/oceanbase/seekdb/pull/2382#issuecomment-6568326310",
+      "ref": "oceanbase/seekdb#2382",
+      "actor": "CLAassistant"
+    },
+    {
+      "id": "oceanbase/seekdb:pr:2382",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-11-02T03:26:56Z",
+      "kind": "pr",
+      "title": "feat(hybrid-search): support per-route weights in RRF fusion",
+      "url": "https://github.com/oceanbase/seekdb/pull/2382",
+      "ref": "oceanbase/seekdb#2382"
     }
   ],
   "refreshed": "2026-12-23T14:15:31.891Z"
