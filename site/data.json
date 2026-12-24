@@ -222,12 +222,8 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T15:37:57.289Z",
-  "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "seekdb:commits"
-  ],
+  "syncedAt": "2026-12-24T15:52:33.722Z",
+  "warnings": [],
   "items": [
     {
       "id": "backstage/backstage#37891",
@@ -253,11 +249,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 32,
           "bad": 0,
-          "pending": 2,
-          "good": 27,
+          "pending": 0,
+          "good": 29,
           "blocked": 0,
           "problems": []
         }
@@ -2211,6 +2207,16 @@
     }
   ],
   "events": [
+    {
+      "id": "backstage/backstage:ci_success:37891-2026-12-24T15:51:25.705Z",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2026-12-24T15:51:25.705Z",
+      "kind": "ci_success",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "url": "https://github.com/backstage/backstage/pull/37891/checks",
+      "ref": "backstage/backstage#37891"
+    },
     {
       "id": "prometheus/prometheus:ci_success:21018-2026-12-24T15:37:16.533Z",
       "project": "prometheus",
