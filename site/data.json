@@ -222,9 +222,47 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T15:23:38.727Z",
-  "warnings": [],
+  "syncedAt": "2026-12-24T15:37:57.289Z",
+  "warnings": [
+    "agentscope:commits",
+    "apache:commits",
+    "seekdb:commits"
+  ],
   "items": [
+    {
+      "id": "backstage/backstage#37891",
+      "repo": "backstage/backstage",
+      "number": 37891,
+      "project": "backstage",
+      "kind": "pr",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T15:26:13Z",
+      "updated": "2026-12-24T15:26:59Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "c7f25d00ac0939178a7926fb82e01f63eddf9006",
+        "additions": 29,
+        "deletions": 11,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 32,
+          "bad": 0,
+          "pending": 2,
+          "good": 27,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "etcd-io/etcd#23202",
       "repo": "etcd-io/etcd",
@@ -285,11 +323,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 30,
+          "state": "success",
+          "total": 34,
           "bad": 0,
-          "pending": 14,
-          "good": 11,
+          "pending": 0,
+          "good": 27,
           "blocked": 0,
           "problems": []
         }
@@ -1300,7 +1338,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -2173,6 +2211,26 @@
     }
   ],
   "events": [
+    {
+      "id": "prometheus/prometheus:ci_success:21018-2026-12-24T15:37:16.533Z",
+      "project": "prometheus",
+      "repo": "prometheus/prometheus",
+      "at": "2026-12-24T15:37:16.533Z",
+      "kind": "ci_success",
+      "title": "util/strutil: reject invalid Unicode scalar escapes in Unquote",
+      "url": "https://github.com/prometheus/prometheus/pull/21018/checks",
+      "ref": "prometheus/prometheus#21018"
+    },
+    {
+      "id": "backstage/backstage:pr:37891",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2026-12-24T15:26:13Z",
+      "kind": "pr",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "url": "https://github.com/backstage/backstage/pull/37891",
+      "ref": "backstage/backstage#37891"
+    },
     {
       "id": "etcd-io/etcd:pr:23202",
       "project": "etcd",
