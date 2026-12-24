@@ -184,6 +184,7 @@ test('split searches above 1000, abort on incomplete result',async()=>{
 
 test('multiple searches never double-count a PR and optional outages preserve history',async()=>{
   const mock=async path=>{
+    if(path.includes('/issues/7/events'))return [];
     if(path.startsWith('/search/issues'))return {total_count:1,items:[raw]};
     if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
     if(path.includes('events/public'))return [];
@@ -247,6 +248,51 @@ test('only actual CI state transitions add events, even if the PR update date is
   assert.equal(data.items[0].detail.ci.state,'failure');
   const next=await collect(result,mock);
   assert.deepEqual(result.events,next.events);
+});
+
+test('draft transitions use the timeline even when the search index is stale',async()=>{
+  const data=snapshot([classify({...raw,draft:true})],[],t);
+  data.refreshed=new Date().toISOString();
+  const readyAt='2026-01-01T13:00:00Z';
+  let requests=0;
+  const mock=async path=>{
+    if(path.startsWith('/search/issues'))return {total_count:1,items:[{...raw,draft:true}]};
+    if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
+    if(path.includes('events/public'))return [{actor:user,created_at:readyAt,id:'feed',repo:{name:repo},
+      type:'PullRequestEvent',public:true,payload:{action:'ready_for_review',number:7}}];
+    if(path.endsWith('/pulls/7'))return {...pull,draft:false};
+    if(path.includes('/issues/7/events')) {
+      requests++;
+      return [
+        {event:'convert_to_draft',created_at:'2026-01-01T12:00:00Z',id:10,actor:user},
+        {event:'ready_for_review',created_at:readyAt,id:11,actor:user},
+        {event:'labeled',created_at:later,id:12,actor:other}
+      ];
+    }
+    if(path.includes('/reviews'))return [];
+    if(path.includes('check-runs'))return {check_runs:[]};
+    if(path.endsWith('/status'))return {statuses:[]};
+    throw new Error('unexpected endpoint '+path);
+  };
+  const result=await collect(data,mock);
+  assert.equal(result.items[0].state,'open');
+  assert.deepEqual(result.warnings,[]);
+  assert.deepEqual(result.events.map(e=>e.kind),['ready_for_review','convert_to_draft','pr']);
+  assert.equal(result.events[0].at,readyAt);
+  assert.equal(result.events[0].url,url);
+  assert.deepEqual((await collect(result,mock)).events,result.events);
+  assert.equal(requests,1);
+  assert.deepEqual((await collect({...result,refreshed:null},mock)).events,result.events);
+  assert.equal(requests,2);
+  const partial=await collect(data,async path=>{
+    if(path.includes('/issues/7/events')) throw new Error('timeline unavailable');
+    return mock(path);
+  });
+  assert.deepEqual(partial.warnings,['stages']);
+  assert.equal(partial.items[0].state,'open');
+  const restored=await collect(partial,mock);
+  assert.deepEqual(restored.warnings,[]);
+  assert.deepEqual(restored.events,result.events);
 });
 
 test('sort offset commit times by instant and avoid a duplicate update on merge',()=>{

@@ -16,6 +16,8 @@ const actions = {
   merged: 'PR 已合并',
   closed: '关闭',
   reopened: '重新打开',
+  ready_for_review: '转为待审',
+  convert_to_draft: '转回草稿',
   changes: '要求修改',
   approved: '审查通过',
   review: '提交审查',
@@ -51,6 +53,7 @@ const notes = {
   comments: '评论',
   events: '公开事件',
   pulls: 'PR 详情',
+  stages: '草稿与待审记录',
   checks: '自动检查',
   status: '提交状态',
   commits: '提交记录',
@@ -89,8 +92,11 @@ const eventTitle = (e) => e.title || e.repo;
 const eventRef = (e) => (e.ref ? ' #' + e.ref.split('#').at(-1) : '');
 const eventName = (e) =>
   (e.actor && e.actor !== data.user ? '@' + e.actor + ' ' : '') + (actions[e.kind] || '更新');
-const eventIcon = (e) =>
-  e.kind === 'closed' ? 'check' : ['review', 'changes', 'discussion'].includes(e.kind) ? 'comment' : e.kind;
+function eventIcon(e) {
+  if (['ready_for_review', 'convert_to_draft'].includes(e.kind)) return 'pr';
+  if (e.kind === 'closed') return 'check';
+  return ['review', 'changes', 'discussion'].includes(e.kind) ? 'comment' : e.kind;
+}
 
 function updateRadarToggle() {
   const paused = $('hero').classList.contains('paused');

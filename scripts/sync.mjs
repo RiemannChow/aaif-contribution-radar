@@ -150,6 +150,16 @@ export async function collect(old, get=request) {
     if(!pr) continue;
     if(row.own) {
       updatePull(row,pr);
+      // A poll can miss both transitions if a PR returns to its original state.
+      // Use GitHub's event IDs and timestamps, not the last edit time.
+      if (daily || prior?.state!==row.state || prior?.updated!==row.updated || old.warnings?.includes('stages')) {
+        const history=await attempt('stages',()=>pages(root+'/issues/'+row.number+'/events',null,10,get));
+        for (const entry of history || []) {
+          if (!['ready_for_review','convert_to_draft'].includes(entry.event)) continue;
+          extra.push(event(entry.event,row.repo,entry.created_at,entry.id,
+            row.title,itemUrl(row),row.id,entry.actor?.login));
+        }
+      }
       if(before && before!==row.detail.sha) extra.push(event('push',row.repo,pr.updated_at,
         row.detail.sha,row.title,pr.html_url+'/commits/'+row.detail.sha,row.id,user));
     }

@@ -168,6 +168,9 @@ export function snapshot(rows, events, syncedAt, warnings=[]) {
   const lifecycle=valid.flatMap(itemEvents);
   // The public feed may provide a second, title-less PR update for a merge.
   const changes=new Set(lifecycle.map(e=>e.ref+'@'+Date.parse(e.at)));
+  for (const e of events) {
+    if (e?.kind==='ready_for_review' || e?.kind==='convert_to_draft') changes.add(e.ref+'@'+Date.parse(e.at));
+  }
   for (const e of [...events, ...lifecycle]) {
     if (!e || !publicRepo(e.repo)) continue;
     if (e.kind==='update' && changes.has(e.ref+'@'+Date.parse(e.at))) continue;

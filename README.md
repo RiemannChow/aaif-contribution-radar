@@ -24,7 +24,7 @@ RiemannChow 的个人开源贡献看板，跟踪 4 组共 31 个项目。原来�
 - 「独立项目」包含 [AgentScope](https://github.com/agentscope-ai)，按 `agentscope-ai` 组织追踪，包括 AgentScope Java。[OceanBase seekdb](https://github.com/oceanbase/seekdb) 按主仓库和 pyseekdb、seekdb-go、seekdb-js、seekdb-bindings 追踪。其他 OceanBase 仓库不计入。
 - 个人 fork 的推送不计为上游贡献，已知 PR 的新提交会按 head 变化记录。
 - PR、Issue 按作者和创建时间统计。只有 GitHub 返回合并时间才标为已合并。CI 汇总已报告的 checks 和 statuses，审查展示人工反馈。两者都不能替代上游维护者的合并决定。
-- 动态包括本人新建的 PR、Issue，相关评论、审查、关闭和合并，以及能够检索到的公开提交与事件。机器人评论默认排除。时间以北京时间显示。CI 状态变化按采集程序观察到的时间记录。
+- 动态包括本人新建的 PR、Issue，相关评论、审查、关闭和合并，以及能够检索到的公开提交与事件。PR 转为待审或转回草稿时，按 GitHub 事件时间记录。机器人评论默认排除。时间以北京时间显示。CI 状态变化按采集程序观察到的时间记录。
 - 数据只保留必要的公开元数据和链接，不保存评论正文、完整事件载荷或访问令牌。搜索有索引延迟。[公开事件接口](https://docs.github.com/en/rest/activity/events) 的历史窗口和事件类型有限，短时间内多次更新可能合并成一次。已归档历史不会因搜索暂时漏项而自动清除。
 
 ## 同步与部署
