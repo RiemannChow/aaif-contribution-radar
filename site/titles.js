@@ -1,6 +1,10 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'argoproj/argo-workflows#18265': [
+    'fix: preserve whole days in long workflow durations',
+    '修复工作流运行满一周后时长漏算整天的问题'
+  ],
   'backstage/backstage#37891': [
     'fix(integration): preserve GitLab subgroups named blob in file URLs',
     '修复 GitLab 子组名为 blob 时的文件路径解析'
