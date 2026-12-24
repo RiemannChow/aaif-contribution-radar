@@ -52,9 +52,301 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-24T00:26:22.905Z",
+  "syncedAt": "2026-12-24T01:30:38.937Z",
   "warnings": [],
   "items": [
+    {
+      "id": "openresponses/openresponses#103",
+      "repo": "openresponses/openresponses",
+      "number": 103,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Report SSE event names that disagree with the payload type",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T01:24:37Z",
+      "updated": "2026-12-24T01:24:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "57998167dd507da603514300b8ec0a36cd52ca02",
+        "additions": 39,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "openenv/openenv#1944",
+      "repo": "openenv/OpenEnv",
+      "number": 1944,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(envs): use environment build contexts in five Docker workflows",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T01:22:36Z",
+      "updated": "2026-12-24T01:22:54Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        1924
+      ],
+      "detail": {
+        "sha": "7b667f4a382c0086bf5aed4ded02ce0001b32ff1",
+        "additions": 18,
+        "deletions": 16,
+        "files": 12,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "aaif-goose/vscode-goose#89",
+      "repo": "aaif-goose/vscode-goose",
+      "number": 89,
+      "project": "goose",
+      "kind": "pr",
+      "title": "fix: keep the active Goose chat local to its VS Code workspace",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T01:18:24Z",
+      "updated": "2026-12-24T01:18:24Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        85
+      ],
+      "detail": {
+        "sha": "dad379e434c22b1bc9759e832f2a8b053be6bd4f",
+        "additions": 39,
+        "deletions": 12,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "openresponses/openresponses#102",
+      "repo": "openresponses/openresponses",
+      "number": 102,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Preserve HTTP error bodies when streaming cannot start",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T01:16:22Z",
+      "updated": "2026-12-24T01:16:27Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "2e173ee591936770dc55858f94ac4afd041927fb",
+        "additions": 52,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "theagentrouter/agent-router#3357",
+      "repo": "theagentrouter/agent-router",
+      "number": 3357,
+      "project": "router",
+      "kind": "pr",
+      "title": "fix(translator): preserve Mistral context truncation in Messages and Responses",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T01:14:15Z",
+      "updated": "2026-12-24T01:15:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        3353
+      ],
+      "detail": {
+        "sha": "1e7abf7c0ec2060f08c81dea77597b913f93671d",
+        "additions": 5,
+        "deletions": 3,
+        "files": 5,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "modelcontextprotocol/registry#2055",
+      "repo": "modelcontextprotocol/registry",
+      "number": 2055,
+      "project": "mcp",
+      "kind": "pr",
+      "title": "fix(publisher): normalize GitHub SSH and shorthand package repositories",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T00:48:18Z",
+      "updated": "2026-12-24T00:48:18Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "42ff991ce190e3b2f2d3dc397813959631d0d40e",
+        "additions": 33,
+        "deletions": 12,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "modelcontextprotocol/registry#2054",
+      "repo": "modelcontextprotocol/registry",
+      "number": 2054,
+      "project": "mcp",
+      "kind": "pr",
+      "title": "fix(publisher): reject ambiguous validate arguments before reading a file",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T00:43:40Z",
+      "updated": "2026-12-24T00:56:20Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "f10d9a179af99f4047797490e70c954fe221873a",
+        "additions": 59,
+        "deletions": 17,
+        "files": 2,
+        "commits": 2,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "aaif-goose/vscode-goose#88",
+      "repo": "aaif-goose/vscode-goose",
+      "number": 88,
+      "project": "goose",
+      "kind": "pr",
+      "title": "fix(context): exclude unselected lines from editor attachments",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T00:41:38Z",
+      "updated": "2026-12-24T00:41:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "39d8dfd2c5c1ac67f0a16f77deff0da70e19c9f7",
+        "additions": 40,
+        "deletions": 6,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "aaif-goose/vscode-goose#87",
+      "repo": "aaif-goose/vscode-goose",
+      "number": 87,
+      "project": "goose",
+      "kind": "pr",
+      "title": "fix(acp): preserve UTF-8 across stdout chunk boundaries",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T00:39:01Z",
+      "updated": "2026-12-24T00:39:01Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "5caa0c150d63376d490f1a3a542c143a51dfdde1",
+        "additions": 14,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
     {
       "id": "modelcontextprotocol/registry#2052",
       "repo": "modelcontextprotocol/registry",
@@ -1281,7 +1573,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-22T16:48:08Z",
-      "updated": "2026-12-22T16:48:30Z",
+      "updated": "2026-12-24T01:09:01Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -1325,6 +1617,149 @@
     }
   ],
   "events": [
+    {
+      "id": "openresponses/openresponses:pr:103",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-24T01:24:37Z",
+      "kind": "pr",
+      "title": "[openresponses] Report SSE event names that disagree with the payload type",
+      "url": "https://github.com/openresponses/openresponses/pull/103",
+      "ref": "openresponses/openresponses#103"
+    },
+    {
+      "id": "openenv/openenv:pr:1944",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-24T01:22:36Z",
+      "kind": "pr",
+      "title": "fix(envs): use environment build contexts in five Docker workflows",
+      "url": "https://github.com/openenv/OpenEnv/pull/1944",
+      "ref": "openenv/openenv#1944"
+    },
+    {
+      "id": "aaif-goose/vscode-goose:pr:89",
+      "project": "goose",
+      "repo": "aaif-goose/vscode-goose",
+      "at": "2026-12-24T01:18:24Z",
+      "kind": "pr",
+      "title": "fix: keep the active Goose chat local to its VS Code workspace",
+      "url": "https://github.com/aaif-goose/vscode-goose/pull/89",
+      "ref": "aaif-goose/vscode-goose#89"
+    },
+    {
+      "id": "openresponses/openresponses:pr:102",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-24T01:16:22Z",
+      "kind": "pr",
+      "title": "[openresponses] Preserve HTTP error bodies when streaming cannot start",
+      "url": "https://github.com/openresponses/openresponses/pull/102",
+      "ref": "openresponses/openresponses#102"
+    },
+    {
+      "id": "theagentrouter/agent-router:pr:3357",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2026-12-24T01:14:15Z",
+      "kind": "pr",
+      "title": "fix(translator): preserve Mistral context truncation in Messages and Responses",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3357",
+      "ref": "theagentrouter/agent-router#3357"
+    },
+    {
+      "id": "openenv/openenv:comment:5040608328",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-24T01:09:01Z",
+      "kind": "comment",
+      "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
+      "url": "https://github.com/openenv/OpenEnv/pull/1915#discussion_r5040608328",
+      "ref": "openenv/openenv#1915",
+      "actor": "Gavin-Meng"
+    },
+    {
+      "id": "openenv/openenv:comment:5040608341",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-24T01:09:01Z",
+      "kind": "comment",
+      "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
+      "url": "https://github.com/openenv/OpenEnv/pull/1915#discussion_r5040608341",
+      "ref": "openenv/openenv#1915",
+      "actor": "Gavin-Meng"
+    },
+    {
+      "id": "openenv/openenv:review:6489308483",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2026-12-24T01:09:01Z",
+      "kind": "review",
+      "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
+      "url": "https://github.com/openenv/OpenEnv/pull/1915#pullrequestreview-6489308483",
+      "ref": "openenv/openenv#1915",
+      "actor": "Gavin-Meng"
+    },
+    {
+      "id": "modelcontextprotocol/registry:pr:2055",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-24T00:48:18Z",
+      "kind": "pr",
+      "title": "fix(publisher): normalize GitHub SSH and shorthand package repositories",
+      "url": "https://github.com/modelcontextprotocol/registry/pull/2055",
+      "ref": "modelcontextprotocol/registry#2055"
+    },
+    {
+      "id": "modelcontextprotocol/registry:pr:2054",
+      "project": "mcp",
+      "repo": "modelcontextprotocol/registry",
+      "at": "2026-12-24T00:43:40Z",
+      "kind": "pr",
+      "title": "fix(publisher): reject ambiguous validate arguments before reading a file",
+      "url": "https://github.com/modelcontextprotocol/registry/pull/2054",
+      "ref": "modelcontextprotocol/registry#2054"
+    },
+    {
+      "id": "aaif-goose/vscode-goose:pr:88",
+      "project": "goose",
+      "repo": "aaif-goose/vscode-goose",
+      "at": "2026-12-24T00:41:38Z",
+      "kind": "pr",
+      "title": "fix(context): exclude unselected lines from editor attachments",
+      "url": "https://github.com/aaif-goose/vscode-goose/pull/88",
+      "ref": "aaif-goose/vscode-goose#88"
+    },
+    {
+      "id": "aaif-goose/vscode-goose:pr:87",
+      "project": "goose",
+      "repo": "aaif-goose/vscode-goose",
+      "at": "2026-12-24T00:39:01Z",
+      "kind": "pr",
+      "title": "fix(acp): preserve UTF-8 across stdout chunk boundaries",
+      "url": "https://github.com/aaif-goose/vscode-goose/pull/87",
+      "ref": "aaif-goose/vscode-goose#87"
+    },
+    {
+      "id": "agentgateway/benchmarks:fork:24661270759",
+      "project": "gateway",
+      "repo": "agentgateway/benchmarks",
+      "at": "2026-12-24T00:32:52Z",
+      "kind": "fork",
+      "title": "agentgateway/benchmarks",
+      "url": "https://github.com/agentgateway/benchmarks",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "aaif-goose/vscode-goose:fork:24661122167",
+      "project": "goose",
+      "repo": "aaif-goose/vscode-goose",
+      "at": "2026-12-24T00:31:20Z",
+      "kind": "fork",
+      "title": "aaif-goose/vscode-goose",
+      "url": "https://github.com/aaif-goose/vscode-goose",
+      "actor": "RiemannChow"
+    },
     {
       "id": "opensandbox-group/opensandbox:review:6486211304",
       "project": "sandbox",
