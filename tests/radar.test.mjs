@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { config, projectOf, classify, updatePull, reviewState, checkState, interaction,
   fromCommit, fromPublicEvent, itemEvents, snapshot } from '../scripts/radar.mjs';
-import { collect, search } from '../scripts/sync.mjs';
+import { collect, search, request } from '../scripts/sync.mjs';
 import {displayTitle} from '../site/titles.js';
 import { escape, radar } from '../site/graphics.js';
 import { projectCounts } from '../site/projects.js';
@@ -133,6 +133,44 @@ test('public events and commits are scoped, de-duplicated and persist across ref
   const history=snapshot([row],[e,e,...initial.events,fromCommit(commit)],later);
   assert.equal(history.events.length,3);
   assert.deepEqual(snapshot([row],history.events,later),history);
+});
+
+test('retry an incomplete commit search without publishing the partial page', async()=>{
+  const replies=[{incomplete_results:true,items:['partial']},{total_count:1,items:['complete']}];
+  const paths=[];
+  const get=path=>request(path,async url=>{
+    paths.push(url);
+    return Response.json(replies.shift());
+  },async()=>{});
+  assert.deepEqual(await search('commits','author:'+config.user,get),['complete']);
+  assert.equal(paths.length,2);
+  assert.equal(paths[0],paths[1]);
+});
+
+test('retry a short search limit, and keep PR requests working after a long limit',async()=>{
+  const waits=[];
+  const wait=async ms=>waits.push(ms);
+  const limited=seconds=>new Response(null,{status:403,headers:{
+    'x-ratelimit-remaining':'0','retry-after':String(seconds)
+  }});
+  const responses=[limited(3),Response.json({items:[]})];
+  const path='/search/commits?q=test';
+  await request(path,async()=>responses.shift(),wait);
+  assert.deepEqual(waits,[3000]);
+  await assert.rejects(()=>request(path,async()=>limited(180),wait),/HTTP 403/);
+  assert.deepEqual(waits,[3000]);
+  assert.deepEqual(await request('/repos/oceanbase/seekdb/pulls/2382',
+    async()=>Response.json({merged:true}),wait),{merged:true});
+});
+
+test('a timed out search is retried, persistent partial results still fail',async()=>{
+  let attempts=0;
+  const get=path=>request(path,async()=>{
+    if (++attempts===1) throw new DOMException('timeout','TimeoutError');
+    return Response.json({incomplete_results:true,items:[]});
+  },async()=>{});
+  await assert.rejects(()=>search('commits','author:'+config.user,get),/incomplete search/);
+  assert.equal(attempts,3);
 });
 
 test('split searches above 1000, abort on incomplete result',async()=>{

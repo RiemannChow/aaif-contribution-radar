@@ -10,16 +10,36 @@ const delay = ms => new Promise(resolve=>setTimeout(resolve,ms));
 const limit = 720;
 let budget = limit;
 
-async function request(path) {
-  if (--budget < 0) throw new Error('request budget exhausted');
+export async function request(path, fetcher=fetch, wait=delay) {
+  const searching=path.startsWith('/search/');
   const headers = {Accept:'application/vnd.github+json', 'User-Agent':'aaif-contribution-radar'};
   if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
   for (let i=0;i<3;i++) {
-    const res = await fetch('https://api.github.com'+path,{headers,signal:AbortSignal.timeout(22000)});
-    if (res.ok) return res.json();
-    if (res.headers.get('x-ratelimit-remaining') === '0') budget=0;
-    if (res.status < 500 || i===2) throw new Error('HTTP '+res.status);
-    await delay(1200*(i+1));
+    if (--budget < 0) throw new Error('request budget exhausted');
+    let pause=1200*(i+1);
+    try {
+      const res=await fetcher('https://api.github.com'+path,{headers,signal:AbortSignal.timeout(22000)});
+      if (res.ok) {
+        const data=await res.json();
+        // Return the final partial response to search() so it can reject
+        // the page and preserve the last snapshot for this project.
+        if (!searching || !data.incomplete_results || i===2) return data;
+      } else {
+        const exhausted=res.headers.get('x-ratelimit-remaining')==='0';
+        // Search and the endpoints for PR details have separate quotas.
+        if (!searching && exhausted) budget=0;
+        const retry=Number(res.headers.get('retry-after'))*1000;
+        const reset=Number(res.headers.get('x-ratelimit-reset'))*1000-Date.now();
+        const limited=searching && (res.status===429 || res.status===403) &&
+          (retry>0 || (exhausted && reset>0));
+        if (limited) pause=Math.max(pause,retry || reset+1000);
+        if (i===2 || pause>65000 || (!limited && res.status<500))
+          throw new Error('HTTP '+res.status);
+      }
+    } catch (err) {
+      if (!searching || i===2 || !(err.name==='TimeoutError' || err instanceof TypeError)) throw err;
+    }
+    await wait(pause);
   }
 }
 
