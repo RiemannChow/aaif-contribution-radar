@@ -1,6 +1,30 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'helm/helm#33175': [
+    'fix(strvals): pass trailing empty paths to the --set-file reader',
+    '让 --set-file 正确处理末尾缺失的文件路径'
+  ],
+  'kubernetes/kubernetes#145336': [
+    'client-go: search all inline structs in JSONPath field lookup',
+    '修复 JSONPath 漏查多个内嵌结构体字段的问题'
+  ],
+  'cert-manager/cert-manager#9832': [
+    'Resolve paths against the absolute configuration file directory',
+    '用配置文件所在目录的绝对路径解析相对引用'
+  ],
+  'etcd-io/etcd#23201': [
+    'etcdctl defrag ignores a positional endpoint and runs against configured endpoints',
+    'etcdctl defrag 会忽略误作位置参数的端点地址'
+  ],
+  'etcd-io/etcd#23202': [
+    'etcdctl: reject positional arguments to defrag',
+    '拒绝 defrag 的位置参数，避免操作错误的端点'
+  ],
+  'prometheus/prometheus#21018': [
+    'util/strutil: reject invalid Unicode scalar escapes in Unquote',
+    '修复 Unquote 静默接受非法 Unicode 转义的问题'
+  ],
   'oceanbase/seekdb#2382': [
     'feat(hybrid-search): support per-route weights in RRF fusion',
     '混合检索支持为 RRF 融合的各路结果单独设置权重'
