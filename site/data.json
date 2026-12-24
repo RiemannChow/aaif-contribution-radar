@@ -52,7 +52,7 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-23T18:41:17.879Z",
+  "syncedAt": "2026-12-24T00:26:22.905Z",
   "warnings": [],
   "items": [
     {
@@ -603,7 +603,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-23T13:10:53Z",
-      "updated": "2026-12-23T13:14:19Z",
+      "updated": "2026-12-23T20:10:19Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -637,7 +637,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-23T13:10:25Z",
-      "updated": "2026-12-23T13:12:09Z",
+      "updated": "2026-12-23T20:10:21Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -1325,6 +1325,28 @@
     }
   ],
   "events": [
+    {
+      "id": "opensandbox-group/opensandbox:review:6486211304",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-23T20:10:21Z",
+      "kind": "review",
+      "title": "test(cli): account for macOS PENDIN after restoring a PTY",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4103#pullrequestreview-6486211304",
+      "ref": "opensandbox-group/opensandbox#4103",
+      "actor": "noxlys"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:review:6486210885",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-23T20:10:19Z",
+      "kind": "review",
+      "title": "fix(cli): preserve escape sequences in redirected raw text",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4104#pullrequestreview-6486210885",
+      "ref": "opensandbox-group/opensandbox#4104",
+      "actor": "noxlys"
+    },
     {
       "id": "modelcontextprotocol/registry:ci_success:2051-2026-12-23T18:40:46.017Z",
       "project": "mcp",
