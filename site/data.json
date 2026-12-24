@@ -222,9 +222,129 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T14:54:41.807Z",
+  "syncedAt": "2026-12-24T15:23:38.727Z",
   "warnings": [],
   "items": [
+    {
+      "id": "etcd-io/etcd#23202",
+      "repo": "etcd-io/etcd",
+      "number": 23202,
+      "project": "etcd",
+      "kind": "pr",
+      "title": "etcdctl: reject positional arguments to defrag",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T15:17:40Z",
+      "updated": "2026-12-24T15:17:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        23201
+      ],
+      "detail": {
+        "sha": "9eae0e6d9f81dd6ce57ab87511024d04274ed6a5",
+        "additions": 51,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "prometheus/prometheus#21018",
+      "repo": "prometheus/prometheus",
+      "number": 21018,
+      "project": "prometheus",
+      "kind": "pr",
+      "title": "util/strutil: reject invalid Unicode scalar escapes in Unquote",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T15:17:40Z",
+      "updated": "2026-12-24T15:17:41Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "a4c32d85c56eff184f9aa9cbeb4bd7a340736cd0",
+        "additions": 4,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 30,
+          "bad": 0,
+          "pending": 14,
+          "good": 11,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "etcd-io/etcd#23201",
+      "repo": "etcd-io/etcd",
+      "number": 23201,
+      "project": "etcd",
+      "kind": "issue",
+      "title": "etcdctl defrag ignores a positional endpoint and runs against configured endpoints",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T15:05:11Z",
+      "updated": "2026-12-24T15:05:11Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "cert-manager/cert-manager#9832",
+      "repo": "cert-manager/cert-manager",
+      "number": 9832,
+      "project": "cert-manager",
+      "kind": "pr",
+      "title": "Resolve paths against the absolute configuration file directory",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T15:03:02Z",
+      "updated": "2026-12-24T15:03:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "639fee73358148c8241e88700ffd880a3fdf7d27",
+        "additions": 36,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 2,
+          "bad": 0,
+          "pending": 1,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "helm/helm#33175",
       "repo": "helm/helm",
@@ -1180,7 +1300,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -2053,6 +2173,117 @@
     }
   ],
   "events": [
+    {
+      "id": "etcd-io/etcd:pr:23202",
+      "project": "etcd",
+      "repo": "etcd-io/etcd",
+      "at": "2026-12-24T15:17:40Z",
+      "kind": "pr",
+      "title": "etcdctl: reject positional arguments to defrag",
+      "url": "https://github.com/etcd-io/etcd/pull/23202",
+      "ref": "etcd-io/etcd#23202"
+    },
+    {
+      "id": "prometheus/prometheus:pr:21018",
+      "project": "prometheus",
+      "repo": "prometheus/prometheus",
+      "at": "2026-12-24T15:17:40Z",
+      "kind": "pr",
+      "title": "util/strutil: reject invalid Unicode scalar escapes in Unquote",
+      "url": "https://github.com/prometheus/prometheus/pull/21018",
+      "ref": "prometheus/prometheus#21018"
+    },
+    {
+      "id": "etcd-io/etcd:update:24747932874",
+      "project": "etcd",
+      "repo": "etcd-io/etcd",
+      "at": "2026-12-24T15:05:13Z",
+      "kind": "update",
+      "title": "etcdctl defrag ignores a positional endpoint and runs against configured endpoints",
+      "url": "https://github.com/etcd-io/etcd/issues/23201",
+      "ref": "etcd-io/etcd#23201",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "etcd-io/etcd:issue:23201",
+      "project": "etcd",
+      "repo": "etcd-io/etcd",
+      "at": "2026-12-24T15:05:11Z",
+      "kind": "issue",
+      "title": "etcdctl defrag ignores a positional endpoint and runs against configured endpoints",
+      "url": "https://github.com/etcd-io/etcd/issues/23201",
+      "ref": "etcd-io/etcd#23201"
+    },
+    {
+      "id": "cert-manager/cert-manager:pr:9832",
+      "project": "cert-manager",
+      "repo": "cert-manager/cert-manager",
+      "at": "2026-12-24T15:03:02Z",
+      "kind": "pr",
+      "title": "Resolve paths against the absolute configuration file directory",
+      "url": "https://github.com/cert-manager/cert-manager/pull/9832",
+      "ref": "cert-manager/cert-manager#9832"
+    },
+    {
+      "id": "argoproj/argo-workflows:fork:24746866895",
+      "project": "argo",
+      "repo": "argoproj/argo-workflows",
+      "at": "2026-12-24T14:55:19Z",
+      "kind": "fork",
+      "title": "argoproj/argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "backstage/backstage:fork:24746865123",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2026-12-24T14:55:19Z",
+      "kind": "fork",
+      "title": "backstage/backstage",
+      "url": "https://github.com/backstage/backstage",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "containerd/containerd:fork:24746865870",
+      "project": "containerd",
+      "repo": "containerd/containerd",
+      "at": "2026-12-24T14:55:19Z",
+      "kind": "fork",
+      "title": "containerd/containerd",
+      "url": "https://github.com/containerd/containerd",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "crossplane/crossplane:fork:24746866350",
+      "project": "crossplane",
+      "repo": "crossplane/crossplane",
+      "at": "2026-12-24T14:55:19Z",
+      "kind": "fork",
+      "title": "crossplane/crossplane",
+      "url": "https://github.com/crossplane/crossplane",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "etcd-io/etcd:fork:24746865818",
+      "project": "etcd",
+      "repo": "etcd-io/etcd",
+      "at": "2026-12-24T14:55:19Z",
+      "kind": "fork",
+      "title": "etcd-io/etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "open-telemetry/opentelemetry-collector:fork:24746865163",
+      "project": "opentelemetry",
+      "repo": "open-telemetry/opentelemetry-collector",
+      "at": "2026-12-24T14:55:19Z",
+      "kind": "fork",
+      "title": "open-telemetry/opentelemetry-collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "actor": "RiemannChow"
+    },
     {
       "id": "helm/helm:pr:33175",
       "project": "helm",
