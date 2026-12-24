@@ -1,6 +1,10 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'opensandbox-group/opensandbox#4120': [
+    'fix(cli): keep command log pages without a tail cursor',
+    '修复命令日志缺少下一页位置时丢失末页内容的问题'
+  ],
   'openresponses/openresponses#103': [
     '[openresponses] Report SSE event names that disagree with the payload type',
     '检测 SSE 事件名与正文类型不一致的问题'
