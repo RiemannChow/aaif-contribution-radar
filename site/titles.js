@@ -1,6 +1,10 @@
 // Use a translation only for the matching repository, number and original title.
 // New or renamed contributions always display their current GitHub title.
 const captions = {
+  'backstage/backstage#37891': [
+    'fix(integration): preserve GitLab subgroups named blob in file URLs',
+    '修复 GitLab 子组名为 blob 时的文件路径解析'
+  ],
   'helm/helm#33175': [
     'fix(strvals): pass trailing empty paths to the --set-file reader',
     '让 --set-file 正确处理末尾缺失的文件路径'
