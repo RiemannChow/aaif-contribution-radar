@@ -222,7 +222,7 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T16:26:25.021Z",
+  "syncedAt": "2026-12-24T17:51:39.912Z",
   "warnings": [],
   "items": [
     {
@@ -233,12 +233,12 @@
       "kind": "pr",
       "title": "fix: preserve whole days in long workflow durations",
       "own": true,
-      "state": "draft",
+      "state": "open",
       "created": "2026-12-24T16:22:31Z",
-      "updated": "2026-12-24T16:23:01Z",
+      "updated": "2026-12-24T17:30:30Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 3,
       "related": [],
       "detail": {
         "sha": "4d3283a8a3d58447f7520019e2f50098b4a0d037",
@@ -249,11 +249,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 49,
+          "state": "success",
+          "total": 58,
           "bad": 0,
-          "pending": 37,
-          "good": 9,
+          "pending": 0,
+          "good": 55,
           "blocked": 0,
           "problems": []
         }
@@ -303,7 +303,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-24T15:17:40Z",
-      "updated": "2026-12-24T15:17:56Z",
+      "updated": "2026-12-24T17:13:22Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -2241,6 +2241,38 @@
     }
   ],
   "events": [
+    {
+      "id": "argoproj/argo-workflows:ci_success:18265-2026-12-24T17:50:56.493Z",
+      "project": "argo",
+      "repo": "argoproj/argo-workflows",
+      "at": "2026-12-24T17:50:56.493Z",
+      "kind": "ci_success",
+      "title": "fix: preserve whole days in long workflow durations",
+      "url": "https://github.com/argoproj/argo-workflows/pull/18265/checks",
+      "ref": "argoproj/argo-workflows#18265"
+    },
+    {
+      "id": "etcd-io/etcd:review:6499135291",
+      "project": "etcd",
+      "repo": "etcd-io/etcd",
+      "at": "2026-12-24T17:13:22Z",
+      "kind": "review",
+      "title": "etcdctl: reject positional arguments to defrag",
+      "url": "https://github.com/etcd-io/etcd/pull/23202#pullrequestreview-6499135291",
+      "ref": "etcd-io/etcd#23202",
+      "actor": "Pranav-error"
+    },
+    {
+      "id": "argoproj/argo-workflows:ready_for_review:40603439485",
+      "project": "argo",
+      "repo": "argoproj/argo-workflows",
+      "at": "2026-12-24T17:03:48Z",
+      "kind": "ready_for_review",
+      "title": "fix: preserve whole days in long workflow durations",
+      "url": "https://github.com/argoproj/argo-workflows/pull/18265",
+      "ref": "argoproj/argo-workflows#18265",
+      "actor": "RiemannChow"
+    },
     {
       "id": "argoproj/argo-workflows:pr:18265",
       "project": "argo",
