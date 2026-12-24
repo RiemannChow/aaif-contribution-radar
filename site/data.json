@@ -52,9 +52,43 @@
       "repo": "agentgateway/agentgateway"
     }
   ],
-  "syncedAt": "2026-12-24T01:30:38.937Z",
+  "syncedAt": "2026-12-24T01:46:41.041Z",
   "warnings": [],
   "items": [
+    {
+      "id": "opensandbox-group/opensandbox#4120",
+      "repo": "opensandbox-group/OpenSandbox",
+      "number": 4120,
+      "project": "sandbox",
+      "kind": "pr",
+      "title": "fix(cli): keep command log pages without a tail cursor",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-24T01:44:10Z",
+      "updated": "2026-12-24T01:44:27Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "c0212d381f589d870f4620ad7bf0c0083adfe82d",
+        "additions": 38,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "openresponses/openresponses#103",
       "repo": "openresponses/openresponses",
@@ -1617,6 +1651,16 @@
     }
   ],
   "events": [
+    {
+      "id": "opensandbox-group/opensandbox:pr:4120",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-24T01:44:10Z",
+      "kind": "pr",
+      "title": "fix(cli): keep command log pages without a tail cursor",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4120",
+      "ref": "opensandbox-group/opensandbox#4120"
+    },
     {
       "id": "openresponses/openresponses:pr:103",
       "project": "responses",
