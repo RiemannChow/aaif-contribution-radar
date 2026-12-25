@@ -222,9 +222,37 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-25T15:17:01.901Z",
+  "syncedAt": "2026-12-25T16:50:23.767Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/seatunnel#14306",
+      "repo": "apache/seatunnel",
+      "number": 14306,
+      "project": "seatunnel",
+      "kind": "pr",
+      "title": "[Fix][Transform-V2] Clamp large SUBSTRING and INSERT lengths without overflowing",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T16:47:40Z",
+      "updated": "2026-12-25T16:47:40Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        14297
+      ],
+      "detail": {
+        "sha": "0ec446cfa855f7f61a766b7b6b04622827ebe71a",
+        "additions": 49,
+        "deletions": 5,
+        "files": 5,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
     {
       "id": "apache/seatunnel#14297",
       "repo": "apache/seatunnel",
@@ -1809,7 +1837,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -2682,6 +2710,16 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/seatunnel:pr:14306",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T16:47:40Z",
+      "kind": "pr",
+      "title": "[Fix][Transform-V2] Clamp large SUBSTRING and INSERT lengths without overflowing",
+      "url": "https://github.com/apache/seatunnel/pull/14306",
+      "ref": "apache/seatunnel#14306"
+    },
     {
       "id": "apache/seatunnel:update:24864574436",
       "project": "seatunnel",
