@@ -222,12 +222,8 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-25T02:44:19.168Z",
-  "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "seekdb:commits"
-  ],
+  "syncedAt": "2026-12-25T07:44:11.856Z",
+  "warnings": [],
   "items": [
     {
       "id": "apache/doris#72516",
@@ -289,11 +285,11 @@
       "kind": "pr",
       "title": "fix: close the input stream if copyToFileAndClose cannot create the target directory",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-25T01:37:53Z",
-      "updated": "2026-12-25T02:08:21Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-25T02:56:00Z",
+      "closed": "2026-12-25T02:55:34Z",
+      "mergedAt": "2026-12-25T02:55:34Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -375,11 +371,11 @@
       "kind": "pr",
       "title": "fix: reject binary byte suffixes without a unit prefix",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-25T01:03:06Z",
-      "updated": "2026-12-25T02:08:13Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-25T02:54:29Z",
+      "closed": "2026-12-25T02:53:49Z",
+      "mergedAt": "2026-12-25T02:53:49Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -409,11 +405,11 @@
       "kind": "pr",
       "title": "fix: preserve the default URI scheme when a query includes another URI",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-25T01:03:06Z",
-      "updated": "2026-12-25T02:08:17Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-25T02:52:44Z",
+      "closed": "2026-12-25T02:52:15Z",
+      "mergedAt": "2026-12-25T02:52:15Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -2372,7 +2368,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -2408,7 +2404,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -2451,6 +2447,63 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:merged:21315",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-25T02:55:34Z",
+      "kind": "merged",
+      "title": "fix: close the input stream if copyToFileAndClose cannot create the target directory",
+      "url": "https://github.com/apache/druid/pull/21315",
+      "ref": "apache/druid#21315"
+    },
+    {
+      "id": "apache/druid:commit:1de29187b485e05d787cf9a59dbd41e0d5e28044",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-25T10:55:33.000+08:00",
+      "kind": "commit",
+      "title": "fix: close the input stream if copyToFileAndClose cannot create the target directory (#21315)",
+      "url": "https://github.com/apache/druid/commit/1de29187b485e05d787cf9a59dbd41e0d5e28044"
+    },
+    {
+      "id": "apache/druid:merged:21313",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-25T02:53:49Z",
+      "kind": "merged",
+      "title": "fix: reject binary byte suffixes without a unit prefix",
+      "url": "https://github.com/apache/druid/pull/21313",
+      "ref": "apache/druid#21313"
+    },
+    {
+      "id": "apache/druid:commit:98fd9e54b8b040c365aadc57e719728c673f2400",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-25T10:53:48.000+08:00",
+      "kind": "commit",
+      "title": "fix: reject binary byte suffixes without a unit prefix (#21313)",
+      "url": "https://github.com/apache/druid/commit/98fd9e54b8b040c365aadc57e719728c673f2400"
+    },
+    {
+      "id": "apache/druid:merged:21314",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-25T02:52:15Z",
+      "kind": "merged",
+      "title": "fix: preserve the default URI scheme when a query includes another URI",
+      "url": "https://github.com/apache/druid/pull/21314",
+      "ref": "apache/druid#21314"
+    },
+    {
+      "id": "apache/druid:commit:bdab54fd61e1bb842e045d7fefdb3b5c690ae23f",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-25T10:52:14.000+08:00",
+      "kind": "commit",
+      "title": "fix: preserve the default URI scheme when a query includes another URI (#21314)",
+      "url": "https://github.com/apache/druid/commit/bdab54fd61e1bb842e045d7fefdb3b5c690ae23f"
+    },
     {
       "id": "apache/doris:pr:72516",
       "project": "doris",
