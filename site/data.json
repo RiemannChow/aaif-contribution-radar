@@ -222,7 +222,7 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-25T14:45:23.907Z",
+  "syncedAt": "2026-12-25T15:17:01.901Z",
   "warnings": [],
   "items": [
     {
@@ -1809,7 +1809,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -2603,7 +2603,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -2639,7 +2639,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4369,5 +4369,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "refreshed": "2026-12-24T14:54:41.807Z"
+  "refreshed": "2026-12-25T15:17:01.901Z"
 }
