@@ -222,9 +222,25 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-25T16:50:23.767Z",
+  "syncedAt": "2026-12-25T17:40:21.603Z",
   "warnings": [],
   "items": [
+    {
+      "id": "agentscope-ai/agentscope#5104",
+      "repo": "agentscope-ai/agentscope",
+      "number": 5104,
+      "project": "agentscope",
+      "kind": "issue",
+      "title": "[Bug]: A malformed cron weekday can schedule daily runs instead of failing validation",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T17:22:56Z",
+      "updated": "2026-12-25T17:33:03Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": []
+    },
     {
       "id": "apache/seatunnel#14306",
       "repo": "apache/seatunnel",
@@ -235,7 +251,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T16:47:40Z",
-      "updated": "2026-12-25T16:47:40Z",
+      "updated": "2026-12-25T17:13:25Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -250,7 +266,17 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "action",
+          "total": 4,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 1,
+          "problems": [
+            "Build"
+          ]
+        }
       }
     },
     {
@@ -2710,6 +2736,49 @@
     }
   ],
   "events": [
+    {
+      "id": "agentscope-ai/agentscope:comment:8072374576",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-25T17:32:50Z",
+      "kind": "comment",
+      "title": "[Bug]: A malformed cron weekday can schedule daily runs instead of failing validation",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5104#issuecomment-8072374576",
+      "ref": "agentscope-ai/agentscope#5104",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope:update:24876941521",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-25T17:22:57Z",
+      "kind": "update",
+      "title": "[Bug]: A malformed cron weekday can schedule daily runs instead of failing validation",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5104",
+      "ref": "agentscope-ai/agentscope#5104",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope:issue:5104",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-25T17:22:56Z",
+      "kind": "issue",
+      "title": "[Bug]: A malformed cron weekday can schedule daily runs instead of failing validation",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5104",
+      "ref": "agentscope-ai/agentscope#5104"
+    },
+    {
+      "id": "apache/seatunnel:review:6509209207",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T16:51:24Z",
+      "kind": "review",
+      "title": "[Fix][Transform-V2] Clamp large SUBSTRING and INSERT lengths without overflowing",
+      "url": "https://github.com/apache/seatunnel/pull/14306#pullrequestreview-6509209207",
+      "ref": "apache/seatunnel#14306",
+      "actor": "DaZuiZui"
+    },
     {
       "id": "apache/seatunnel:pr:14306",
       "project": "seatunnel",
