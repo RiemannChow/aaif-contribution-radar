@@ -222,9 +222,244 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-25T07:44:11.856Z",
+  "syncedAt": "2026-12-25T14:45:23.907Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/seatunnel#14297",
+      "repo": "apache/seatunnel",
+      "number": 14297,
+      "project": "seatunnel",
+      "kind": "issue",
+      "title": "[Bug] [Transform-V2] Large lengths overflow in SUBSTRING and INSERT",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T14:38:01Z",
+      "updated": "2026-12-25T14:38:01Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/seatunnel#14298",
+      "repo": "apache/seatunnel",
+      "number": 14298,
+      "project": "seatunnel",
+      "kind": "issue",
+      "title": "[Bug] [Transform-V2] LEFT and RIGHT can return half of a supplementary character",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T14:38:01Z",
+      "updated": "2026-12-25T14:38:01Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/dolphinscheduler#19018",
+      "repo": "apache/dolphinscheduler",
+      "number": 19018,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19015][Common] Return snapshots from DAG neighbor lookups",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T14:27:36Z",
+      "updated": "2026-12-25T14:27:41Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        19015
+      ],
+      "detail": {
+        "sha": "41e088f13c28ea3a45e8dad28891cb9abc6bfb6b",
+        "additions": 37,
+        "deletions": 8,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19019",
+      "repo": "apache/dolphinscheduler",
+      "number": 19019,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19016][Common] Preserve milliseconds when converting time zones",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T14:27:36Z",
+      "updated": "2026-12-25T14:27:37Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19016
+      ],
+      "detail": {
+        "sha": "0fdd6b601078180ab8d2daa6cb5e805c27a61ea5",
+        "additions": 9,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/doris#72605",
+      "repo": "apache/doris",
+      "number": 72605,
+      "project": "doris",
+      "kind": "pr",
+      "title": "[fix](nereids) Return NULL when folding SPLIT_PART with the minimum INT position",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T14:27:36Z",
+      "updated": "2026-12-25T14:27:37Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "166a88fef06994522e48f1c8be58d5dbc2629199",
+        "additions": 16,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19015",
+      "repo": "apache/dolphinscheduler",
+      "number": 19015,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Common] Modifying the result of a DAG neighbor lookup changes the graph",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T13:11:07Z",
+      "updated": "2026-12-25T13:11:29Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/dolphinscheduler#19016",
+      "repo": "apache/dolphinscheduler",
+      "number": 19016,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Common] Time zone conversion drops milliseconds",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T13:11:07Z",
+      "updated": "2026-12-25T13:11:31Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/iceberg#19711",
+      "repo": "apache/iceberg",
+      "number": 19711,
+      "project": "iceberg",
+      "kind": "pr",
+      "title": "API, Kafka Connect: Preserve the UTC date for instants before 1970",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T13:03:53Z",
+      "updated": "2026-12-25T13:04:13Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "a1d69dc53bc6e07f96a9d6a0cdb099d57fbd5b07",
+        "additions": 20,
+        "deletions": 3,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 41,
+          "bad": 1,
+          "pending": 0,
+          "good": 40,
+          "blocked": 0,
+          "problems": [
+            "delta-conversion-scala-2-13-tests (17, pull_request)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/iceberg#19710",
+      "repo": "apache/iceberg",
+      "number": 19710,
+      "project": "iceberg",
+      "kind": "pr",
+      "title": "API: Reject overflowing time values instead of decoding them as midnight",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-25T13:02:22Z",
+      "updated": "2026-12-25T13:03:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "125ea3255fbba185964c6fb94732221f69f47be3",
+        "additions": 22,
+        "deletions": 3,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 41,
+          "bad": 2,
+          "pending": 0,
+          "good": 28,
+          "blocked": 0,
+          "problems": [
+            "flink-scala-2-12-tests (17, pull_request, 1.20)",
+            "spark-tests (17, pull_request, 3.5, 2.13, core)"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/doris#72516",
       "repo": "apache/doris",
@@ -475,7 +710,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-24T15:26:13Z",
-      "updated": "2026-12-24T15:26:59Z",
+      "updated": "2026-12-25T07:47:38Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -1574,7 +1809,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -2447,6 +2682,203 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/seatunnel:update:24864574436",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T14:38:03Z",
+      "kind": "update",
+      "title": "[Bug] [Transform-V2] Large lengths overflow in SUBSTRING and INSERT",
+      "url": "https://github.com/apache/seatunnel/issues/14297",
+      "ref": "apache/seatunnel#14297",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/seatunnel:update:24864574674",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T14:38:03Z",
+      "kind": "update",
+      "title": "[Bug] [Transform-V2] LEFT and RIGHT can return half of a supplementary character",
+      "url": "https://github.com/apache/seatunnel/issues/14298",
+      "ref": "apache/seatunnel#14298",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/seatunnel:fork:24864575607",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T14:38:01Z",
+      "kind": "fork",
+      "title": "apache/seatunnel",
+      "url": "https://github.com/apache/seatunnel",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/seatunnel:issue:14297",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T14:38:01Z",
+      "kind": "issue",
+      "title": "[Bug] [Transform-V2] Large lengths overflow in SUBSTRING and INSERT",
+      "url": "https://github.com/apache/seatunnel/issues/14297",
+      "ref": "apache/seatunnel#14297"
+    },
+    {
+      "id": "apache/seatunnel:issue:14298",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-25T14:38:01Z",
+      "kind": "issue",
+      "title": "[Bug] [Transform-V2] LEFT and RIGHT can return half of a supplementary character",
+      "url": "https://github.com/apache/seatunnel/issues/14298",
+      "ref": "apache/seatunnel#14298"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19018",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T14:27:36Z",
+      "kind": "pr",
+      "title": "[Fix-19015][Common] Return snapshots from DAG neighbor lookups",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19018",
+      "ref": "apache/dolphinscheduler#19018"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19019",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T14:27:36Z",
+      "kind": "pr",
+      "title": "[Fix-19016][Common] Preserve milliseconds when converting time zones",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19019",
+      "ref": "apache/dolphinscheduler#19019"
+    },
+    {
+      "id": "apache/doris:pr:72605",
+      "project": "doris",
+      "repo": "apache/doris",
+      "at": "2026-12-25T14:27:36Z",
+      "kind": "pr",
+      "title": "[fix](nereids) Return NULL when folding SPLIT_PART with the minimum INT position",
+      "url": "https://github.com/apache/doris/pull/72605",
+      "ref": "apache/doris#72605"
+    },
+    {
+      "id": "apache/dolphinscheduler:update:24858113335",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:11:09Z",
+      "kind": "update",
+      "title": "[Bug] [Common] Modifying the result of a DAG neighbor lookup changes the graph",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19015",
+      "ref": "apache/dolphinscheduler#19015",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dolphinscheduler:update:24858113633",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:11:09Z",
+      "kind": "update",
+      "title": "[Bug] [Common] Modifying the result of a DAG neighbor lookup changes the graph",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19015",
+      "ref": "apache/dolphinscheduler#19015",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dolphinscheduler:update:24858112591",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:11:08Z",
+      "kind": "update",
+      "title": "[Bug] [Common] Time zone conversion drops milliseconds",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19016",
+      "ref": "apache/dolphinscheduler#19016",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dolphinscheduler:update:24858112853",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:11:08Z",
+      "kind": "update",
+      "title": "[Bug] [Common] Time zone conversion drops milliseconds",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19016",
+      "ref": "apache/dolphinscheduler#19016",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19015",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:11:07Z",
+      "kind": "issue",
+      "title": "[Bug] [Common] Modifying the result of a DAG neighbor lookup changes the graph",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19015",
+      "ref": "apache/dolphinscheduler#19015"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19016",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:11:07Z",
+      "kind": "issue",
+      "title": "[Bug] [Common] Time zone conversion drops milliseconds",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19016",
+      "ref": "apache/dolphinscheduler#19016"
+    },
+    {
+      "id": "apache/iceberg:pr:19711",
+      "project": "iceberg",
+      "repo": "apache/iceberg",
+      "at": "2026-12-25T13:03:53Z",
+      "kind": "pr",
+      "title": "API, Kafka Connect: Preserve the UTC date for instants before 1970",
+      "url": "https://github.com/apache/iceberg/pull/19711",
+      "ref": "apache/iceberg#19711"
+    },
+    {
+      "id": "apache/airflow:fork:24857569322",
+      "project": "airflow",
+      "repo": "apache/airflow",
+      "at": "2026-12-25T13:03:52Z",
+      "kind": "fork",
+      "title": "apache/airflow",
+      "url": "https://github.com/apache/airflow",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dolphinscheduler:fork:24857569341",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-25T13:03:52Z",
+      "kind": "fork",
+      "title": "apache/dolphinscheduler",
+      "url": "https://github.com/apache/dolphinscheduler",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/iceberg:pr:19710",
+      "project": "iceberg",
+      "repo": "apache/iceberg",
+      "at": "2026-12-25T13:02:22Z",
+      "kind": "pr",
+      "title": "API: Reject overflowing time values instead of decoding them as midnight",
+      "url": "https://github.com/apache/iceberg/pull/19710",
+      "ref": "apache/iceberg#19710"
+    },
+    {
+      "id": "backstage/backstage:review:6505654779",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2026-12-25T07:47:38Z",
+      "kind": "review",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "url": "https://github.com/backstage/backstage/pull/37891#pullrequestreview-6505654779",
+      "ref": "backstage/backstage#37891",
+      "actor": "harshkumarse92-ship-it"
+    },
     {
       "id": "apache/druid:merged:21315",
       "project": "druid",
