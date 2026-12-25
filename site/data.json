@@ -222,7 +222,7 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-24T17:51:39.912Z",
+  "syncedAt": "2026-12-25T00:52:21.478Z",
   "warnings": [],
   "items": [
     {
@@ -235,7 +235,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-24T16:22:31Z",
-      "updated": "2026-12-24T17:30:30Z",
+      "updated": "2026-12-24T21:31:21Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -423,7 +423,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-24T14:22:02Z",
-      "updated": "2026-12-24T14:22:07Z",
+      "updated": "2026-12-25T00:18:52Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2241,6 +2241,28 @@
     }
   ],
   "events": [
+    {
+      "id": "helm/helm:review:6502334876",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-25T00:18:52Z",
+      "kind": "review",
+      "title": "fix(strvals): pass trailing empty paths to the --set-file reader",
+      "url": "https://github.com/helm/helm/pull/33175#pullrequestreview-6502334876",
+      "ref": "helm/helm#33175",
+      "actor": "Sun-Wukhan"
+    },
+    {
+      "id": "argoproj/argo-workflows:review:6501243543",
+      "project": "argo",
+      "repo": "argoproj/argo-workflows",
+      "at": "2026-12-24T21:31:21Z",
+      "kind": "review",
+      "title": "fix: preserve whole days in long workflow durations",
+      "url": "https://github.com/argoproj/argo-workflows/pull/18265#pullrequestreview-6501243543",
+      "ref": "argoproj/argo-workflows#18265",
+      "actor": "abhisheksharma2411"
+    },
     {
       "id": "argoproj/argo-workflows:ci_success:18265-2026-12-24T17:50:56.493Z",
       "project": "argo",
