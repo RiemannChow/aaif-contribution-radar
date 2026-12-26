@@ -366,8 +366,12 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T09:45:58.752Z",
-  "warnings": [],
+  "syncedAt": "2026-12-26T13:49:53.648Z",
+  "warnings": [
+    "agentscope:commits",
+    "apache:commits",
+    "independent:commits"
+  ],
   "items": [
     {
       "id": "apache/dubbo#16887",
@@ -379,10 +383,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T09:37:43Z",
-      "updated": "2026-12-26T09:39:01Z",
+      "updated": "2026-12-26T10:37:40Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16886
       ],
@@ -395,11 +399,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 24,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -605,7 +609,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T07:50:24Z",
-      "updated": "2026-12-26T07:50:24Z",
+      "updated": "2026-12-26T13:37:20Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -613,14 +617,22 @@
         14446
       ],
       "detail": {
-        "sha": "fbc2f6f39a67facaf1a287e25c559c0f6fc34cb1",
+        "sha": "d06f387eb5076ad61217a0f5a32a84970ee0f3c1",
         "additions": 57,
         "deletions": 0,
         "files": 3,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
-        "review": null,
-        "ci": null
+        "review": "approved",
+        "ci": {
+          "state": "pending",
+          "total": 20,
+          "bad": 0,
+          "pending": 14,
+          "good": 5,
+          "blocked": 0,
+          "problems": []
+        }
       }
     },
     {
@@ -717,7 +729,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T06:48:11Z",
-      "updated": "2026-12-26T06:48:11Z",
+      "updated": "2026-12-26T13:37:21Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2940,7 +2952,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3788,7 +3800,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3824,7 +3836,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3867,6 +3879,60 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:ci_success:16887-2026-12-26T13:48:42.448Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T13:48:42.448Z",
+      "kind": "ci_success",
+      "title": "fix(common): honor named time zones when parsing dates",
+      "url": "https://github.com/apache/dubbo/pull/16887/checks",
+      "ref": "apache/dubbo#16887"
+    },
+    {
+      "id": "apache/skywalking:approved:6514774401",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T13:37:20Z",
+      "kind": "approved",
+      "title": "Reject non-positive intervals in the virtual thread scheduler",
+      "url": "https://github.com/apache/skywalking/pull/14447#pullrequestreview-6514774401",
+      "ref": "apache/skywalking#14447",
+      "actor": "wu-sheng"
+    },
+    {
+      "id": "apache/skywalking:push:d06f387eb5076ad61217a0f5a32a84970ee0f3c1",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T13:37:20Z",
+      "kind": "push",
+      "title": "Reject non-positive intervals in the virtual thread scheduler",
+      "url": "https://github.com/apache/skywalking/pull/14447/commits/d06f387eb5076ad61217a0f5a32a84970ee0f3c1",
+      "ref": "apache/skywalking#14447",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/skywalking:review:6513764395",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T10:02:52Z",
+      "kind": "review",
+      "title": "Reject non-positive intervals in the virtual thread scheduler",
+      "url": "https://github.com/apache/skywalking/pull/14447#pullrequestreview-6513764395",
+      "ref": "apache/skywalking#14447",
+      "actor": "wu-sheng"
+    },
+    {
+      "id": "apache/dubbo:comment:8090322289",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T10:02:09Z",
+      "kind": "comment",
+      "title": "fix(common): honor named time zones when parsing dates",
+      "url": "https://github.com/apache/dubbo/pull/16887#issuecomment-8090322289",
+      "ref": "apache/dubbo#16887",
+      "actor": "codecov-commenter"
+    },
     {
       "id": "apache/dubbo:pr:16887",
       "project": "dubbo",
