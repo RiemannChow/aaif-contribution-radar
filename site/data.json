@@ -366,9 +366,89 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T04:00:16.544Z",
+  "syncedAt": "2026-12-26T04:55:38.846Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/rocketmq#11778",
+      "repo": "apache/rocketmq",
+      "number": 11778,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11777] fix(tools): respect the queue end in mqadmin consumeMessage",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T04:52:40Z",
+      "updated": "2026-12-26T04:52:40Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11777
+      ],
+      "detail": {
+        "sha": "6af9940311ab93f0b7431ec41634cd1143707388",
+        "additions": 45,
+        "deletions": 16,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/rocketmq#11777",
+      "repo": "apache/rocketmq",
+      "number": 11777,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] mqadmin consumeMessage can print more than -c when messages arrive during a pull",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T04:46:48Z",
+      "updated": "2026-12-26T04:46:48Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/hudi#21462",
+      "repo": "apache/hudi",
+      "number": 21462,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(common): preserve buffered file state and length across seeks",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T04:31:02Z",
+      "updated": "2026-12-26T04:41:03Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "ced64bc1b4d58640edd5e84a588596f1357080c2",
+        "additions": 53,
+        "deletions": 9,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "action",
+          "total": 2,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "CI (fork)"
+          ]
+        }
+      }
+    },
     {
       "id": "oceanbase/oceanbase#2543",
       "repo": "oceanbase/oceanbase",
@@ -393,13 +473,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 3,
-          "bad": 0,
-          "pending": 2,
+          "state": "failure",
+          "total": 5,
+          "bad": 1,
+          "pending": 1,
           "good": 1,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "setup"
+          ]
         }
       }
     },
@@ -427,11 +509,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 4,
           "bad": 0,
-          "pending": 1,
-          "good": 3,
+          "pending": 0,
+          "good": 4,
           "blocked": 0,
           "problems": []
         }
@@ -571,30 +653,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T03:04:20Z",
-      "updated": "2026-12-26T03:04:20Z",
+      "updated": "2026-12-26T04:22:30Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "a2a47e9d254039cc6ffa24a28735bde6b5f4ef45",
-        "additions": 46,
+        "sha": "bd1e32a0ec9e92340c01b342d5b4a922570c3107",
+        "additions": 71,
         "deletions": 9,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
-          "state": "failure",
+          "state": "pending",
           "total": 31,
-          "bad": 2,
-          "pending": 0,
+          "bad": 0,
+          "pending": 2,
           "good": 28,
           "blocked": 0,
-          "problems": [
-            "ci / coverage-jacoco / coverage-jacoco",
-            "quality-gate"
-          ]
+          "problems": []
         }
       }
     },
@@ -3189,7 +3268,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3225,7 +3304,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3268,6 +3347,109 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/seekdb:ci_success:2905-2026-12-26T04:54:45.058Z",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-26T04:54:45.058Z",
+      "kind": "ci_success",
+      "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions",
+      "url": "https://github.com/oceanbase/seekdb/pull/2905/checks",
+      "ref": "oceanbase/seekdb#2905"
+    },
+    {
+      "id": "oceanbase/oceanbase:ci_failure:2543-2026-12-26T04:54:44.297Z",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-26T04:54:44.297Z",
+      "kind": "ci_failure",
+      "title": "Restore missing CSV fixtures for SQL operator tests",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2543/checks",
+      "ref": "oceanbase/oceanbase#2543"
+    },
+    {
+      "id": "apache/druid:ci_pending:21320-2026-12-26T04:54:43.489Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T04:54:43.489Z",
+      "kind": "ci_pending",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "url": "https://github.com/apache/druid/pull/21320/checks",
+      "ref": "apache/druid#21320"
+    },
+    {
+      "id": "apache/rocketmq:pr:11778",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-26T04:52:40Z",
+      "kind": "pr",
+      "title": "[ISSUE #11777] fix(tools): respect the queue end in mqadmin consumeMessage",
+      "url": "https://github.com/apache/rocketmq/pull/11778",
+      "ref": "apache/rocketmq#11778"
+    },
+    {
+      "id": "apache/rocketmq:issue:11777",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-26T04:46:48Z",
+      "kind": "issue",
+      "title": "[Bug] mqadmin consumeMessage can print more than -c when messages arrive during a pull",
+      "url": "https://github.com/apache/rocketmq/issues/11777",
+      "ref": "apache/rocketmq#11777"
+    },
+    {
+      "id": "apache/hudi:comment:8084744734",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-26T04:41:02Z",
+      "kind": "comment",
+      "title": "fix(common): preserve buffered file state and length across seeks",
+      "url": "https://github.com/apache/hudi/pull/21462#issuecomment-8084744734",
+      "ref": "apache/hudi#21462",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:pr:21462",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-26T04:31:02Z",
+      "kind": "pr",
+      "title": "fix(common): preserve buffered file state and length across seeks",
+      "url": "https://github.com/apache/hudi/pull/21462",
+      "ref": "apache/hudi#21462"
+    },
+    {
+      "id": "apache/druid:approved:6512320003",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T04:22:30Z",
+      "kind": "approved",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "url": "https://github.com/apache/druid/pull/21320#pullrequestreview-6512320003",
+      "ref": "apache/druid#21320",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:push:bd1e32a0ec9e92340c01b342d5b4a922570c3107",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T04:22:30Z",
+      "kind": "push",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "url": "https://github.com/apache/druid/pull/21320/commits/bd1e32a0ec9e92340c01b342d5b4a922570c3107",
+      "ref": "apache/druid#21320",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/hudi:fork:24921142343",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-26T04:19:48Z",
+      "kind": "fork",
+      "title": "apache/hudi",
+      "url": "https://github.com/apache/hudi",
+      "actor": "RiemannChow"
+    },
     {
       "id": "apache/druid:ci_failure:21320-2026-12-26T03:59:28.514Z",
       "project": "druid",
