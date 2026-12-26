@@ -366,9 +366,129 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T03:19:25.006Z",
+  "syncedAt": "2026-12-26T04:00:16.544Z",
   "warnings": [],
   "items": [
+    {
+      "id": "oceanbase/oceanbase#2543",
+      "repo": "oceanbase/oceanbase",
+      "number": 2543,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Restore missing CSV fixtures for SQL operator tests",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:56:17Z",
+      "updated": "2026-12-26T03:56:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "9462e5d23d20c648d02fabd57a2a78b71fe8b557",
+        "additions": 39,
+        "deletions": 0,
+        "files": 7,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/seekdb#2905",
+      "repo": "oceanbase/seekdb",
+      "number": 2905,
+      "project": "seekdb",
+      "kind": "pr",
+      "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:56:17Z",
+      "updated": "2026-12-26T03:56:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4230bd1ca43fed219decff3de25078727d96be3d",
+        "additions": 14,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 4,
+          "bad": 0,
+          "pending": 1,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "goharbor/harbor#24635",
+      "repo": "goharbor/harbor",
+      "number": 24635,
+      "project": "harbor",
+      "kind": "pr",
+      "title": "fix(retry): stop waiting for backoff when the timeout expires",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:36:14Z",
+      "updated": "2026-12-26T03:36:14Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        24634
+      ],
+      "detail": {
+        "sha": "7ac37bf60dbbc89a1921664ccc6ed863d5c1ffe9",
+        "additions": 23,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "goharbor/harbor#24634",
+      "repo": "goharbor/harbor",
+      "number": 24634,
+      "project": "harbor",
+      "kind": "issue",
+      "title": "Retry timeout can expire while the caller is still sleeping through backoff",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:28:39Z",
+      "updated": "2026-12-26T03:28:39Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "istio/istio#63607",
       "repo": "istio/istio",
@@ -465,13 +585,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
-          "bad": 0,
-          "pending": 19,
-          "good": 7,
+          "state": "failure",
+          "total": 31,
+          "bad": 2,
+          "pending": 0,
+          "good": 28,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "ci / coverage-jacoco / coverage-jacoco",
+            "quality-gate"
+          ]
         }
       }
     },
@@ -3145,6 +3268,66 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_failure:21320-2026-12-26T03:59:28.514Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T03:59:28.514Z",
+      "kind": "ci_failure",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "url": "https://github.com/apache/druid/pull/21320/checks",
+      "ref": "apache/druid#21320"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2543",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-26T03:56:17Z",
+      "kind": "pr",
+      "title": "Restore missing CSV fixtures for SQL operator tests",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2543",
+      "ref": "oceanbase/oceanbase#2543"
+    },
+    {
+      "id": "oceanbase/seekdb:pr:2905",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-26T03:56:17Z",
+      "kind": "pr",
+      "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions",
+      "url": "https://github.com/oceanbase/seekdb/pull/2905",
+      "ref": "oceanbase/seekdb#2905"
+    },
+    {
+      "id": "goharbor/harbor:pr:24635",
+      "project": "harbor",
+      "repo": "goharbor/harbor",
+      "at": "2026-12-26T03:36:14Z",
+      "kind": "pr",
+      "title": "fix(retry): stop waiting for backoff when the timeout expires",
+      "url": "https://github.com/goharbor/harbor/pull/24635",
+      "ref": "goharbor/harbor#24635"
+    },
+    {
+      "id": "goharbor/harbor:issue:24634",
+      "project": "harbor",
+      "repo": "goharbor/harbor",
+      "at": "2026-12-26T03:28:39Z",
+      "kind": "issue",
+      "title": "Retry timeout can expire while the caller is still sleeping through backoff",
+      "url": "https://github.com/goharbor/harbor/issues/24634",
+      "ref": "goharbor/harbor#24634"
+    },
+    {
+      "id": "goharbor/harbor:fork:24918021933",
+      "project": "harbor",
+      "repo": "goharbor/harbor",
+      "at": "2026-12-26T03:28:38Z",
+      "kind": "fork",
+      "title": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "actor": "RiemannChow"
+    },
     {
       "id": "istio/istio:comment:8083205114",
       "project": "istio",
