@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-25T17:40:21.603Z",
+  "syncedAt": "2026-12-26T01:49:10.580Z",
   "warnings": [],
   "items": [
     {
@@ -2717,6 +2717,34 @@
       "related": []
     },
     {
+      "id": "apache/pulsar#27547",
+      "repo": "apache/pulsar",
+      "number": 27547,
+      "project": "pulsar",
+      "kind": "pr",
+      "title": "[improve][admin] Add a namespace-scoped topic stats endpoint and admin client API",
+      "own": true,
+      "state": "draft",
+      "created": "2026-11-10T02:34:46Z",
+      "updated": "2026-11-10T02:34:46Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        27328
+      ],
+      "detail": {
+        "sha": "aec0d50b05f5f7abc193bb93c24889892c12f56c",
+        "additions": 368,
+        "deletions": 0,
+        "files": 6,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
       "id": "agentscope-ai/agentscope-java#4078",
       "repo": "agentscope-ai/agentscope-java",
       "number": 4078,
@@ -2776,6 +2804,32 @@
           "blocked": 0,
           "problems": []
         }
+      }
+    },
+    {
+      "id": "apache/pulsar#27324",
+      "repo": "apache/pulsar",
+      "number": 27324,
+      "project": "pulsar",
+      "kind": "pr",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "own": true,
+      "state": "merged",
+      "created": "2026-11-03T02:37:56Z",
+      "updated": "2026-11-12T10:36:07Z",
+      "closed": "2026-11-12T10:36:06Z",
+      "mergedAt": "2026-11-12T10:36:06Z",
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "6d97179720a7f07bdc0a0f9e1988878da4fe7dd3",
+        "additions": 394,
+        "deletions": 118,
+        "files": 5,
+        "commits": 2,
+        "conflict": false,
+        "review": "approved",
+        "ci": null
       }
     },
     {
@@ -4474,6 +4528,102 @@
       "actor": "juruoO-o"
     },
     {
+      "id": "apache/pulsar:commit:2054c2f29a547fc91a96819f4788c5737a752887",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T18:36:06.000+08:00",
+      "kind": "commit",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x (#27324)",
+      "url": "https://github.com/apache/pulsar/commit/2054c2f29a547fc91a96819f4788c5737a752887"
+    },
+    {
+      "id": "apache/pulsar:merged:27324",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T10:36:06Z",
+      "kind": "merged",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324",
+      "ref": "apache/pulsar#27324"
+    },
+    {
+      "id": "apache/pulsar:comment:4548672474",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:36Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4548672474",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:review:5872170305",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:36Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5872170305",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:comment:4548671953",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:33Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4548671953",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:review:5872169625",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:33Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5872169625",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:comment:4548671433",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:30Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4548671433",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:review:5872168934",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:30Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5872168934",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:approved:5872168426",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-12T09:36:28Z",
+      "kind": "approved",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5872168426",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
       "id": "agentscope-ai/agentscope-java:changes:5857514097",
       "project": "agentscope",
       "repo": "agentscope-ai/agentscope-java",
@@ -4483,6 +4633,16 @@
       "url": "https://github.com/agentscope-ai/agentscope-java/pull/4078#pullrequestreview-5857514097",
       "ref": "agentscope-ai/agentscope-java#4078",
       "actor": "juruoO-o"
+    },
+    {
+      "id": "apache/pulsar:pr:27547",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-10T02:34:46Z",
+      "kind": "pr",
+      "title": "[improve][admin] Add a namespace-scoped topic stats endpoint and admin client API",
+      "url": "https://github.com/apache/pulsar/pull/27547",
+      "ref": "apache/pulsar#27547"
     },
     {
       "id": "agentscope-ai/agentscope-java:comment:6738296710",
@@ -4496,6 +4656,17 @@
       "actor": "xihongshichaojidan8"
     },
     {
+      "id": "apache/pulsar:approved:5818550405",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T15:55:50Z",
+      "kind": "approved",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5818550405",
+      "ref": "apache/pulsar#27324",
+      "actor": "codelipenghui"
+    },
+    {
       "id": "agentscope-ai/agentscope-java:pr:4078",
       "project": "agentscope",
       "repo": "agentscope-ai/agentscope-java",
@@ -4506,6 +4677,270 @@
       "ref": "agentscope-ai/agentscope-java#4078"
     },
     {
+      "id": "apache/pulsar:comment:6719079693",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:07:13Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#issuecomment-6719079693",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505511472",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:06:04Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505511472",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817139062",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:06:04Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817139062",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505511402",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:06:01Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505511402",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817138957",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:06:01Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817138957",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505511321",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:59Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505511321",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817138864",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:59Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817138864",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505510796",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:46Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505510796",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817138280",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:46Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817138280",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817138179",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:44Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817138179",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505510699",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:43Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505510699",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505510526",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:39Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505510526",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817137988",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:39Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817137988",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:review:5817137855",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:37Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5817137855",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:comment:4505510377",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-08T08:05:36Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4505510377",
+      "ref": "apache/pulsar#27324",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pulsar:changes:5793543200",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-05T23:20:43Z",
+      "kind": "changes",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5793543200",
+      "ref": "apache/pulsar#27324",
+      "actor": "codelipenghui"
+    },
+    {
+      "id": "apache/pulsar:comment:4487241188",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-05T23:20:43Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4487241188",
+      "ref": "apache/pulsar#27324",
+      "actor": "codelipenghui"
+    },
+    {
+      "id": "apache/pulsar:comment:4487241200",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-05T23:20:43Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4487241200",
+      "ref": "apache/pulsar#27324",
+      "actor": "codelipenghui"
+    },
+    {
+      "id": "apache/pulsar:comment:4487241208",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-05T23:20:43Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4487241208",
+      "ref": "apache/pulsar#27324",
+      "actor": "codelipenghui"
+    },
+    {
+      "id": "apache/pulsar:review:5749375649",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-03T09:02:08Z",
+      "kind": "review",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#pullrequestreview-5749375649",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:comment:4452633282",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-03T09:00:35Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4452633282",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:comment:4452610498",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-03T08:57:58Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4452610498",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:comment:4452602695",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-03T08:57:05Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4452602695",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
+      "id": "apache/pulsar:comment:4452597388",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-03T08:56:26Z",
+      "kind": "comment",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324#discussion_r4452597388",
+      "ref": "apache/pulsar#27324",
+      "actor": "lhotari"
+    },
+    {
       "id": "oceanbase/pyseekdb:pr:287",
       "project": "seekdb",
       "repo": "oceanbase/pyseekdb",
@@ -4514,6 +4949,16 @@
       "title": "feat: make the fulltext index optional and allow adding it later",
       "url": "https://github.com/oceanbase/pyseekdb/pull/287",
       "ref": "oceanbase/pyseekdb#287"
+    },
+    {
+      "id": "apache/pulsar:pr:27324",
+      "project": "pulsar",
+      "repo": "apache/pulsar",
+      "at": "2026-11-03T02:37:56Z",
+      "kind": "pr",
+      "title": "[improve][monitor] Port the ZooKeeper Prometheus stats provider to the Prometheus Java client 1.x",
+      "url": "https://github.com/apache/pulsar/pull/27324",
+      "ref": "apache/pulsar#27324"
     },
     {
       "id": "oceanbase/seekdb:merged:2382",
