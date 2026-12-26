@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T18:56:29.397Z",
+  "syncedAt": "2026-12-26T22:50:49.574Z",
   "warnings": [],
   "items": [
     {
@@ -1536,7 +1536,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T13:03:53Z",
-      "updated": "2026-12-25T13:04:13Z",
+      "updated": "2026-12-26T21:13:44Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -3875,6 +3875,17 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/iceberg:review:6517105087",
+      "project": "iceberg",
+      "repo": "apache/iceberg",
+      "at": "2026-12-26T21:13:43Z",
+      "kind": "review",
+      "title": "API, Kafka Connect: Preserve the UTC date for instants before 1970",
+      "url": "https://github.com/apache/iceberg/pull/19711#pullrequestreview-6517105087",
+      "ref": "apache/iceberg#19711",
+      "actor": "developer-rpai"
+    },
     {
       "id": "apache/seatunnel:comment:8099818928",
       "project": "seatunnel",
