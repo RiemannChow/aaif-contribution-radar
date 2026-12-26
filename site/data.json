@@ -366,9 +366,43 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T04:55:38.846Z",
+  "syncedAt": "2026-12-26T05:14:26.281Z",
   "warnings": [],
   "items": [
+    {
+      "id": "helm/helm#33187",
+      "repo": "helm/helm",
+      "number": 33187,
+      "project": "helm",
+      "kind": "pr",
+      "title": "perf(strvals): avoid copying remaining input for each JSON value",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T05:08:49Z",
+      "updated": "2026-12-26T05:08:54Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "56b0e3c05f29a3b86ed7a962aa916e7aaf62a77f",
+        "additions": 51,
+        "deletions": 45,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/rocketmq#11778",
       "repo": "apache/rocketmq",
@@ -651,11 +685,11 @@
       "kind": "pr",
       "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T03:04:20Z",
-      "updated": "2026-12-26T04:22:30Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-26T04:57:35Z",
+      "closed": "2026-12-26T04:56:31Z",
+      "mergedAt": "2026-12-26T04:56:31Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -3268,7 +3302,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3304,7 +3338,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3347,6 +3381,35 @@
     }
   ],
   "events": [
+    {
+      "id": "helm/helm:pr:33187",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-26T05:08:49Z",
+      "kind": "pr",
+      "title": "perf(strvals): avoid copying remaining input for each JSON value",
+      "url": "https://github.com/helm/helm/pull/33187",
+      "ref": "helm/helm#33187"
+    },
+    {
+      "id": "apache/druid:merged:21320",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T04:56:31Z",
+      "kind": "merged",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "url": "https://github.com/apache/druid/pull/21320",
+      "ref": "apache/druid#21320"
+    },
+    {
+      "id": "apache/druid:commit:ff7b43adee01977aaca555ebedd093b57d1abe9a",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T12:56:30.000+08:00",
+      "kind": "commit",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted (#21320)",
+      "url": "https://github.com/apache/druid/commit/ff7b43adee01977aaca555ebedd093b57d1abe9a"
+    },
     {
       "id": "oceanbase/seekdb:ci_success:2905-2026-12-26T04:54:45.058Z",
       "project": "seekdb",
