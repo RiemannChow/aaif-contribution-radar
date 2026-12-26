@@ -366,9 +366,61 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T09:10:19.376Z",
+  "syncedAt": "2026-12-26T09:45:58.752Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/dubbo#16887",
+      "repo": "apache/dubbo",
+      "number": 16887,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): honor named time zones when parsing dates",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T09:37:43Z",
+      "updated": "2026-12-26T09:39:01Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16886
+      ],
+      "detail": {
+        "sha": "be1037616fa0882340e29ae594566a3c91b11249",
+        "additions": 5,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16886",
+      "repo": "apache/dubbo",
+      "number": 16886,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] DateUtils.parse treats a named GMT zone as the JVM default time zone",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T09:32:18Z",
+      "updated": "2026-12-26T09:32:18Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/pinot#20708",
       "repo": "apache/pinot",
@@ -3815,6 +3867,48 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:pr:16887",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T09:37:43Z",
+      "kind": "pr",
+      "title": "fix(common): honor named time zones when parsing dates",
+      "url": "https://github.com/apache/dubbo/pull/16887",
+      "ref": "apache/dubbo#16887"
+    },
+    {
+      "id": "apache/dubbo:update:24940448996",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T09:32:20Z",
+      "kind": "update",
+      "title": "[Bug] DateUtils.parse treats a named GMT zone as the JVM default time zone",
+      "url": "https://github.com/apache/dubbo/issues/16886",
+      "ref": "apache/dubbo#16886",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:update:24940449209",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T09:32:20Z",
+      "kind": "update",
+      "title": "[Bug] DateUtils.parse treats a named GMT zone as the JVM default time zone",
+      "url": "https://github.com/apache/dubbo/issues/16886",
+      "ref": "apache/dubbo#16886",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:issue:16886",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T09:32:18Z",
+      "kind": "issue",
+      "title": "[Bug] DateUtils.parse treats a named GMT zone as the JVM default time zone",
+      "url": "https://github.com/apache/dubbo/issues/16886",
+      "ref": "apache/dubbo#16886"
+    },
     {
       "id": "apache/pinot:pr:20708",
       "project": "pinot",
