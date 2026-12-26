@@ -11,8 +11,9 @@ for (const p of projects) {
   const exact = p.scope === 'repo';
   const keys = exact ? [p.repo, ...(p.relatedRepos || [])] : [p.repo.split('/')[0]];
   const lookup = exact ? repositories : orgs;
-  // Independent projects may mix organization and exact repository searches.
-  const batch = p.group === 'independent' ? p.id : p.group;
+  // Keep repository qualifiers separate from organization qualifiers.
+  // Combining independent repos in a search does not combine their counts.
+  const batch = p.group === 'independent' && !exact ? p.id : p.group;
   if (!batches.has(batch)) batches.set(batch, []);
   for (const key of keys.map(lower)) {
     if (lookup.has(key)) throw new Error('Duplicate project scope: ' + key);
@@ -22,7 +23,21 @@ for (const p of projects) {
 }
 orgs.set('aaif', 'radar');
 batches.get('aaif').push('org:aaif');
-export const scopes = [...batches].map(([id, terms]) => ({id, query:terms.join(' ')}));
+// Keep each query near the size of the original AAIF and Apache searches.
+// A single large group can span several requests with the same warning label.
+export const scopes = [...batches].flatMap(([id, terms]) => {
+  const chunks = [];
+  let query = '';
+  for (const term of terms) {
+    if (query && query.length + 1 + term.length > 190) {
+      chunks.push({id, query});
+      query = '';
+    }
+    query = query ? query + ' ' + term : term;
+  }
+  if (query) chunks.push({id, query});
+  return chunks;
+});
 export const mine = login => lower(login) === lower(user);
 export const projectOf = repo => repositories.get(lower(repo)) ?? orgs.get(lower(repo?.split('/')[0]));
 export const byDate = (a, b) => Date.parse(b.at)-Date.parse(a.at) || a.id.localeCompare(b.id);

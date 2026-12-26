@@ -1,4 +1,4 @@
-import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-2';
+import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-3';
 import { displayTitle } from './titles.js?v=groups-2';
 import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-2';
 const $ = (id) => document.getElementById(id);
@@ -124,6 +124,7 @@ function renderGroups(counts) {
 function renderProjects(projects) {
   const all = { id: '', name: '全部项目', n: totalPRs(projects) };
   const panel = $('projects');
+  const previous = panel.querySelector('[aria-pressed="true"]')?.dataset.project;
   const focused = panel.contains(document.activeElement) ? document.activeElement.dataset.project : null;
   const sections = projectSections(data, projects, group);
   const button = (p) =>
@@ -137,6 +138,17 @@ function renderProjects(projects) {
   ).join('');
   if (focused != null)
     [...panel.querySelectorAll('button')].find((b) => b.dataset.project === focused)?.focus({ preventScroll: true });
+  // A bookmark or radar click can select a project far down the sidebar.
+  // Scroll only that panel and keep its position during background refreshes.
+  if (project && project !== previous) {
+    const side = panel.parentElement;
+    const selected = panel.querySelector('[aria-pressed="true"]');
+    if (selected && side.clientHeight) {
+      const top = selected.offsetTop - side.scrollTop;
+      if (top < 0 || top + selected.offsetHeight > side.clientHeight)
+        side.scrollTop = selected.offsetTop - (side.clientHeight - selected.offsetHeight) / 2;
+    }
+  }
   $('project').innerHTML = '<option value="">全部项目</option>' + sections.map((s) =>
     `<optgroup label="${esc(s.name)}">${s.projects.map((p) =>
       `<option value="${esc(p.id)}">${esc(p.name)} · ${p.n}</option>`).join('')}</optgroup>`
@@ -418,7 +430,7 @@ function syncInfo() {
   showDialog(`<h2 id="modalTitle">同步状态</h2><p>上次获取于 ${stamp(data.syncedAt, true)}（北京时间）。</p>
     ${data.warnings.length ? `<p class="bad">待更新 · ${data.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
     <p>GitHub Actions 每 30 分钟计划同步一次，排队和索引可能造成延迟。此页每 5 分钟重新读取已发布的快照。</p>
-    <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF、CNCF 和 AgentScope 按项目组织追踪，Apache 和 OceanBase seekdb 按选定仓库追踪。</p>
+    <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF、CNCF 和 AgentScope 按项目组织追踪。Apache 各项目、OceanBase、seekdb 和 OceanSeek 分仓库统计，seekdb 包含配套 SDK。</p>
     <p>PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
     <p>“需跟进”包含有冲突、收到修改请求、检查失败或等待授权的开放 PR。CI 汇总仅反映已报告的检查，时间线记录观察到状态变化的时间。</p>
     ${link(repoURL + '/actions/workflows/radar.yml', '查看同步任务 ' + icon('external'), 'primary')}

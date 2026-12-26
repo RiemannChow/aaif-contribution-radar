@@ -72,8 +72,8 @@ const row=classify(raw);
 const initial=snapshot([row],[],t);
 
 test('all four groups, SDKs, samples and AAIF itself are included',()=>{
-  assert.equal(config.projects.length,31);
-  assert.deepEqual(config.groups.map(g=>config.projects.filter(p=>p.group===g.id).length),[10,10,9,2]);
+  assert.equal(config.projects.length,53);
+  assert.deepEqual(config.groups.map(g=>config.projects.filter(p=>p.group===g.id).length),[10,20,19,4]);
   for(const p of config.projects)assert.equal(projectOf(p.repo),p.id);
   assert.equal(projectOf('A2Aproject/a2a-samples'),'a2a');
   assert.equal(projectOf('aaif/community'),'radar');

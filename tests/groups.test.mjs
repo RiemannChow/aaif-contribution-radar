@@ -16,7 +16,7 @@ const pr = repo => ({...issue(repo), pull_request:{merged_at:at}, closed_at:at, 
 
 test('all project and group identifiers, names and local icons resolve',async()=>{
   const ids = config.projects.map(p=>p.id);
-  assert.equal(new Set(ids).size,31);
+  assert.equal(new Set(ids).size,config.projects.length);
   for (const p of [...config.groups.filter(g=>g.id!=='independent'), ...config.projects]) {
     const filename = logo(p).match(/src="assets\/([^"]+)"/)[1];
     await access(new URL('../site/assets/'+filename,import.meta.url));
@@ -25,18 +25,32 @@ test('all project and group identifiers, names and local icons resolve',async()=
 
 test('exact repositories sharing the Apache owner stay separate',()=>{
   const apache=config.projects.filter(p=>p.group==='apache');
-  assert.equal(apache.length,9);
+  assert.equal(apache.length,19);
   for(const p of apache) assert.equal(projectOf(p.repo.toUpperCase()),p.id);
-  assert.equal(projectOf('apache/spark'),undefined);
+  assert.equal(projectOf('apache/pulsar'),'pulsar');
+  assert.equal(projectOf('apache/pulsar-client-go'),undefined);
   assert.equal(projectOf('apache/kafka-extra'),undefined);
   assert.equal(projectOf('RiemannChow/kafka'),undefined);
   assert.equal(projectOf('agentscope-ai/agentscope-java'),'agentscope');
   assert.equal(projectOf('argoproj/argo-workflows'),'argo');
   assert.equal(projectOf('open-telemetry/opentelemetry-go'),'opentelemetry');
   assert.equal(projectOf('kubernetes/website'),'kubernetes');
-  const owner = scopes.find(s=>s.id==='apache').query;
-  assert.ok(apache.every(p=>owner.split(' ').includes('repo:'+p.repo)));
-  assert.doesNotMatch(owner,/org:/);
+  const repos = scopes.filter(s=>s.id==='apache').flatMap(s=>s.query.split(' '));
+  assert.deepEqual(repos.sort(),apache.map(p=>'repo:'+p.repo).sort());
+});
+
+test('search batches cover every configured organization or repository exactly once',()=>{
+  const terms = config.projects.flatMap(p=>p.scope==='repo'
+    ? [p.repo,...(p.relatedRepos||[])].map(r=>'repo:'+r.toLowerCase())
+    : ['org:'+p.repo.split('/')[0].toLowerCase()]);
+  terms.push('org:aaif');
+  assert.deepEqual(scopes.flatMap(s=>s.query.split(' ')).sort(),terms.sort());
+  for(const {query} of scopes) {
+    assert.ok(query.length>0 && query.length<=190);
+    assert.ok(!query.includes('repo:') || !query.includes('org:'));
+  }
+  assert.equal(projectOf('fluxcd/source-controller'),'flux');
+  assert.equal(projectOf('envoyproxy/gateway'),'envoy');
 });
 
 test('project and group filters keep zeroes, distinguish independent projects and count only PRs',()=>{
@@ -44,34 +58,40 @@ test('project and group filters keep zeroes, distinguish independent projects an
     pr('argoproj/argo-workflows'),issue('apache/kafka'),pr('aaif/site')].map(r=>classify(r));
   const data=snapshot(rows,[],at);
   const counts=projectCounts(data);
-  assert.equal(counts.length,32);
+  assert.equal(counts.length,config.projects.length+1);
   assert.equal(totalPRs(counts),5);
   assert.equal(groupOf(data,'radar'),'aaif');
   assert.equal(counts.find(p=>p.id==='argo').n,2);
   assert.equal(counts.find(p=>p.id==='kafka').n,0);
   const sections=projectSections(data,counts,'apache');
   assert.deepEqual(sections.map(s=>[s.id,s.projects.length,totalPRs(s.projects)]),
-    [['apache',9,1]]);
+    [['apache',19,1]]);
   assert.deepEqual(projectSections(data,counts,'independent')[0].projects.map(p=>[p.id,p.n]),
-    [['agentscope',1],['seekdb',0]]);
+    [['agentscope',1],['oceanbase',0],['seekdb',0],['oceanseek',0]]);
   const cncf=projectSections(data,projectCounts(data,[]),'cncf');
-  assert.equal(cncf[0].projects.length,10);
+  assert.equal(cncf[0].projects.length,20);
   assert.equal(totalPRs(cncf[0].projects),0);
-  assert.equal(projectSections(data,counts).flatMap(s=>s.projects).length,32);
+  assert.equal(projectSections(data,counts).flatMap(s=>s.projects).length,counts.length);
 });
 
-test('seekdb and its SDKs share one independent project, excluding unrelated OceanBase repos',()=>{
+test('OceanBase, seekdb with its SDKs, and OceanSeek have distinct counts and bookmarks',()=>{
   const projects=['seekdb','pyseekdb','seekdb-go','seekdb-js','seekdb-bindings'];
-  const query=scopes.find(s=>s.id==='seekdb').query.split(' ');
   for (const repo of projects) {
     assert.equal(projectOf('oceanbase/'+repo),'seekdb');
-    assert.ok(query.includes('repo:oceanbase/'+repo));
   }
-  assert.equal(projectOf('oceanbase/oceanbase'),undefined);
   assert.equal(projectOf('oceanbase/docker-images'),undefined);
-  const data=snapshot(projects.map(p=>classify(pr('oceanbase/'+p))),[],at);
-  assert.equal(projectCounts(data).find(p=>p.id==='seekdb').n,5);
-  assert.equal(groupOf(data,'seekdb'),'independent');
+  const repos=[...projects,'oceanbase','oceanseek'];
+  const data=snapshot(repos.map(p=>classify(pr('oceanbase/'+p))),[],at);
+  const counts=projectCounts(data);
+  assert.equal(totalPRs(counts),7);
+  for (const [id,name,n] of [['seekdb','seekdb',5],['oceanbase','OceanBase',1],['oceanseek','OceanSeek',1]]) {
+    const project=counts.find(p=>p.id===id);
+    assert.equal(project.name,name);
+    assert.equal(project.n,n);
+    assert.equal(project.repo,'oceanbase/'+id);
+    const params=new URLSearchParams({group:'independent',project:id});
+    assert.deepEqual(selection(data,params),{group:'independent',project:id});
+  }
 });
 
 test('old bookmarks remain usable, mismatched group and project filters cannot hide all data',()=>{
@@ -102,8 +122,12 @@ test('archive, pushes, and commit history apply the same project rules as PRs',(
     html_url:'https://github.com/'+repo+'/commit/abcd',commit:{author:{date:at},message:'change'}});
   assert.equal(commit('apache/kafka').project,'kafka');
   assert.equal(push('agentscope-ai/agentscope-java').project,'agentscope');
-  assert.equal(push('apache/spark'),undefined);
-  assert.equal(commit('apache/spark'),undefined);
+  assert.equal(push('apache/pulsar').project,'pulsar');
+  assert.equal(commit('apache/spark').project,'spark');
+  assert.equal(push('oceanbase/seekdb-go').project,'seekdb');
+  assert.equal(commit('oceanbase/oceanseek').project,'oceanseek');
+  assert.equal(push('oceanbase/oceanbase').project,'oceanbase');
+  assert.equal(commit('apache/kafka-extra'),undefined);
   const data=snapshot([{...classify(issue('apache/flink')),project:'old'}],
     [{...push('apache/kafka'),project:'old'}],at);
   assert.equal(data.items[0].project,'flink');
@@ -122,13 +146,14 @@ test('a failed query in one scope preserves its archive and allows other groups 
       throw new Error('temporary failure');
     const items=path.startsWith('/search/commits')?[]:
       q.includes('org:argoproj')?[issue('argoproj/argo-rollouts')]:
-      q.includes('org:agentscope-ai')?[issue('agentscope-ai/agentscope-java')]:[];
+      q.includes('org:agentscope-ai')?[issue('agentscope-ai/agentscope-java')]:
+      q.includes('repo:apache/pulsar')?[issue('apache/pulsar')]:[];
     return {items,total_count:items.length};
   };
   const data=await collect(initial,mock);
   assert.deepEqual(data.warnings,['apache:own']);
   assert.equal(requests.length,4*scopes.length);
   for (const {query} of scopes) assert.equal(requests.filter(q=>q.includes(query)).length,4);
-  assert.deepEqual(data.items.map(i=>i.project).sort(),['a2a','agentscope','argo','doris']);
-  assert.equal(data.events.length,4);
+  assert.deepEqual(data.items.map(i=>i.project).sort(),['a2a','agentscope','argo','doris','pulsar']);
+  assert.equal(data.events.length,5);
 });

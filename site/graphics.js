@@ -36,9 +36,13 @@ export const escape = (s) =>
     (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]
   );
 const vectors = new Set(['cncf', 'openenv', 'kubernetes', 'helm', 'argo', 'prometheus',
-  'opentelemetry', 'cert-manager', 'etcd', 'containerd', 'backstage', 'crossplane', 'agentscope']);
-const icons = new Set(['dolphinscheduler', 'flink', 'doris']);
+  'opentelemetry', 'cert-manager', 'etcd', 'containerd', 'backstage', 'crossplane',
+  'istio', 'envoy', 'cilium', 'harbor', 'coredns', 'jaeger', 'flux', 'keda', 'vitess', 'tikv',
+  'paimon', 'agentscope']);
+const icons = new Set(['dolphinscheduler', 'flink', 'doris', 'pulsar', 'spark', 'hudi', 'rocketmq']);
 export function logo({ id }) {
+  // OceanSeek's documentation uses the same icon as the OceanBase site.
+  if (id === 'oceanseek') id = 'oceanbase';
   const extension = vectors.has(id) ? 'svg' : icons.has(id) ? 'ico' : 'png';
   const path = id === 'radar' || id === 'aaif' ? 'AAIF_Symbol_Black.svg' : id + '.' + extension;
   return `<img class="logo" alt="" src="assets/${escape(path)}">`;

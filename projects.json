@@ -28,6 +28,16 @@
     {"id":"containerd","group":"cncf","name":"containerd","repo":"containerd/containerd"},
     {"id":"backstage","group":"cncf","name":"Backstage","repo":"backstage/backstage"},
     {"id":"crossplane","group":"cncf","name":"Crossplane","repo":"crossplane/crossplane"},
+    {"id":"istio","group":"cncf","name":"Istio","repo":"istio/istio"},
+    {"id":"envoy","group":"cncf","name":"Envoy","repo":"envoyproxy/envoy"},
+    {"id":"cilium","group":"cncf","name":"Cilium","repo":"cilium/cilium"},
+    {"id":"harbor","group":"cncf","name":"Harbor","repo":"goharbor/harbor"},
+    {"id":"coredns","group":"cncf","name":"CoreDNS","repo":"coredns/coredns"},
+    {"id":"jaeger","group":"cncf","name":"Jaeger","repo":"jaegertracing/jaeger"},
+    {"id":"flux","group":"cncf","name":"Flux","repo":"fluxcd/flux2"},
+    {"id":"keda","group":"cncf","name":"KEDA","repo":"kedacore/keda"},
+    {"id":"vitess","group":"cncf","name":"Vitess","repo":"vitessio/vitess"},
+    {"id":"tikv","group":"cncf","name":"TiKV","repo":"tikv/tikv"},
 
     {"id":"superset","group":"apache","name":"Superset","repo":"apache/superset","scope":"repo"},
     {"id":"airflow","group":"apache","name":"Airflow","repo":"apache/airflow","scope":"repo"},
@@ -38,8 +48,21 @@
     {"id":"iceberg","group":"apache","name":"Iceberg","repo":"apache/iceberg","scope":"repo"},
     {"id":"seatunnel","group":"apache","name":"SeaTunnel","repo":"apache/seatunnel","scope":"repo"},
     {"id":"dolphinscheduler","group":"apache","name":"DolphinScheduler","repo":"apache/dolphinscheduler","scope":"repo"},
+    {"id":"pulsar","group":"apache","name":"Pulsar","repo":"apache/pulsar","scope":"repo"},
+    {"id":"spark","group":"apache","name":"Spark","repo":"apache/spark","scope":"repo"},
+    {"id":"hadoop","group":"apache","name":"Hadoop","repo":"apache/hadoop","scope":"repo"},
+    {"id":"hudi","group":"apache","name":"Hudi","repo":"apache/hudi","scope":"repo"},
+    {"id":"paimon","group":"apache","name":"Paimon","repo":"apache/paimon","scope":"repo"},
+    {"id":"arrow","group":"apache","name":"Arrow","repo":"apache/arrow","scope":"repo"},
+    {"id":"pinot","group":"apache","name":"Pinot","repo":"apache/pinot","scope":"repo"},
+    {"id":"dubbo","group":"apache","name":"Dubbo","repo":"apache/dubbo","scope":"repo"},
+    {"id":"skywalking","group":"apache","name":"SkyWalking","repo":"apache/skywalking","scope":"repo"},
+    {"id":"rocketmq","group":"apache","name":"RocketMQ","repo":"apache/rocketmq","scope":"repo"},
+
     {"id":"agentscope","group":"independent","name":"AgentScope","repo":"agentscope-ai/agentscope"},
-    {"id":"seekdb","group":"independent","name":"OceanBase seekdb","repo":"oceanbase/seekdb","scope":"repo",
-     "relatedRepos":["oceanbase/pyseekdb","oceanbase/seekdb-go","oceanbase/seekdb-js","oceanbase/seekdb-bindings"]}
+    {"id":"oceanbase","group":"independent","name":"OceanBase","repo":"oceanbase/oceanbase","scope":"repo"},
+    {"id":"seekdb","group":"independent","name":"seekdb","repo":"oceanbase/seekdb","scope":"repo",
+     "relatedRepos":["oceanbase/pyseekdb","oceanbase/seekdb-go","oceanbase/seekdb-js","oceanbase/seekdb-bindings"]},
+    {"id":"oceanseek","group":"independent","name":"OceanSeek","repo":"oceanbase/oceanseek","scope":"repo"}
   ]
 }
