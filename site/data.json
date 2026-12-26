@@ -366,9 +366,220 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T01:49:10.580Z",
+  "syncedAt": "2026-12-26T03:19:25.006Z",
   "warnings": [],
   "items": [
+    {
+      "id": "istio/istio#63607",
+      "repo": "istio/istio",
+      "number": 63607,
+      "project": "istio",
+      "kind": "pr",
+      "title": "Reduce duplicate checks in large gateway host intersections",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:10:57Z",
+      "updated": "2026-12-26T03:11:10Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "a44a3fcba9abc80ed2baf84cf014484aa3efa7f6",
+        "additions": 69,
+        "deletions": 6,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 1,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "EasyCLA"
+          ]
+        }
+      }
+    },
+    {
+      "id": "istio/istio#63608",
+      "repo": "istio/istio",
+      "number": 63608,
+      "project": "istio",
+      "kind": "pr",
+      "title": "istioctl: preserve fractional milliseconds in workload latency percentiles",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:10:57Z",
+      "updated": "2026-12-26T03:11:10Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "d77012516bb7b181fb062cba9bbe4a5b33029d41",
+        "additions": 34,
+        "deletions": 2,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 2,
+          "bad": 1,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "EasyCLA"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21320",
+      "repo": "apache/druid",
+      "number": 21320,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T03:04:20Z",
+      "updated": "2026-12-26T03:04:20Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "a2a47e9d254039cc6ffa24a28735bde6b5f4ef45",
+        "additions": 46,
+        "deletions": 9,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 27,
+          "bad": 0,
+          "pending": 19,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "coredns/coredns#8981",
+      "repo": "coredns/coredns",
+      "number": 8981,
+      "project": "coredns",
+      "kind": "pr",
+      "title": "plugin/loadbalance: reduce allocations for weighted address selection",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T02:37:04Z",
+      "updated": "2026-12-26T02:37:05Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "3780e9734d05bf4cc606982f52059d2285d57c50",
+        "additions": 70,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2542",
+      "repo": "oceanbase/oceanbase",
+      "number": 2542,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Report SRS import failure after rollback or upgrade mode rejection",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T02:37:04Z",
+      "updated": "2026-12-26T02:37:04Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "2a2990c0584f95ddc0dacb0b4bf2957a10cad4f4",
+        "additions": 43,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 5,
+          "bad": 2,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": [
+            "setup",
+            "ubuntu-build"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanseek#7",
+      "repo": "oceanbase/oceanseek",
+      "number": 7,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Fix time zone importer exit status on errors and row count mismatches",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T02:37:04Z",
+      "updated": "2026-12-26T02:37:04Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "8b556d3dbbd2fd8773267af3954eac89701008af",
+        "additions": 55,
+        "deletions": 18,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "agentscope-ai/agentscope#5104",
       "repo": "agentscope-ai/agentscope",
@@ -395,7 +606,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T16:47:40Z",
-      "updated": "2026-12-25T17:13:25Z",
+      "updated": "2026-12-26T02:48:24Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2934,6 +3145,139 @@
     }
   ],
   "events": [
+    {
+      "id": "istio/istio:comment:8083205114",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-26T03:11:10Z",
+      "kind": "comment",
+      "title": "Reduce duplicate checks in large gateway host intersections",
+      "url": "https://github.com/istio/istio/pull/63607#issuecomment-8083205114",
+      "ref": "istio/istio#63607",
+      "actor": "istio-testing"
+    },
+    {
+      "id": "istio/istio:comment:8083205126",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-26T03:11:10Z",
+      "kind": "comment",
+      "title": "istioctl: preserve fractional milliseconds in workload latency percentiles",
+      "url": "https://github.com/istio/istio/pull/63608#issuecomment-8083205126",
+      "ref": "istio/istio#63608",
+      "actor": "istio-testing"
+    },
+    {
+      "id": "istio/istio:pr:63607",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-26T03:10:57Z",
+      "kind": "pr",
+      "title": "Reduce duplicate checks in large gateway host intersections",
+      "url": "https://github.com/istio/istio/pull/63607",
+      "ref": "istio/istio#63607"
+    },
+    {
+      "id": "istio/istio:pr:63608",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-26T03:10:57Z",
+      "kind": "pr",
+      "title": "istioctl: preserve fractional milliseconds in workload latency percentiles",
+      "url": "https://github.com/istio/istio/pull/63608",
+      "ref": "istio/istio#63608"
+    },
+    {
+      "id": "apache/druid:pr:21320",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T03:04:20Z",
+      "kind": "pr",
+      "title": "fix: keep queue byte accounting intact when a waiting offer is interrupted",
+      "url": "https://github.com/apache/druid/pull/21320",
+      "ref": "apache/druid#21320"
+    },
+    {
+      "id": "istio/istio:fork:24916514529",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-26T03:04:20Z",
+      "kind": "fork",
+      "title": "istio/istio",
+      "url": "https://github.com/istio/istio",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "coredns/coredns:pr:8981",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-26T02:37:04Z",
+      "kind": "pr",
+      "title": "plugin/loadbalance: reduce allocations for weighted address selection",
+      "url": "https://github.com/coredns/coredns/pull/8981",
+      "ref": "coredns/coredns#8981"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2542",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-26T02:37:04Z",
+      "kind": "pr",
+      "title": "Report SRS import failure after rollback or upgrade mode rejection",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2542",
+      "ref": "oceanbase/oceanbase#2542"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:7",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-26T02:37:04Z",
+      "kind": "pr",
+      "title": "Fix time zone importer exit status on errors and row count mismatches",
+      "url": "https://github.com/oceanbase/oceanseek/pull/7",
+      "ref": "oceanbase/oceanseek#7"
+    },
+    {
+      "id": "coredns/coredns:fork:24914440760",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-26T02:31:16Z",
+      "kind": "fork",
+      "title": "coredns/coredns",
+      "url": "https://github.com/coredns/coredns",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "oceanbase/oceanbase:fork:24914439712",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-26T02:31:16Z",
+      "kind": "fork",
+      "title": "oceanbase/oceanbase",
+      "url": "https://github.com/oceanbase/oceanbase",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "oceanbase/oceanseek:fork:24914440709",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-26T02:31:16Z",
+      "kind": "fork",
+      "title": "oceanbase/oceanseek",
+      "url": "https://github.com/oceanbase/oceanseek",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/seatunnel:review:6511857116",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-26T02:25:11Z",
+      "kind": "review",
+      "title": "[Fix][Transform-V2] Clamp large SUBSTRING and INSERT lengths without overflowing",
+      "url": "https://github.com/apache/seatunnel/pull/14306#pullrequestreview-6511857116",
+      "ref": "apache/seatunnel#14306",
+      "actor": "DanielLeens"
+    },
     {
       "id": "agentscope-ai/agentscope:comment:8072374576",
       "project": "agentscope",
