@@ -366,9 +366,139 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T05:14:26.281Z",
+  "syncedAt": "2026-12-26T06:19:36.857Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/dubbo#16885",
+      "repo": "apache/dubbo",
+      "number": 16885,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): publish the ticker flag before starting the clock thread",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T06:12:20Z",
+      "updated": "2026-12-26T06:13:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16881
+      ],
+      "detail": {
+        "sha": "51522dfeb455a73d389d99cb51d7cebde6f62744",
+        "additions": 8,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20703",
+      "repo": "apache/pinot",
+      "number": 20703,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Prevent SUBSTRING from wrapping the end index for large lengths",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T06:12:20Z",
+      "updated": "2026-12-26T06:12:20Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20702
+      ],
+      "detail": {
+        "sha": "f448494f1dab00fa4a5c0f4cb43f91ef307da305",
+        "additions": 11,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/dubbo#16881",
+      "repo": "apache/dubbo",
+      "number": 16881,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] TimeUtils.currentTimeMillis() can stop advancing after the first call",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T05:57:33Z",
+      "updated": "2026-12-26T06:02:15Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/druid#21322",
+      "repo": "apache/druid",
+      "number": 21322,
+      "project": "druid",
+      "kind": "pr",
+      "title": "perf(processing): bound temporary input for UTF-8 truncation",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T05:37:56Z",
+      "updated": "2026-12-26T05:37:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4df11ce078d8077677e3c810ec162e0f7341b53e",
+        "additions": 23,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 29,
+          "bad": 0,
+          "pending": 2,
+          "good": 26,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20702",
+      "repo": "apache/pinot",
+      "number": 20702,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "SUBSTRING returns an empty string when a positive length overflows the end index",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T05:37:56Z",
+      "updated": "2026-12-26T05:37:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "helm/helm#33187",
       "repo": "helm/helm",
@@ -3381,6 +3511,99 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:pr:16885",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T06:12:20Z",
+      "kind": "pr",
+      "title": "fix(common): publish the ticker flag before starting the clock thread",
+      "url": "https://github.com/apache/dubbo/pull/16885",
+      "ref": "apache/dubbo#16885"
+    },
+    {
+      "id": "apache/pinot:pr:20703",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-26T06:12:20Z",
+      "kind": "pr",
+      "title": "[bugfix] Prevent SUBSTRING from wrapping the end index for large lengths",
+      "url": "https://github.com/apache/pinot/pull/20703",
+      "ref": "apache/pinot#20703"
+    },
+    {
+      "id": "apache/dubbo:comment:8086119606",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T06:02:14Z",
+      "kind": "comment",
+      "title": "[Bug] TimeUtils.currentTimeMillis() can stop advancing after the first call",
+      "url": "https://github.com/apache/dubbo/issues/16881#issuecomment-8086119606",
+      "ref": "apache/dubbo#16881",
+      "actor": "lihanyu1715446406-afk"
+    },
+    {
+      "id": "apache/dubbo:update:24927051036",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T05:57:35Z",
+      "kind": "update",
+      "title": "[Bug] TimeUtils.currentTimeMillis() can stop advancing after the first call",
+      "url": "https://github.com/apache/dubbo/issues/16881",
+      "ref": "apache/dubbo#16881",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:update:24927050821",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T05:57:34Z",
+      "kind": "update",
+      "title": "[Bug] TimeUtils.currentTimeMillis() can stop advancing after the first call",
+      "url": "https://github.com/apache/dubbo/issues/16881",
+      "ref": "apache/dubbo#16881",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:issue:16881",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T05:57:33Z",
+      "kind": "issue",
+      "title": "[Bug] TimeUtils.currentTimeMillis() can stop advancing after the first call",
+      "url": "https://github.com/apache/dubbo/issues/16881",
+      "ref": "apache/dubbo#16881"
+    },
+    {
+      "id": "apache/druid:pr:21322",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T05:37:56Z",
+      "kind": "pr",
+      "title": "perf(processing): bound temporary input for UTF-8 truncation",
+      "url": "https://github.com/apache/druid/pull/21322",
+      "ref": "apache/druid#21322"
+    },
+    {
+      "id": "apache/pinot:fork:24925876576",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-26T05:37:56Z",
+      "kind": "fork",
+      "title": "apache/pinot",
+      "url": "https://github.com/apache/pinot",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pinot:issue:20702",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-26T05:37:56Z",
+      "kind": "issue",
+      "title": "SUBSTRING returns an empty string when a positive length overflows the end index",
+      "url": "https://github.com/apache/pinot/issues/20702",
+      "ref": "apache/pinot#20702"
+    },
     {
       "id": "helm/helm:pr:33187",
       "project": "helm",
