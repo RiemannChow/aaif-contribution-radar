@@ -366,9 +366,43 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T08:01:56.592Z",
+  "syncedAt": "2026-12-26T08:17:01.715Z",
   "warnings": [],
   "items": [
+    {
+      "id": "oceanbase/oceanseek#8",
+      "repo": "oceanbase/oceanseek",
+      "number": 8,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Stop upgrade health checks from passing on partial polling intervals",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T08:10:05Z",
+      "updated": "2026-12-26T08:10:05Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "d76fff3df1d72d24daa53eba1c47deebb0e52f5a",
+        "additions": 55,
+        "deletions": 18,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/rocketmq#11779",
       "repo": "apache/rocketmq",
@@ -3669,6 +3703,16 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/oceanseek:pr:8",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-26T08:10:05Z",
+      "kind": "pr",
+      "title": "Stop upgrade health checks from passing on partial polling intervals",
+      "url": "https://github.com/oceanbase/oceanseek/pull/8",
+      "ref": "oceanbase/oceanseek#8"
+    },
     {
       "id": "apache/rocketmq:pr:11779",
       "project": "rocketmq",
