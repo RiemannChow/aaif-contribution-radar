@@ -366,8 +366,11 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T06:19:36.857Z",
-  "warnings": [],
+  "syncedAt": "2026-12-26T06:46:17.413Z",
+  "warnings": [
+    "agentscope:commits",
+    "independent:commits"
+  ],
   "items": [
     {
       "id": "apache/dubbo#16885",
@@ -379,7 +382,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T06:12:20Z",
-      "updated": "2026-12-26T06:13:57Z",
+      "updated": "2026-12-26T06:23:54Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -387,21 +390,23 @@
         16881
       ],
       "detail": {
-        "sha": "51522dfeb455a73d389d99cb51d7cebde6f62744",
-        "additions": 8,
-        "deletions": 2,
+        "sha": "f972311a50f1b66f46874c40eae6da0f17040f34",
+        "additions": 14,
+        "deletions": 3,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "failure",
           "total": 24,
-          "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "bad": 1,
+          "pending": 8,
+          "good": 15,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Unit Test On ubuntu-22.04 Java: 25"
+          ]
         }
       }
     },
@@ -457,11 +462,11 @@
       "kind": "pr",
       "title": "perf(processing): bound temporary input for UTF-8 truncation",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T05:37:56Z",
-      "updated": "2026-12-26T05:37:56Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-26T06:21:27Z",
+      "closed": "2026-12-26T06:21:01Z",
+      "mergedAt": "2026-12-26T06:21:01Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -471,7 +476,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "pending",
           "total": 29,
@@ -587,7 +592,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T04:31:02Z",
-      "updated": "2026-12-26T04:41:03Z",
+      "updated": "2026-12-26T06:32:42Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -604,8 +609,8 @@
           "state": "action",
           "total": 2,
           "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "pending": 0,
+          "good": 1,
           "blocked": 1,
           "problems": [
             "CI (fork)"
@@ -2584,7 +2589,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3511,6 +3516,78 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:ci_failure:16885-2026-12-26T06:45:22.928Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T06:45:22.928Z",
+      "kind": "ci_failure",
+      "title": "fix(common): publish the ticker flag before starting the clock thread",
+      "url": "https://github.com/apache/dubbo/pull/16885/checks",
+      "ref": "apache/dubbo#16885"
+    },
+    {
+      "id": "apache/skywalking:fork:24929660237",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T06:40:02Z",
+      "kind": "fork",
+      "title": "apache/skywalking",
+      "url": "https://github.com/apache/skywalking",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/hudi:comment:8086660279",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-26T06:32:42Z",
+      "kind": "comment",
+      "title": "fix(common): preserve buffered file state and length across seeks",
+      "url": "https://github.com/apache/hudi/pull/21462#issuecomment-8086660279",
+      "ref": "apache/hudi#21462",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/dubbo:push:f972311a50f1b66f46874c40eae6da0f17040f34",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T06:23:54Z",
+      "kind": "push",
+      "title": "fix(common): publish the ticker flag before starting the clock thread",
+      "url": "https://github.com/apache/dubbo/pull/16885/commits/f972311a50f1b66f46874c40eae6da0f17040f34",
+      "ref": "apache/dubbo#16885",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:merged:21322",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T06:21:01Z",
+      "kind": "merged",
+      "title": "perf(processing): bound temporary input for UTF-8 truncation",
+      "url": "https://github.com/apache/druid/pull/21322",
+      "ref": "apache/druid#21322"
+    },
+    {
+      "id": "apache/druid:commit:4be4016194c3a17b6ed6921d444ffddc7fffb651",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T14:21:00.000+08:00",
+      "kind": "commit",
+      "title": "perf(processing): bound temporary input for UTF-8 truncation (#21322)",
+      "url": "https://github.com/apache/druid/commit/4be4016194c3a17b6ed6921d444ffddc7fffb651"
+    },
+    {
+      "id": "apache/druid:approved:6512810645",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-26T06:19:42Z",
+      "kind": "approved",
+      "title": "perf(processing): bound temporary input for UTF-8 truncation",
+      "url": "https://github.com/apache/druid/pull/21322#pullrequestreview-6512810645",
+      "ref": "apache/druid#21322",
+      "actor": "FrankChen021"
+    },
     {
       "id": "apache/dubbo:pr:16885",
       "project": "dubbo",
