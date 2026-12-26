@@ -366,12 +366,8 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T13:49:53.648Z",
-  "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "independent:commits"
-  ],
+  "syncedAt": "2026-12-26T18:56:29.397Z",
+  "warnings": [],
   "items": [
     {
       "id": "apache/dubbo#16887",
@@ -383,10 +379,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T09:37:43Z",
-      "updated": "2026-12-26T10:37:40Z",
+      "updated": "2026-12-26T15:11:36Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 3,
+      "comments": 4,
       "related": [
         16886
       ],
@@ -397,7 +393,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 32,
@@ -461,11 +457,11 @@
       "kind": "pr",
       "title": "perf(sdk-go): skip rebuilding an unchanged idle queue",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T09:02:57Z",
-      "updated": "2026-12-26T09:05:02Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-26T15:14:13Z",
+      "closed": "2026-12-26T15:14:13Z",
+      "mergedAt": "2026-12-26T15:14:13Z",
       "comments": 1,
       "related": [],
       "detail": {
@@ -475,7 +471,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 2,
@@ -607,11 +603,11 @@
       "kind": "pr",
       "title": "Reject non-positive intervals in the virtual thread scheduler",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T07:50:24Z",
-      "updated": "2026-12-26T13:37:20Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-26T14:32:58Z",
+      "closed": "2026-12-26T14:32:58Z",
+      "mergedAt": "2026-12-26T14:32:58Z",
       "comments": 0,
       "related": [
         14446
@@ -727,10 +723,10 @@
       "kind": "issue",
       "title": "[Bug] [OAP] Virtual thread scheduler accepts non-positive periodic intervals",
       "own": true,
-      "state": "open",
+      "state": "closed",
       "created": "2026-12-26T06:48:11Z",
-      "updated": "2026-12-26T13:37:21Z",
-      "closed": null,
+      "updated": "2026-12-26T14:32:59Z",
+      "closed": "2026-12-26T14:32:59Z",
       "mergedAt": null,
       "comments": 0,
       "related": []
@@ -745,10 +741,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T06:12:20Z",
-      "updated": "2026-12-26T06:56:07Z",
+      "updated": "2026-12-26T15:06:14Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 3,
+      "comments": 4,
       "related": [
         16881
       ],
@@ -1340,10 +1336,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T16:47:40Z",
-      "updated": "2026-12-26T02:48:24Z",
+      "updated": "2026-12-26T18:08:40Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [
         14297
       ],
@@ -3800,7 +3796,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3836,7 +3832,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3879,6 +3875,109 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/seatunnel:comment:8099818928",
+      "project": "seatunnel",
+      "repo": "apache/seatunnel",
+      "at": "2026-12-26T18:08:40Z",
+      "kind": "comment",
+      "title": "[Fix][Transform-V2] Clamp large SUBSTRING and INSERT lengths without overflowing",
+      "url": "https://github.com/apache/seatunnel/pull/14306#issuecomment-8099818928",
+      "ref": "apache/seatunnel#14306",
+      "actor": "davidzollo"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:merged:4200",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-26T15:14:13Z",
+      "kind": "merged",
+      "title": "perf(sdk-go): skip rebuilding an unchanged idle queue",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4200",
+      "ref": "opensandbox-group/opensandbox#4200"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:commit:fac55a7421cba91af43dc71c6e09286ee7d190c0",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-26T23:14:12.000+08:00",
+      "kind": "commit",
+      "title": "perf(sdk-go): skip rebuilding an unchanged idle queue (#4200)",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/commit/fac55a7421cba91af43dc71c6e09286ee7d190c0"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:approved:6515345978",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-26T15:14:06Z",
+      "kind": "approved",
+      "title": "perf(sdk-go): skip rebuilding an unchanged idle queue",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4200#pullrequestreview-6515345978",
+      "ref": "opensandbox-group/opensandbox#4200",
+      "actor": "Pangjiping"
+    },
+    {
+      "id": "apache/dubbo:approved:6515330145",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T15:11:35Z",
+      "kind": "approved",
+      "title": "fix(common): honor named time zones when parsing dates",
+      "url": "https://github.com/apache/dubbo/pull/16887#pullrequestreview-6515330145",
+      "ref": "apache/dubbo#16887",
+      "actor": "kimmking"
+    },
+    {
+      "id": "apache/dubbo:comment:8096115971",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T15:06:36Z",
+      "kind": "comment",
+      "title": "fix(common): honor named time zones when parsing dates",
+      "url": "https://github.com/apache/dubbo/pull/16887#issuecomment-8096115971",
+      "ref": "apache/dubbo#16887",
+      "actor": "kimmking"
+    },
+    {
+      "id": "apache/dubbo:comment:8096108490",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T15:06:14Z",
+      "kind": "comment",
+      "title": "fix(common): publish the ticker flag before starting the clock thread",
+      "url": "https://github.com/apache/dubbo/pull/16885#issuecomment-8096108490",
+      "ref": "apache/dubbo#16885",
+      "actor": "kimmking"
+    },
+    {
+      "id": "apache/skywalking:closed:14446-2026-12-26T14:32:59Z",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T14:32:59Z",
+      "kind": "closed",
+      "title": "[Bug] [OAP] Virtual thread scheduler accepts non-positive periodic intervals",
+      "url": "https://github.com/apache/skywalking/issues/14446",
+      "ref": "apache/skywalking#14446"
+    },
+    {
+      "id": "apache/skywalking:merged:14447",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T14:32:58Z",
+      "kind": "merged",
+      "title": "Reject non-positive intervals in the virtual thread scheduler",
+      "url": "https://github.com/apache/skywalking/pull/14447",
+      "ref": "apache/skywalking#14447"
+    },
+    {
+      "id": "apache/skywalking:commit:5e26c478643edf8993759ab09961c891e4c7b69c",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T22:32:57.000+08:00",
+      "kind": "commit",
+      "title": "Reject non-positive intervals in the virtual thread scheduler (#14447)",
+      "url": "https://github.com/apache/skywalking/commit/5e26c478643edf8993759ab09961c891e4c7b69c"
+    },
     {
       "id": "apache/dubbo:ci_success:16887-2026-12-26T13:48:42.448Z",
       "project": "dubbo",
@@ -6750,5 +6849,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "refreshed": "2026-12-25T15:17:01.901Z"
+  "refreshed": "2026-12-26T18:56:29.397Z"
 }
