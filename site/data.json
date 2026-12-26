@@ -366,12 +366,165 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T06:46:17.413Z",
-  "warnings": [
-    "agentscope:commits",
-    "independent:commits"
-  ],
+  "syncedAt": "2026-12-26T08:01:56.592Z",
+  "warnings": [],
   "items": [
+    {
+      "id": "apache/rocketmq#11779",
+      "repo": "apache/rocketmq",
+      "number": 11779,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #903] fix(tools): exclude out-of-range messages from mqadmin print results",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T07:50:24Z",
+      "updated": "2026-12-26T07:50:24Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        903
+      ],
+      "detail": {
+        "sha": "0621c7b5569a679030b68d552418945ebfac8cc1",
+        "additions": 62,
+        "deletions": 6,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/skywalking#14447",
+      "repo": "apache/skywalking",
+      "number": 14447,
+      "project": "skywalking",
+      "kind": "pr",
+      "title": "Reject non-positive intervals in the virtual thread scheduler",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T07:50:24Z",
+      "updated": "2026-12-26T07:50:24Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        14446
+      ],
+      "detail": {
+        "sha": "fbc2f6f39a67facaf1a287e25c559c0f6fc34cb1",
+        "additions": 57,
+        "deletions": 0,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "coredns/coredns#8983",
+      "repo": "coredns/coredns",
+      "number": 8983,
+      "project": "coredns",
+      "kind": "pr",
+      "title": "plugin/hosts: copy file and inline addresses into one lookup result",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T07:50:24Z",
+      "updated": "2026-12-26T07:50:25Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "66454a88d4d6ce8bb5592ca5f79be7ec1e177cd1",
+        "additions": 48,
+        "deletions": 11,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "goharbor/harbor#24636",
+      "repo": "goharbor/harbor",
+      "number": 24636,
+      "project": "harbor",
+      "kind": "issue",
+      "title": "Soft deletion can split a UTF-8 username when appending the user ID",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T07:20:21Z",
+      "updated": "2026-12-26T07:20:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "opensandbox-group/opensandbox#4191",
+      "repo": "opensandbox-group/OpenSandbox",
+      "number": 4191,
+      "project": "sandbox",
+      "kind": "pr",
+      "title": "perf(sdk-go): avoid rescanning fragmented SSE lines",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T07:16:16Z",
+      "updated": "2026-12-26T07:20:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "6d08b33c974c4d0e74c7a38289ebc0255a852053",
+        "additions": 68,
+        "deletions": 5,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/skywalking#14446",
+      "repo": "apache/skywalking",
+      "number": 14446,
+      "project": "skywalking",
+      "kind": "issue",
+      "title": "[Bug] [OAP] Virtual thread scheduler accepts non-positive periodic intervals",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T06:48:11Z",
+      "updated": "2026-12-26T06:48:11Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/dubbo#16885",
       "repo": "apache/dubbo",
@@ -382,10 +535,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T06:12:20Z",
-      "updated": "2026-12-26T06:23:54Z",
+      "updated": "2026-12-26T06:56:07Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16881
       ],
@@ -399,10 +552,10 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 24,
+          "total": 32,
           "bad": 1,
-          "pending": 8,
-          "good": 15,
+          "pending": 0,
+          "good": 31,
           "blocked": 0,
           "problems": [
             "Unit Test On ubuntu-22.04 Java: 25"
@@ -645,8 +798,8 @@
           "state": "failure",
           "total": 5,
           "bad": 1,
-          "pending": 1,
-          "good": 1,
+          "pending": 0,
+          "good": 2,
           "blocked": 0,
           "problems": [
             "setup"
@@ -1490,7 +1643,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-24T15:26:13Z",
-      "updated": "2026-12-25T07:47:38Z",
+      "updated": "2026-12-26T07:06:52Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -1502,13 +1655,13 @@
         "files": 3,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "changes",
         "ci": {
           "state": "success",
-          "total": 32,
+          "total": 35,
           "bad": 0,
           "pending": 0,
-          "good": 29,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -3516,6 +3669,110 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/rocketmq:pr:11779",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-26T07:50:24Z",
+      "kind": "pr",
+      "title": "[ISSUE #903] fix(tools): exclude out-of-range messages from mqadmin print results",
+      "url": "https://github.com/apache/rocketmq/pull/11779",
+      "ref": "apache/rocketmq#11779"
+    },
+    {
+      "id": "apache/skywalking:pr:14447",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T07:50:24Z",
+      "kind": "pr",
+      "title": "Reject non-positive intervals in the virtual thread scheduler",
+      "url": "https://github.com/apache/skywalking/pull/14447",
+      "ref": "apache/skywalking#14447"
+    },
+    {
+      "id": "coredns/coredns:pr:8983",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-26T07:50:24Z",
+      "kind": "pr",
+      "title": "plugin/hosts: copy file and inline addresses into one lookup result",
+      "url": "https://github.com/coredns/coredns/pull/8983",
+      "ref": "coredns/coredns#8983"
+    },
+    {
+      "id": "goharbor/harbor:issue:24636",
+      "project": "harbor",
+      "repo": "goharbor/harbor",
+      "at": "2026-12-26T07:20:21Z",
+      "kind": "issue",
+      "title": "Soft deletion can split a UTF-8 username when appending the user ID",
+      "url": "https://github.com/goharbor/harbor/issues/24636",
+      "ref": "goharbor/harbor#24636"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:pr:4191",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-26T07:16:16Z",
+      "kind": "pr",
+      "title": "perf(sdk-go): avoid rescanning fragmented SSE lines",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4191",
+      "ref": "opensandbox-group/opensandbox#4191"
+    },
+    {
+      "id": "backstage/backstage:changes:6513032954",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2026-12-26T07:06:12Z",
+      "kind": "changes",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "url": "https://github.com/backstage/backstage/pull/37891#pullrequestreview-6513032954",
+      "ref": "backstage/backstage#37891",
+      "actor": "AmbrishRamachandiran"
+    },
+    {
+      "id": "backstage/backstage:comment:5059353234",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2026-12-26T07:05:49Z",
+      "kind": "comment",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "url": "https://github.com/backstage/backstage/pull/37891#discussion_r5059353234",
+      "ref": "backstage/backstage#37891",
+      "actor": "AmbrishRamachandiran"
+    },
+    {
+      "id": "apache/dubbo:comment:8086980872",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-26T06:51:07Z",
+      "kind": "comment",
+      "title": "fix(common): publish the ticker flag before starting the clock thread",
+      "url": "https://github.com/apache/dubbo/pull/16885#issuecomment-8086980872",
+      "ref": "apache/dubbo#16885",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/skywalking:update:24930155630",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T06:48:13Z",
+      "kind": "update",
+      "title": "[Bug] [OAP] Virtual thread scheduler accepts non-positive periodic intervals",
+      "url": "https://github.com/apache/skywalking/issues/14446",
+      "ref": "apache/skywalking#14446",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/skywalking:issue:14446",
+      "project": "skywalking",
+      "repo": "apache/skywalking",
+      "at": "2026-12-26T06:48:11Z",
+      "kind": "issue",
+      "title": "[Bug] [OAP] Virtual thread scheduler accepts non-positive periodic intervals",
+      "url": "https://github.com/apache/skywalking/issues/14446",
+      "ref": "apache/skywalking#14446"
+    },
     {
       "id": "apache/dubbo:ci_failure:16885-2026-12-26T06:45:22.928Z",
       "project": "dubbo",
