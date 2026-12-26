@@ -366,9 +366,87 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-26T08:31:56.246Z",
+  "syncedAt": "2026-12-26T09:10:19.376Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/pinot#20708",
+      "repo": "apache/pinot",
+      "number": 20708,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Preserve matches after gaps in intersect_indices",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T09:02:57Z",
+      "updated": "2026-12-26T09:02:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20707
+      ],
+      "detail": {
+        "sha": "224b7a6a60ae3e7b8c4f3fca2569a5c01677d08e",
+        "additions": 19,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "opensandbox-group/opensandbox#4200",
+      "repo": "opensandbox-group/OpenSandbox",
+      "number": 4200,
+      "project": "sandbox",
+      "kind": "pr",
+      "title": "perf(sdk-go): skip rebuilding an unchanged idle queue",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T09:02:57Z",
+      "updated": "2026-12-26T09:05:02Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "4cc67878042a7c67da28ae21c5bfef96c176e6e2",
+        "additions": 28,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20707",
+      "repo": "apache/pinot",
+      "number": 20707,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "intersect_indices drops matches when the second array contains an earlier index",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-26T08:48:32Z",
+      "updated": "2026-12-26T08:48:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "helm/helm#33195",
       "repo": "helm/helm",
@@ -2810,7 +2888,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3737,6 +3815,36 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/pinot:pr:20708",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-26T09:02:57Z",
+      "kind": "pr",
+      "title": "[bugfix] Preserve matches after gaps in intersect_indices",
+      "url": "https://github.com/apache/pinot/pull/20708",
+      "ref": "apache/pinot#20708"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:pr:4200",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-26T09:02:57Z",
+      "kind": "pr",
+      "title": "perf(sdk-go): skip rebuilding an unchanged idle queue",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4200",
+      "ref": "opensandbox-group/opensandbox#4200"
+    },
+    {
+      "id": "apache/pinot:issue:20707",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-26T08:48:32Z",
+      "kind": "issue",
+      "title": "intersect_indices drops matches when the second array contains an earlier index",
+      "url": "https://github.com/apache/pinot/issues/20707",
+      "ref": "apache/pinot#20707"
+    },
     {
       "id": "helm/helm:pr:33195",
       "project": "helm",
