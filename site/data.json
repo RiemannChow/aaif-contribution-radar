@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-27T16:41:19.182Z",
+  "syncedAt": "2026-12-27T21:07:18.210Z",
   "warnings": [],
   "items": [
     {
@@ -1572,7 +1572,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T13:02:22Z",
-      "updated": "2026-12-25T13:03:21Z",
+      "updated": "2026-12-27T19:31:11Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2966,7 +2966,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3893,6 +3893,28 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/iceberg:comment:5068084798",
+      "project": "iceberg",
+      "repo": "apache/iceberg",
+      "at": "2026-12-27T19:31:11Z",
+      "kind": "comment",
+      "title": "API: Reject overflowing time values instead of decoding them as midnight",
+      "url": "https://github.com/apache/iceberg/pull/19710#discussion_r5068084798",
+      "ref": "apache/iceberg#19710",
+      "actor": "Sayandeepghosh"
+    },
+    {
+      "id": "apache/iceberg:review:6523315928",
+      "project": "iceberg",
+      "repo": "apache/iceberg",
+      "at": "2026-12-27T19:31:11Z",
+      "kind": "review",
+      "title": "API: Reject overflowing time values instead of decoding them as midnight",
+      "url": "https://github.com/apache/iceberg/pull/19710#pullrequestreview-6523315928",
+      "ref": "apache/iceberg#19710",
+      "actor": "Sayandeepghosh"
+    },
     {
       "id": "istio/istio:review:6520509311",
       "project": "istio",
@@ -6933,5 +6955,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "refreshed": "2026-12-26T18:56:29.397Z"
+  "refreshed": "2026-12-27T21:07:18.210Z"
 }
