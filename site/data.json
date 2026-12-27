@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-27T09:30:53.317Z",
+  "syncedAt": "2026-12-27T16:41:19.182Z",
   "warnings": [],
   "items": [
     {
@@ -1145,10 +1145,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T03:10:57Z",
-      "updated": "2026-12-26T03:11:10Z",
+      "updated": "2026-12-27T09:49:50Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [],
       "detail": {
         "sha": "d77012516bb7b181fb062cba9bbe4a5b33029d41",
@@ -1160,10 +1160,10 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 2,
+          "total": 30,
           "bad": 1,
           "pending": 1,
-          "good": 0,
+          "good": 28,
           "blocked": 0,
           "problems": [
             "EasyCLA"
@@ -1650,10 +1650,10 @@
         "review": "approved",
         "ci": {
           "state": "failure",
-          "total": 13,
+          "total": 22,
           "bad": 1,
-          "pending": 2,
-          "good": 10,
+          "pending": 0,
+          "good": 20,
           "blocked": 0,
           "problems": [
             "PR Linter"
@@ -2966,7 +2966,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3814,7 +3814,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3850,7 +3850,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3893,6 +3893,28 @@
     }
   ],
   "events": [
+    {
+      "id": "istio/istio:review:6520509311",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-27T09:48:36Z",
+      "kind": "review",
+      "title": "istioctl: preserve fractional milliseconds in workload latency percentiles",
+      "url": "https://github.com/istio/istio/pull/63608#pullrequestreview-6520509311",
+      "ref": "istio/istio#63608",
+      "actor": "my-git9"
+    },
+    {
+      "id": "istio/istio:comment:8117301848",
+      "project": "istio",
+      "repo": "istio/istio",
+      "at": "2026-12-27T09:48:25Z",
+      "kind": "comment",
+      "title": "istioctl: preserve fractional milliseconds in workload latency percentiles",
+      "url": "https://github.com/istio/istio/pull/63608#issuecomment-8117301848",
+      "ref": "istio/istio#63608",
+      "actor": "my-git9"
+    },
     {
       "id": "apache/kafka:approved:6519958913",
       "project": "kafka",
