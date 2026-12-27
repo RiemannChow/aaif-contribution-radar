@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-27T02:39:05.592Z",
+  "syncedAt": "2026-12-27T09:30:53.317Z",
   "warnings": [],
   "items": [
     {
@@ -1635,7 +1635,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T02:36:50Z",
-      "updated": "2026-12-25T02:37:28Z",
+      "updated": "2026-12-27T07:42:00Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -1647,8 +1647,18 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
-        "ci": null
+        "review": "approved",
+        "ci": {
+          "state": "failure",
+          "total": 13,
+          "bad": 1,
+          "pending": 2,
+          "good": 10,
+          "blocked": 0,
+          "problems": [
+            "PR Linter"
+          ]
+        }
       }
     },
     {
@@ -1721,7 +1731,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T01:22:34Z",
-      "updated": "2026-12-25T01:23:13Z",
+      "updated": "2026-12-27T06:18:53Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -1734,7 +1744,15 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "success",
+          "total": 22,
+          "bad": 0,
+          "pending": 0,
+          "good": 21,
+          "blocked": 0,
+          "problems": []
+        }
       }
     },
     {
@@ -2948,7 +2966,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3796,7 +3814,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3832,7 +3850,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3875,6 +3893,39 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/kafka:approved:6519958913",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-27T07:41:25Z",
+      "kind": "approved",
+      "title": "MINOR: Report a missing input format in TimestampConverter",
+      "url": "https://github.com/apache/kafka/pull/24840#pullrequestreview-6519958913",
+      "ref": "apache/kafka#24840",
+      "actor": "FrankYang0529"
+    },
+    {
+      "id": "apache/kafka:comment:5064849363",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-27T06:18:07Z",
+      "kind": "comment",
+      "title": "MINOR: Make empty reads and non-positive skips no-ops in Lz4BlockInputStream",
+      "url": "https://github.com/apache/kafka/pull/24838#discussion_r5064849363",
+      "ref": "apache/kafka#24838",
+      "actor": "FrankYang0529"
+    },
+    {
+      "id": "apache/kafka:review:6519639383",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-27T06:18:07Z",
+      "kind": "review",
+      "title": "MINOR: Make empty reads and non-positive skips no-ops in Lz4BlockInputStream",
+      "url": "https://github.com/apache/kafka/pull/24838#pullrequestreview-6519639383",
+      "ref": "apache/kafka#24838",
+      "actor": "FrankYang0529"
+    },
     {
       "id": "apache/iceberg:review:6517105087",
       "project": "iceberg",
