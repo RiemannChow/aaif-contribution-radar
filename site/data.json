@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-27T21:07:18.210Z",
+  "syncedAt": "2026-12-28T01:14:22.273Z",
   "warnings": [],
   "items": [
     {
@@ -691,7 +691,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-26T07:16:16Z",
-      "updated": "2026-12-26T07:20:17Z",
+      "updated": "2026-12-28T00:16:45Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -3893,6 +3893,17 @@
     }
   ],
   "events": [
+    {
+      "id": "opensandbox-group/opensandbox:review:6524627214",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2026-12-28T00:16:45Z",
+      "kind": "review",
+      "title": "perf(sdk-go): avoid rescanning fragmented SSE lines",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4191#pullrequestreview-6524627214",
+      "ref": "opensandbox-group/opensandbox#4191",
+      "actor": "noxlys"
+    },
     {
       "id": "apache/iceberg:comment:5068084798",
       "project": "iceberg",
