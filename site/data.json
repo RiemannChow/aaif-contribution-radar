@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-28T01:14:22.273Z",
+  "syncedAt": "2026-12-28T08:16:07.248Z",
   "warnings": [],
   "items": [
     {
@@ -639,11 +639,11 @@
       "kind": "pr",
       "title": "plugin/hosts: copy file and inline addresses into one lookup result",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T07:50:24Z",
-      "updated": "2026-12-26T07:50:25Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-28T06:38:35Z",
+      "closed": "2026-12-28T06:38:35Z",
+      "mergedAt": "2026-12-28T06:38:35Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -653,7 +653,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 1,
@@ -1213,11 +1213,11 @@
       "kind": "pr",
       "title": "plugin/loadbalance: reduce allocations for weighted address selection",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T02:37:04Z",
-      "updated": "2026-12-26T02:37:05Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-28T07:02:27Z",
+      "closed": "2026-12-28T07:02:26Z",
+      "mergedAt": "2026-12-28T07:02:26Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1227,7 +1227,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 1,
@@ -1635,7 +1635,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T02:36:50Z",
-      "updated": "2026-12-27T07:42:00Z",
+      "updated": "2026-12-28T03:13:49Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -1731,7 +1731,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T01:22:34Z",
-      "updated": "2026-12-27T06:18:53Z",
+      "updated": "2026-12-28T03:13:49Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2966,7 +2966,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3814,7 +3814,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3850,7 +3850,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3893,6 +3893,66 @@
     }
   ],
   "events": [
+    {
+      "id": "coredns/coredns:commit:a1f774e99126853dae490eaebe856f61b68303bb",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-28T15:02:26.000+08:00",
+      "kind": "commit",
+      "title": "plugin/loadbalance: reduce allocations for weighted address selection (#8981)",
+      "url": "https://github.com/coredns/coredns/commit/a1f774e99126853dae490eaebe856f61b68303bb"
+    },
+    {
+      "id": "coredns/coredns:merged:8981",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-28T07:02:26Z",
+      "kind": "merged",
+      "title": "plugin/loadbalance: reduce allocations for weighted address selection",
+      "url": "https://github.com/coredns/coredns/pull/8981",
+      "ref": "coredns/coredns#8981"
+    },
+    {
+      "id": "coredns/coredns:approved:6526862858",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-28T06:44:39Z",
+      "kind": "approved",
+      "title": "plugin/loadbalance: reduce allocations for weighted address selection",
+      "url": "https://github.com/coredns/coredns/pull/8981#pullrequestreview-6526862858",
+      "ref": "coredns/coredns#8981",
+      "actor": "yongtang"
+    },
+    {
+      "id": "coredns/coredns:merged:8983",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-28T06:38:35Z",
+      "kind": "merged",
+      "title": "plugin/hosts: copy file and inline addresses into one lookup result",
+      "url": "https://github.com/coredns/coredns/pull/8983",
+      "ref": "coredns/coredns#8983"
+    },
+    {
+      "id": "coredns/coredns:commit:d9ad2e5221a8e9831d461cb4d5a35e6b652b51f0",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-28T14:38:34.000+08:00",
+      "kind": "commit",
+      "title": "plugin/hosts: copy file and inline addresses into one lookup result (#8983)",
+      "url": "https://github.com/coredns/coredns/commit/d9ad2e5221a8e9831d461cb4d5a35e6b652b51f0"
+    },
+    {
+      "id": "coredns/coredns:approved:6526788777",
+      "project": "coredns",
+      "repo": "coredns/coredns",
+      "at": "2026-12-28T06:34:40Z",
+      "kind": "approved",
+      "title": "plugin/hosts: copy file and inline addresses into one lookup result",
+      "url": "https://github.com/coredns/coredns/pull/8983#pullrequestreview-6526788777",
+      "ref": "coredns/coredns#8983",
+      "actor": "yongtang"
+    },
     {
       "id": "opensandbox-group/opensandbox:review:6524627214",
       "project": "sandbox",
