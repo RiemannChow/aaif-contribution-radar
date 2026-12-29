@@ -366,8 +366,13 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-29T18:06:20.754Z",
-  "warnings": [],
+  "syncedAt": "2026-12-29T23:44:07.760Z",
+  "warnings": [
+    "agentscope:commits",
+    "apache:commits",
+    "cncf:commits",
+    "independent:commits"
+  ],
   "items": [
     {
       "id": "apache/hadoop#9237",
@@ -379,10 +384,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-29T16:21:19Z",
-      "updated": "2026-12-29T16:23:50Z",
+      "updated": "2026-12-29T18:57:20Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "5de219bdf50e168071dfb340532e1c38fcd409e1",
@@ -393,11 +398,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 2,
+          "state": "success",
+          "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 0,
+          "good": 4,
           "blocked": 0,
           "problems": []
         }
@@ -429,13 +434,14 @@
         "ci": {
           "state": "failure",
           "total": 4,
-          "bad": 3,
-          "pending": 1,
+          "bad": 4,
+          "pending": 0,
           "good": 0,
           "blocked": 0,
           "problems": [
             "Apache Yetus",
             "Apache Yetus(jenkins) error: blanks",
+            "Build",
             "continuous-integration/jenkins/pr-merge"
           ]
         }
@@ -465,11 +471,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 6,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -499,11 +505,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 6,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -4255,6 +4261,47 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/paimon:ci_success:12413-2026-12-29T23:42:53.900Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-29T23:42:53.900Z",
+      "kind": "ci_success",
+      "title": "[docs] Show how to inspect and selectively clear Flink consumers",
+      "url": "https://github.com/apache/paimon/pull/12413/checks",
+      "ref": "apache/paimon#12413"
+    },
+    {
+      "id": "apache/paimon:ci_success:12412-2026-12-29T23:42:53.235Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-29T23:42:53.235Z",
+      "kind": "ci_success",
+      "title": "[docs] Distinguish Flink rollback by commit time and watermark",
+      "url": "https://github.com/apache/paimon/pull/12412/checks",
+      "ref": "apache/paimon#12412"
+    },
+    {
+      "id": "apache/hadoop:ci_success:9237-2026-12-29T23:42:51.867Z",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T23:42:51.867Z",
+      "kind": "ci_success",
+      "title": "MAPREDUCE-7318. Prevent overflow in map output spill size estimates",
+      "url": "https://github.com/apache/hadoop/pull/9237/checks",
+      "ref": "apache/hadoop#9237"
+    },
+    {
+      "id": "apache/hadoop:comment:8196428610",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T18:57:20Z",
+      "kind": "comment",
+      "title": "MAPREDUCE-7318. Prevent overflow in map output spill size estimates",
+      "url": "https://github.com/apache/hadoop/pull/9237#issuecomment-8196428610",
+      "ref": "apache/hadoop#9237",
+      "actor": "hadoop-yetus"
+    },
     {
       "id": "apache/hadoop:ci_failure:9238-2026-12-29T18:05:01.981Z",
       "project": "hadoop",
