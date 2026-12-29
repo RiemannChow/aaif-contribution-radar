@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-29T17:29:08.915Z",
+  "syncedAt": "2026-12-29T18:06:20.754Z",
   "warnings": [],
   "items": [
     {
@@ -413,10 +413,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-29T16:21:19Z",
-      "updated": "2026-12-29T16:23:48Z",
+      "updated": "2026-12-29T17:42:30Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "6b89ec7dd9b5ef2bc4b189f1baafdee7213779c9",
@@ -427,13 +427,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 2,
-          "bad": 0,
-          "pending": 2,
+          "state": "failure",
+          "total": 4,
+          "bad": 3,
+          "pending": 1,
           "good": 0,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Apache Yetus",
+            "Apache Yetus(jenkins) error: blanks",
+            "continuous-integration/jenkins/pr-merge"
+          ]
         }
       }
     },
@@ -462,10 +466,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 5,
+          "total": 6,
           "bad": 0,
           "pending": 1,
-          "good": 1,
+          "good": 2,
           "blocked": 0,
           "problems": []
         }
@@ -496,10 +500,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 5,
+          "total": 6,
           "bad": 0,
           "pending": 1,
-          "good": 1,
+          "good": 2,
           "blocked": 0,
           "problems": []
         }
@@ -4251,6 +4255,27 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/hadoop:ci_failure:9238-2026-12-29T18:05:01.981Z",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T18:05:01.981Z",
+      "kind": "ci_failure",
+      "title": "MAPREDUCE-7306. Avoid false cycle detection for shared JobControl dependencies",
+      "url": "https://github.com/apache/hadoop/pull/9238/checks",
+      "ref": "apache/hadoop#9238"
+    },
+    {
+      "id": "apache/hadoop:comment:8194373663",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T17:42:30Z",
+      "kind": "comment",
+      "title": "MAPREDUCE-7306. Avoid false cycle detection for shared JobControl dependencies",
+      "url": "https://github.com/apache/hadoop/pull/9238#issuecomment-8194373663",
+      "ref": "apache/hadoop#9238",
+      "actor": "hadoop-yetus"
+    },
     {
       "id": "apache/hadoop:pr:9237",
       "project": "hadoop",
