@@ -366,9 +366,157 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-28T19:14:42.991Z",
+  "syncedAt": "2026-12-29T01:01:13.840Z",
   "warnings": [],
   "items": [
+    {
+      "id": "tikv/tikv#20572",
+      "repo": "tikv/tikv",
+      "number": 20572,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "copr: honor collation for ENUM extrema",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T00:52:26Z",
+      "updated": "2026-12-29T00:53:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20565
+      ],
+      "detail": {
+        "sha": "9fe241d56c771aac57238cf3e126b5ea504a8b4f",
+        "additions": 58,
+        "deletions": 23,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 2,
+          "good": 3,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tikv/tikv#20571",
+      "repo": "tikv/tikv",
+      "number": 20571,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "copr: handle unmatched groups in REGEXP_REPLACE",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T00:50:57Z",
+      "updated": "2026-12-29T00:52:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 4,
+      "related": [
+        20560
+      ],
+      "detail": {
+        "sha": "dd52d2d9295b8789c1b54780be8a51df89149d07",
+        "additions": 29,
+        "deletions": 4,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 1,
+          "good": 4,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/spark#61939",
+      "repo": "apache/spark",
+      "number": 61939,
+      "project": "spark",
+      "kind": "pr",
+      "title": "[SPARK-63298][SQL] Include empty files in binaryFile scans",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T00:43:17Z",
+      "updated": "2026-12-29T00:43:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "424a736cef9ec965abb6bc1b661245c309f84dbf",
+        "additions": 41,
+        "deletions": 6,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 1,
+          "bad": 1,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "Build"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/spark#61936",
+      "repo": "apache/spark",
+      "number": 61936,
+      "project": "spark",
+      "kind": "pr",
+      "title": "[SPARK-63314][PS] Coerce array-valued Series to missing values in to_numeric",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T00:26:37Z",
+      "updated": "2026-12-29T00:37:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "d162859769843448b36246dc597193b3b109e09f",
+        "additions": 16,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 1,
+          "bad": 1,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "Build"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/dubbo#16887",
       "repo": "apache/dubbo",
@@ -3856,7 +4004,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3899,6 +4047,66 @@
     }
   ],
   "events": [
+    {
+      "id": "tikv/tikv:pr:20572",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-29T00:52:26Z",
+      "kind": "pr",
+      "title": "copr: honor collation for ENUM extrema",
+      "url": "https://github.com/tikv/tikv/pull/20572",
+      "ref": "tikv/tikv#20572"
+    },
+    {
+      "id": "tikv/tikv:pr:20571",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-29T00:50:57Z",
+      "kind": "pr",
+      "title": "copr: handle unmatched groups in REGEXP_REPLACE",
+      "url": "https://github.com/tikv/tikv/pull/20571",
+      "ref": "tikv/tikv#20571"
+    },
+    {
+      "id": "apache/spark:pr:61939",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2026-12-29T00:43:17Z",
+      "kind": "pr",
+      "title": "[SPARK-63298][SQL] Include empty files in binaryFile scans",
+      "url": "https://github.com/apache/spark/pull/61939",
+      "ref": "apache/spark#61939"
+    },
+    {
+      "id": "apache/spark:pr:61936",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2026-12-29T00:26:37Z",
+      "kind": "pr",
+      "title": "[SPARK-63314][PS] Coerce array-valued Series to missing values in to_numeric",
+      "url": "https://github.com/apache/spark/pull/61936",
+      "ref": "apache/spark#61936"
+    },
+    {
+      "id": "tikv/tikv:fork:25237973424",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-29T00:15:15Z",
+      "kind": "fork",
+      "title": "tikv/tikv",
+      "url": "https://github.com/tikv/tikv",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/spark:fork:25237844639",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2026-12-29T00:13:44Z",
+      "kind": "fork",
+      "title": "apache/spark",
+      "url": "https://github.com/apache/spark",
+      "actor": "RiemannChow"
+    },
     {
       "id": "kubernetes/kubernetes:closed:145336-2026-12-28T15:09:08Z",
       "project": "kubernetes",
@@ -7139,5 +7347,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "refreshed": "2026-12-27T21:07:18.210Z"
+  "refreshed": "2026-12-29T01:01:13.840Z"
 }
