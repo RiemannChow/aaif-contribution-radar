@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-29T02:30:49.426Z",
+  "syncedAt": "2026-12-29T10:05:32.716Z",
   "warnings": [],
   "items": [
     {
@@ -466,7 +466,7 @@
         "deletions": 6,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "failure",
@@ -1169,11 +1169,11 @@
       "kind": "pr",
       "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-26T03:56:17Z",
-      "updated": "2026-12-26T03:56:17Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-29T04:13:45Z",
+      "closed": "2026-12-29T04:13:45Z",
+      "mergedAt": "2026-12-29T04:13:45Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1183,7 +1183,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 4,
@@ -3120,7 +3120,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -3968,7 +3968,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4004,7 +4004,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4047,6 +4047,36 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/seekdb:merged:2905",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-29T04:13:45Z",
+      "kind": "merged",
+      "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions",
+      "url": "https://github.com/oceanbase/seekdb/pull/2905",
+      "ref": "oceanbase/seekdb#2905"
+    },
+    {
+      "id": "oceanbase/seekdb:commit:d31819a1751df23529514a554abbb1f897825716",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-29T12:13:44.000+08:00",
+      "kind": "commit",
+      "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions (#2905)",
+      "url": "https://github.com/oceanbase/seekdb/commit/d31819a1751df23529514a554abbb1f897825716"
+    },
+    {
+      "id": "oceanbase/seekdb:approved:6539930996",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-29T04:13:04Z",
+      "kind": "approved",
+      "title": "fix(ai-gateway): count cached prompt tokens from Chat Completions",
+      "url": "https://github.com/oceanbase/seekdb/pull/2905#pullrequestreview-6539930996",
+      "ref": "oceanbase/seekdb#2905",
+      "actor": "footka"
+    },
     {
       "id": "apache/spark:comment:8171267305",
       "project": "spark",
