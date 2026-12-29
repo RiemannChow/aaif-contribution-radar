@@ -366,9 +366,213 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-29T10:05:32.716Z",
+  "syncedAt": "2026-12-29T17:29:08.915Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/hadoop#9237",
+      "repo": "apache/hadoop",
+      "number": 9237,
+      "project": "hadoop",
+      "kind": "pr",
+      "title": "MAPREDUCE-7318. Prevent overflow in map output spill size estimates",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T16:21:19Z",
+      "updated": "2026-12-29T16:23:50Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "5de219bdf50e168071dfb340532e1c38fcd409e1",
+        "additions": 17,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 2,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/hadoop#9238",
+      "repo": "apache/hadoop",
+      "number": 9238,
+      "project": "hadoop",
+      "kind": "pr",
+      "title": "MAPREDUCE-7306. Avoid false cycle detection for shared JobControl dependencies",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T16:21:19Z",
+      "updated": "2026-12-29T16:23:48Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "6b89ec7dd9b5ef2bc4b189f1baafdee7213779c9",
+        "additions": 38,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 2,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12412",
+      "repo": "apache/paimon",
+      "number": 12412,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[docs] Distinguish Flink rollback by commit time and watermark",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T16:10:38Z",
+      "updated": "2026-12-29T16:10:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "d0960b692f03fb0313d954da34a4ea4fa832c50d",
+        "additions": 23,
+        "deletions": 15,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 5,
+          "bad": 0,
+          "pending": 1,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12413",
+      "repo": "apache/paimon",
+      "number": 12413,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[docs] Show how to inspect and selectively clear Flink consumers",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T16:10:38Z",
+      "updated": "2026-12-29T16:10:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "d869b52d106dcf799fe8a4bfa8355c45a933e20f",
+        "additions": 24,
+        "deletions": 14,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 5,
+          "bad": 0,
+          "pending": 1,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "envoyproxy/go-control-plane#1640",
+      "repo": "envoyproxy/go-control-plane",
+      "number": 1640,
+      "project": "envoy",
+      "kind": "pr",
+      "title": "cache: honor explicit wildcard names in REST cluster and listener fetches",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T12:58:34Z",
+      "updated": "2026-12-29T12:58:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "32d04018c2afe69a275187294f8ee3e78860c7a6",
+        "additions": 30,
+        "deletions": 1,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "envoyproxy/go-control-plane#1639",
+      "repo": "envoyproxy/go-control-plane",
+      "number": 1639,
+      "project": "envoy",
+      "kind": "pr",
+      "title": "cache: respond to pending initial delta watches on empty snapshots",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-29T12:57:04Z",
+      "updated": "2026-12-29T12:57:04Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "acf8ba9c93678026c7004115126ee05a84dd33f7",
+        "additions": 41,
+        "deletions": 3,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "tikv/tikv#20572",
       "repo": "tikv/tikv",
@@ -3120,7 +3324,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3968,7 +4172,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4004,7 +4208,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4047,6 +4251,96 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/hadoop:pr:9237",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T16:21:19Z",
+      "kind": "pr",
+      "title": "MAPREDUCE-7318. Prevent overflow in map output spill size estimates",
+      "url": "https://github.com/apache/hadoop/pull/9237",
+      "ref": "apache/hadoop#9237"
+    },
+    {
+      "id": "apache/hadoop:pr:9238",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T16:21:19Z",
+      "kind": "pr",
+      "title": "MAPREDUCE-7306. Avoid false cycle detection for shared JobControl dependencies",
+      "url": "https://github.com/apache/hadoop/pull/9238",
+      "ref": "apache/hadoop#9238"
+    },
+    {
+      "id": "apache/paimon:pr:12412",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-29T16:10:38Z",
+      "kind": "pr",
+      "title": "[docs] Distinguish Flink rollback by commit time and watermark",
+      "url": "https://github.com/apache/paimon/pull/12412",
+      "ref": "apache/paimon#12412"
+    },
+    {
+      "id": "apache/paimon:pr:12413",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-29T16:10:38Z",
+      "kind": "pr",
+      "title": "[docs] Show how to inspect and selectively clear Flink consumers",
+      "url": "https://github.com/apache/paimon/pull/12413",
+      "ref": "apache/paimon#12413"
+    },
+    {
+      "id": "apache/paimon:fork:25327227817",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-29T16:04:02Z",
+      "kind": "fork",
+      "title": "apache/paimon",
+      "url": "https://github.com/apache/paimon",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "envoyproxy/go-control-plane:pr:1640",
+      "project": "envoy",
+      "repo": "envoyproxy/go-control-plane",
+      "at": "2026-12-29T12:58:34Z",
+      "kind": "pr",
+      "title": "cache: honor explicit wildcard names in REST cluster and listener fetches",
+      "url": "https://github.com/envoyproxy/go-control-plane/pull/1640",
+      "ref": "envoyproxy/go-control-plane#1640"
+    },
+    {
+      "id": "envoyproxy/go-control-plane:pr:1639",
+      "project": "envoy",
+      "repo": "envoyproxy/go-control-plane",
+      "at": "2026-12-29T12:57:04Z",
+      "kind": "pr",
+      "title": "cache: respond to pending initial delta watches on empty snapshots",
+      "url": "https://github.com/envoyproxy/go-control-plane/pull/1639",
+      "ref": "envoyproxy/go-control-plane#1639"
+    },
+    {
+      "id": "apache/hadoop:fork:25304451342",
+      "project": "hadoop",
+      "repo": "apache/hadoop",
+      "at": "2026-12-29T12:45:50Z",
+      "kind": "fork",
+      "title": "apache/hadoop",
+      "url": "https://github.com/apache/hadoop",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "envoyproxy/go-control-plane:fork:25304448127",
+      "project": "envoy",
+      "repo": "envoyproxy/go-control-plane",
+      "at": "2026-12-29T12:45:49Z",
+      "kind": "fork",
+      "title": "envoyproxy/go-control-plane",
+      "url": "https://github.com/envoyproxy/go-control-plane",
+      "actor": "RiemannChow"
+    },
     {
       "id": "oceanbase/seekdb:merged:2905",
       "project": "seekdb",
