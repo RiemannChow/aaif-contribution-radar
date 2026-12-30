@@ -366,10 +366,11 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T14:56:43.332Z",
+  "syncedAt": "2026-12-30T15:18:17.647Z",
   "warnings": [
     "agentscope:commits",
-    "comments",
+    "apache:commits",
+    "cncf:commits",
     "independent:commits"
   ],
   "items": [
@@ -3007,7 +3008,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4479,7 +4480,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4515,7 +4516,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
