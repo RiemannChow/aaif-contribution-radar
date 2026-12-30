@@ -366,13 +366,8 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T03:50:03.753Z",
-  "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "cncf:commits",
-    "independent:commits"
-  ],
+  "syncedAt": "2026-12-30T11:25:00.911Z",
+  "warnings": [],
   "items": [
     {
       "id": "agentscope-ai/agentscope#5316",
@@ -487,7 +482,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-30T01:11:27Z",
-      "updated": "2026-12-30T01:11:27Z",
+      "updated": "2026-12-30T08:07:50Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -592,7 +587,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-30T01:06:36Z",
-      "updated": "2026-12-30T01:06:36Z",
+      "updated": "2026-12-30T08:07:35Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -4424,7 +4419,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4460,7 +4455,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4503,6 +4498,50 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/seekdb:comment:5095721303",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T08:07:50Z",
+      "kind": "comment",
+      "title": "fix(deploy): recheck the managed process after readiness probes",
+      "url": "https://github.com/oceanbase/seekdb/pull/2933#discussion_r5095721303",
+      "ref": "oceanbase/seekdb#2933",
+      "actor": "hnwyllmm"
+    },
+    {
+      "id": "oceanbase/seekdb:review:6557245896",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T08:07:50Z",
+      "kind": "review",
+      "title": "fix(deploy): recheck the managed process after readiness probes",
+      "url": "https://github.com/oceanbase/seekdb/pull/2933#pullrequestreview-6557245896",
+      "ref": "oceanbase/seekdb#2933",
+      "actor": "hnwyllmm"
+    },
+    {
+      "id": "oceanbase/seekdb:comment:5095719461",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T08:07:34Z",
+      "kind": "comment",
+      "title": "fix(ai-gateway): report truncated upstream responses as transport errors",
+      "url": "https://github.com/oceanbase/seekdb/pull/2932#discussion_r5095719461",
+      "ref": "oceanbase/seekdb#2932",
+      "actor": "hnwyllmm"
+    },
+    {
+      "id": "oceanbase/seekdb:review:6557243596",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T08:07:34Z",
+      "kind": "review",
+      "title": "fix(ai-gateway): report truncated upstream responses as transport errors",
+      "url": "https://github.com/oceanbase/seekdb/pull/2932#pullrequestreview-6557243596",
+      "ref": "oceanbase/seekdb#2932",
+      "actor": "hnwyllmm"
+    },
     {
       "id": "agentscope-ai/agentscope:comment:8206830329",
       "project": "agentscope",
@@ -8131,5 +8170,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "refreshed": "2026-12-29T01:01:13.840Z"
+  "refreshed": "2026-12-30T11:25:00.911Z"
 }
