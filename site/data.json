@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-29T23:44:07.760Z",
+  "syncedAt": "2026-12-30T03:50:03.753Z",
   "warnings": [
     "agentscope:commits",
     "apache:commits",
@@ -374,6 +374,248 @@
     "independent:commits"
   ],
   "items": [
+    {
+      "id": "agentscope-ai/agentscope#5316",
+      "repo": "agentscope-ai/agentscope",
+      "number": 5316,
+      "project": "agentscope",
+      "kind": "issue",
+      "title": "[Bug]: OpenAIEmbeddingModel returns and caches non-finite values from base64 vectors",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:56:18Z",
+      "updated": "2026-12-30T02:02:43Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": []
+    },
+    {
+      "id": "agentscope-ai/agentscope#5315",
+      "repo": "agentscope-ai/agentscope",
+      "number": 5315,
+      "project": "agentscope",
+      "kind": "issue",
+      "title": "[Bug]: FileEmbeddingCache.clear() stops at an entry already removed by another worker",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:37:50Z",
+      "updated": "2026-12-30T01:46:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 4,
+      "related": []
+    },
+    {
+      "id": "oceanbase/oceanbase#2574",
+      "repo": "oceanbase/oceanbase",
+      "number": 2574,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Return a failure status for incomplete time zone imports",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:11:28Z",
+      "updated": "2026-12-30T01:11:28Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "353eedf25e1a0f8541e2253f7745a28b8490a4d1",
+        "additions": 77,
+        "deletions": 22,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 5,
+          "bad": 2,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": [
+            "setup",
+            "ubuntu-build"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanseek#10",
+      "repo": "oceanbase/oceanseek",
+      "number": 10,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Generate the OBCDC compatibility list independently of YAML order",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:11:28Z",
+      "updated": "2026-12-30T01:11:28Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "0d43904e79ec86e08b40d103e9976b1484b24b5c",
+        "additions": 86,
+        "deletions": 50,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/seekdb#2933",
+      "repo": "oceanbase/seekdb",
+      "number": 2933,
+      "project": "seekdb",
+      "kind": "pr",
+      "title": "fix(deploy): recheck the managed process after readiness probes",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:11:27Z",
+      "updated": "2026-12-30T01:11:27Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "6c2efff78381024c32132dabb041acf668603cb2",
+        "additions": 14,
+        "deletions": 7,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 4,
+          "bad": 0,
+          "pending": 0,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2573",
+      "repo": "oceanbase/oceanbase",
+      "number": 2573,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Fix partial polling intervals in upgrade health checks",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:06:36Z",
+      "updated": "2026-12-30T01:06:36Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "0f7238f36c5eb80da48c5a71086bd235968116e3",
+        "additions": 64,
+        "deletions": 18,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 5,
+          "bad": 2,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": [
+            "setup",
+            "ubuntu-build"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanseek#9",
+      "repo": "oceanbase/oceanseek",
+      "number": 9,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Stop SRS imports after rollback and report skipped imports",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:06:36Z",
+      "updated": "2026-12-30T01:06:36Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "d4f58b266ef4c9107dd11e404c156aad659e5554",
+        "additions": 43,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/seekdb#2932",
+      "repo": "oceanbase/seekdb",
+      "number": 2932,
+      "project": "seekdb",
+      "kind": "pr",
+      "title": "fix(ai-gateway): report truncated upstream responses as transport errors",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T01:06:36Z",
+      "updated": "2026-12-30T01:06:36Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "adcc6b24d7e04db76ee014df8b9d74778d140ab1",
+        "additions": 21,
+        "deletions": 23,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 4,
+          "bad": 0,
+          "pending": 0,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/hadoop#9237",
       "repo": "apache/hadoop",
@@ -3334,7 +3576,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4261,6 +4503,141 @@
     }
   ],
   "events": [
+    {
+      "id": "agentscope-ai/agentscope:comment:8206830329",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T02:02:28Z",
+      "kind": "comment",
+      "title": "[Bug]: OpenAIEmbeddingModel returns and caches non-finite values from base64 vectors",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5316#issuecomment-8206830329",
+      "ref": "agentscope-ai/agentscope#5316",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope:update:25386964584",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T01:56:19Z",
+      "kind": "update",
+      "title": "[Bug]: OpenAIEmbeddingModel returns and caches non-finite values from base64 vectors",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5316",
+      "ref": "agentscope-ai/agentscope#5316",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope:issue:5316",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T01:56:18Z",
+      "kind": "issue",
+      "title": "[Bug]: OpenAIEmbeddingModel returns and caches non-finite values from base64 vectors",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5316",
+      "ref": "agentscope-ai/agentscope#5316"
+    },
+    {
+      "id": "agentscope-ai/agentscope:comment:8206493189",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T01:46:16Z",
+      "kind": "comment",
+      "title": "[Bug]: FileEmbeddingCache.clear() stops at an entry already removed by another worker",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5315#issuecomment-8206493189",
+      "ref": "agentscope-ai/agentscope#5315",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope:comment:8206433598",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T01:43:23Z",
+      "kind": "comment",
+      "title": "[Bug]: FileEmbeddingCache.clear() stops at an entry already removed by another worker",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5315#issuecomment-8206433598",
+      "ref": "agentscope-ai/agentscope#5315",
+      "actor": "Ztwo02"
+    },
+    {
+      "id": "agentscope-ai/agentscope:update:25385484061",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T01:37:51Z",
+      "kind": "update",
+      "title": "[Bug]: FileEmbeddingCache.clear() stops at an entry already removed by another worker",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5315",
+      "ref": "agentscope-ai/agentscope#5315",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentscope-ai/agentscope:issue:5315",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T01:37:50Z",
+      "kind": "issue",
+      "title": "[Bug]: FileEmbeddingCache.clear() stops at an entry already removed by another worker",
+      "url": "https://github.com/agentscope-ai/agentscope/issues/5315",
+      "ref": "agentscope-ai/agentscope#5315"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2574",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-30T01:11:28Z",
+      "kind": "pr",
+      "title": "Return a failure status for incomplete time zone imports",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2574",
+      "ref": "oceanbase/oceanbase#2574"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:10",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-30T01:11:28Z",
+      "kind": "pr",
+      "title": "Generate the OBCDC compatibility list independently of YAML order",
+      "url": "https://github.com/oceanbase/oceanseek/pull/10",
+      "ref": "oceanbase/oceanseek#10"
+    },
+    {
+      "id": "oceanbase/seekdb:pr:2933",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T01:11:27Z",
+      "kind": "pr",
+      "title": "fix(deploy): recheck the managed process after readiness probes",
+      "url": "https://github.com/oceanbase/seekdb/pull/2933",
+      "ref": "oceanbase/seekdb#2933"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2573",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-30T01:06:36Z",
+      "kind": "pr",
+      "title": "Fix partial polling intervals in upgrade health checks",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2573",
+      "ref": "oceanbase/oceanbase#2573"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:9",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-30T01:06:36Z",
+      "kind": "pr",
+      "title": "Stop SRS imports after rollback and report skipped imports",
+      "url": "https://github.com/oceanbase/oceanseek/pull/9",
+      "ref": "oceanbase/oceanseek#9"
+    },
+    {
+      "id": "oceanbase/seekdb:pr:2932",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T01:06:36Z",
+      "kind": "pr",
+      "title": "fix(ai-gateway): report truncated upstream responses as transport errors",
+      "url": "https://github.com/oceanbase/seekdb/pull/2932",
+      "ref": "oceanbase/seekdb#2932"
+    },
     {
       "id": "apache/paimon:ci_success:12413-2026-12-29T23:42:53.900Z",
       "project": "paimon",
