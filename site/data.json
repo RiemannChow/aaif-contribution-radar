@@ -366,9 +366,68 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T11:25:00.911Z",
-  "warnings": [],
+  "syncedAt": "2026-12-30T12:33:01.385Z",
+  "warnings": [
+    "agentscope:commits",
+    "independent:commits"
+  ],
   "items": [
+    {
+      "id": "agentscope-ai/agentscope#5336",
+      "repo": "agentscope-ai/agentscope",
+      "number": 5336,
+      "project": "agentscope",
+      "kind": "pr",
+      "title": "fix(embedding): reject non-finite OpenAI vectors before caching",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T12:27:48Z",
+      "updated": "2026-12-30T12:27:48Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        5316
+      ],
+      "detail": {
+        "sha": "adf37576f01410206cd63cdf30f743f1675733c0",
+        "additions": 63,
+        "deletions": 11,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "agentscope-ai/agentscope#5335",
+      "repo": "agentscope-ai/agentscope",
+      "number": 5335,
+      "project": "agentscope",
+      "kind": "pr",
+      "title": "fix(scheduler): reject incomplete cron ranges before saving schedules",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T12:20:09Z",
+      "updated": "2026-12-30T12:20:09Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        5104
+      ],
+      "detail": {
+        "sha": "221a7e0d0e78318a109a3fe6fda408c839d60730",
+        "additions": 11,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
     {
       "id": "agentscope-ai/agentscope#5316",
       "repo": "agentscope-ai/agentscope",
@@ -2947,7 +3006,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -3571,7 +3630,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4419,7 +4478,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4455,7 +4514,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4498,6 +4557,36 @@
     }
   ],
   "events": [
+    {
+      "id": "agentscope-ai/agentscope:pr:5336",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T12:27:48Z",
+      "kind": "pr",
+      "title": "fix(embedding): reject non-finite OpenAI vectors before caching",
+      "url": "https://github.com/agentscope-ai/agentscope/pull/5336",
+      "ref": "agentscope-ai/agentscope#5336"
+    },
+    {
+      "id": "agentscope-ai/agentscope:pr:5335",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T12:20:09Z",
+      "kind": "pr",
+      "title": "fix(scheduler): reject incomplete cron ranges before saving schedules",
+      "url": "https://github.com/agentscope-ai/agentscope/pull/5335",
+      "ref": "agentscope-ai/agentscope#5335"
+    },
+    {
+      "id": "agentscope-ai/agentscope:fork:25440647678",
+      "project": "agentscope",
+      "repo": "agentscope-ai/agentscope",
+      "at": "2026-12-30T12:09:24Z",
+      "kind": "fork",
+      "title": "agentscope-ai/agentscope",
+      "url": "https://github.com/agentscope-ai/agentscope",
+      "actor": "RiemannChow"
+    },
     {
       "id": "oceanbase/seekdb:comment:5095721303",
       "project": "seekdb",
