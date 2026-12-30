@@ -366,11 +366,10 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T12:53:54.858Z",
+  "syncedAt": "2026-12-30T14:56:43.332Z",
   "warnings": [
     "agentscope:commits",
-    "apache:commits",
-    "cncf:commits",
+    "comments",
     "independent:commits"
   ],
   "items": [
@@ -3008,7 +3007,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4480,7 +4479,7 @@
         "deletions": 10,
         "files": 9,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4516,7 +4515,7 @@
         "deletions": 7,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4559,6 +4558,26 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/arrow:fork:25451696625",
+      "project": "arrow",
+      "repo": "apache/arrow",
+      "at": "2026-12-30T13:54:27Z",
+      "kind": "fork",
+      "title": "apache/arrow",
+      "url": "https://github.com/apache/arrow",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/superset:fork:25451696525",
+      "project": "superset",
+      "repo": "apache/superset",
+      "at": "2026-12-30T13:54:27Z",
+      "kind": "fork",
+      "title": "apache/superset",
+      "url": "https://github.com/apache/superset",
+      "actor": "RiemannChow"
+    },
     {
       "id": "oceanbase/seekdb:push:63aebee5d42df1d4ffd0544b77dd1ca3a0cd8b38",
       "project": "seekdb",
