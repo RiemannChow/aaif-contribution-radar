@@ -366,14 +366,309 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T15:18:17.647Z",
-  "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "cncf:commits",
-    "independent:commits"
-  ],
+  "syncedAt": "2026-12-30T18:47:24.463Z",
+  "warnings": [],
   "items": [
+    {
+      "id": "apache/pinot#20742",
+      "repo": "apache/pinot",
+      "number": 20742,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Widen vector operands before products and differences in scalar functions",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T17:07:34Z",
+      "updated": "2026-12-30T17:07:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20741
+      ],
+      "detail": {
+        "sha": "c975bd9dd9161c2780d469f1283682b34f0f372b",
+        "additions": 34,
+        "deletions": 10,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/pinot#20743",
+      "repo": "apache/pinot",
+      "number": 20743,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Check generateLongArray limits by step count across the full long range",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T17:07:34Z",
+      "updated": "2026-12-30T17:07:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20740
+      ],
+      "detail": {
+        "sha": "fb199d62c90168fa19ca5668016773650040bfa5",
+        "additions": 24,
+        "deletions": 12,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2582",
+      "repo": "oceanbase/oceanbase",
+      "number": 2582,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Use tenant data versions in upgrade compaction and CS encoding checks",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T17:07:34Z",
+      "updated": "2026-12-30T17:07:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "138552482dc0a9178e14d9a1aa47dec8b1511283",
+        "additions": 63,
+        "deletions": 6,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 5,
+          "bad": 1,
+          "pending": 1,
+          "good": 1,
+          "blocked": 0,
+          "problems": [
+            "setup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20741",
+      "repo": "apache/pinot",
+      "number": 20741,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "Vector scalar functions overflow or underflow on finite float inputs before accumulating in double",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T16:46:00Z",
+      "updated": "2026-12-30T16:46:00Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/pinot#20740",
+      "repo": "apache/pinot",
+      "number": 20740,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "generateLongArray returns [0] for an oversized descending range and rejects short ranges with large steps",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T16:45:57Z",
+      "updated": "2026-12-30T16:45:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/hudi#21520",
+      "repo": "apache/hudi",
+      "number": 21520,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(common): close remaining concatenated iterators after a close failure",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T16:28:06Z",
+      "updated": "2026-12-30T16:53:01Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "3546b47b53b6036a80e4e56b92d685e30ab3ba95",
+        "additions": 51,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 2,
+          "bad": 0,
+          "pending": 1,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/hudi#21521",
+      "repo": "apache/hudi",
+      "number": 21521,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(common): preserve null elements during filtering and sorted deduplication",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T16:28:06Z",
+      "updated": "2026-12-30T16:52:58Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "6cac74e1264d4eb8634411f41ad6b4b4a05047f2",
+        "additions": 34,
+        "deletions": 3,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 2,
+          "bad": 0,
+          "pending": 1,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2581",
+      "repo": "oceanbase/oceanbase",
+      "number": 2581,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Generate OBCDC compatibility from upgrade paths regardless of YAML order",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T16:22:22Z",
+      "updated": "2026-12-30T16:22:22Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "c8cfa78a21952259b8f8847f8f54722e8a9c7512",
+        "additions": 98,
+        "deletions": 50,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 8,
+          "bad": 5,
+          "pending": 1,
+          "good": 2,
+          "blocked": 0,
+          "problems": [
+            "collect",
+            "mysqltest-slice-0",
+            "mysqltest-slice-1",
+            "mysqltest-slice-2",
+            "mysqltest-slice-3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21373",
+      "repo": "apache/druid",
+      "number": 21373,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): wake waiting producers when a removal frees space for multiple offers",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T15:53:06Z",
+      "updated": "2026-12-30T15:53:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "02d50d3c361a1a68199303db1ce46faf0849a28b",
+        "additions": 39,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 31,
+          "bad": 0,
+          "pending": 0,
+          "good": 30,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21374",
+      "repo": "apache/druid",
+      "number": 21374,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): handle signed lower bounds in HumanReadableBytes",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-30T15:53:06Z",
+      "updated": "2026-12-30T15:53:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "9d1d88599e2fe08892b2b3e64e533d2a36b0e7a6",
+        "additions": 27,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 31,
+          "bad": 0,
+          "pending": 0,
+          "good": 30,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "agentscope-ai/agentscope#5336",
       "repo": "agentscope-ai/agentscope",
@@ -3008,7 +3303,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -4559,6 +4854,128 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/pinot:pr:20742",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-30T17:07:34Z",
+      "kind": "pr",
+      "title": "Widen vector operands before products and differences in scalar functions",
+      "url": "https://github.com/apache/pinot/pull/20742",
+      "ref": "apache/pinot#20742"
+    },
+    {
+      "id": "apache/pinot:pr:20743",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-30T17:07:34Z",
+      "kind": "pr",
+      "title": "Check generateLongArray limits by step count across the full long range",
+      "url": "https://github.com/apache/pinot/pull/20743",
+      "ref": "apache/pinot#20743"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2582",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-30T17:07:34Z",
+      "kind": "pr",
+      "title": "Use tenant data versions in upgrade compaction and CS encoding checks",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2582",
+      "ref": "oceanbase/oceanbase#2582"
+    },
+    {
+      "id": "apache/pinot:issue:20741",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-30T16:46:00Z",
+      "kind": "issue",
+      "title": "Vector scalar functions overflow or underflow on finite float inputs before accumulating in double",
+      "url": "https://github.com/apache/pinot/issues/20741",
+      "ref": "apache/pinot#20741"
+    },
+    {
+      "id": "apache/pinot:issue:20740",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-30T16:45:57Z",
+      "kind": "issue",
+      "title": "generateLongArray returns [0] for an oversized descending range and rejects short ranges with large steps",
+      "url": "https://github.com/apache/pinot/issues/20740",
+      "ref": "apache/pinot#20740"
+    },
+    {
+      "id": "apache/hudi:comment:8227697792",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-30T16:40:15Z",
+      "kind": "comment",
+      "title": "fix(common): preserve null elements during filtering and sorted deduplication",
+      "url": "https://github.com/apache/hudi/pull/21521#issuecomment-8227697792",
+      "ref": "apache/hudi#21521",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:comment:8227696378",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-30T16:40:12Z",
+      "kind": "comment",
+      "title": "fix(common): close remaining concatenated iterators after a close failure",
+      "url": "https://github.com/apache/hudi/pull/21520#issuecomment-8227696378",
+      "ref": "apache/hudi#21520",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:pr:21520",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-30T16:28:06Z",
+      "kind": "pr",
+      "title": "fix(common): close remaining concatenated iterators after a close failure",
+      "url": "https://github.com/apache/hudi/pull/21520",
+      "ref": "apache/hudi#21520"
+    },
+    {
+      "id": "apache/hudi:pr:21521",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-30T16:28:06Z",
+      "kind": "pr",
+      "title": "fix(common): preserve null elements during filtering and sorted deduplication",
+      "url": "https://github.com/apache/hudi/pull/21521",
+      "ref": "apache/hudi#21521"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2581",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2026-12-30T16:22:22Z",
+      "kind": "pr",
+      "title": "Generate OBCDC compatibility from upgrade paths regardless of YAML order",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2581",
+      "ref": "oceanbase/oceanbase#2581"
+    },
+    {
+      "id": "apache/druid:pr:21373",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-30T15:53:06Z",
+      "kind": "pr",
+      "title": "fix(processing): wake waiting producers when a removal frees space for multiple offers",
+      "url": "https://github.com/apache/druid/pull/21373",
+      "ref": "apache/druid#21373"
+    },
+    {
+      "id": "apache/druid:pr:21374",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-30T15:53:06Z",
+      "kind": "pr",
+      "title": "fix(processing): handle signed lower bounds in HumanReadableBytes",
+      "url": "https://github.com/apache/druid/pull/21374",
+      "ref": "apache/druid#21374"
+    },
     {
       "id": "apache/arrow:fork:25451696625",
       "project": "arrow",
