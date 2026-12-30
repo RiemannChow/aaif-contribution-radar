@@ -3,6 +3,35 @@ import { createRadar } from './records.js?v=live-1';
 const day = 86400000;
 const github = 'https://api.github.com';
 
+// Keep creation dates intact for period filters, while showing activity on old
+// pulls alongside newly opened ones. Never substitute the poll time for either.
+export function recentlyUpdated(a, b) {
+  return Date.parse(b.updated) - Date.parse(a.updated) ||
+    Date.parse(b.created) - Date.parse(a.created) || a.id.localeCompare(b.id);
+}
+
+// Compare what was visible before the click with the combined API and Pages
+// result. One PR can have multiple changes but only counts once.
+export function pullChanges(before, after) {
+  const previous = new Map(before.items.map((row) => [row.id, row]));
+  const added = [], updated = [];
+  for (const row of after.items) {
+    if (row.kind !== 'pr') continue;
+    const prior = previous.get(row.id);
+    if (!prior) {
+      added.push(row.id);
+      continue;
+    }
+    const a = prior.detail, b = row.detail;
+    if (prior.updated !== row.updated || prior.state !== row.state ||
+        prior.title !== row.title || prior.comments !== row.comments ||
+        (a?.sha && b?.sha && a.sha !== b.sha) || !!a?.conflict !== !!b?.conflict ||
+        (a?.review ?? null) !== (b?.review ?? null) || a?.ci?.state !== b?.ci?.state)
+      updated.push(row.id);
+  }
+  return { added, updated };
+}
+
 // A later read from Pages can still contain older results from GitHub Search.
 // Preserve records already observed in this tab until the archive catches up.
 export function mergeSnapshot(current, next) {
@@ -10,11 +39,15 @@ export function mergeSnapshot(current, next) {
   if (Date.parse(next.syncedAt) < Date.parse(current.syncedAt)) return current;
   if (!current.live) return next;
   const newer = Date.parse(current.live.at) >= Date.parse(next.syncedAt);
+  const newPoll = Date.parse(next.syncedAt) > Date.parse(current.syncedAt);
   const rows = new Map(next.items.map((row) => [row.id, row]));
   for (const row of current.items) {
     const other = rows.get(row.id);
+    // GitHub does not always bump updated_at for CI. If a newer archive is
+    // available, only override its checks for pulls we queried directly.
+    const preferLive = newer && (!newPoll || current.live.verified?.includes(row.id));
     if (!other || Date.parse(row.updated) > Date.parse(other.updated) ||
-        (row.updated === other.updated && (newer || (row.mergedAt && !other.mergedAt))))
+        (row.updated === other.updated && (preferLive || (row.mergedAt && !other.mergedAt))))
       rows.set(row.id, row);
   }
   const merged = createRadar(next).snapshot([...rows.values()], [...current.events, ...next.events],
@@ -44,6 +77,7 @@ export async function refreshPublic(base, { fetcher = fetch, focus, onItems } = 
   const rows = new Map(base.items.map((row) => [row.id, row]));
   const events = [...base.events];
   const warnings = new Set();
+  const verified = [];
   const changed = new Map();
   let received = 0;
   for (let page = 1; page <= 3; page++) {
@@ -72,7 +106,7 @@ export async function refreshPublic(base, { fetcher = fetch, focus, onItems } = 
   const result = () => ({
     ...radar.snapshot([...rows.values()], events, base.syncedAt, base.warnings),
     refreshed: base.refreshed,
-    live: { at, warnings: [...warnings] }
+    live: { at, warnings: [...warnings], verified: [...verified] }
   });
   // Show new counts and merges without waiting for slower details.
   onItems?.(result());
@@ -90,12 +124,14 @@ export async function refreshPublic(base, { fetcher = fetch, focus, onItems } = 
     const root = '/repos/' + row.repo;
     const pull = root + '/pulls/' + row.number;
     const pr = await get(pull);
+    if (pr.number !== row.number || !radar.mine(pr.user?.login)) throw new Error('incomplete');
     if (Date.parse(pr.updated_at) < Date.parse(row.updated)) return;
     const prior = row.detail;
     radar.updatePull(row, pr);
     row.title = pr.title || row.title;
     row.comments = pr.comments ?? row.comments;
     rows.set(row.id, row);
+    verified.push(row.id);
     if (prior?.sha && prior.sha !== row.detail.sha)
       events.push(radar.event('push', row.repo, row.updated, row.detail.sha, row.title,
         radar.itemUrl(row) + '/commits/' + row.detail.sha, row.id, base.user));
@@ -123,12 +159,38 @@ export async function refreshPublic(base, { fetcher = fetch, focus, onItems } = 
   const pulls = [...changed.values()].filter((r) => r.kind === 'pr');
   const selected = rows.get(focus);
   if (selected?.kind === 'pr' && !changed.has(focus)) pulls.push(selected);
+  // Public events sometimes arrive before Search indexes a new pull. An
+  // "opened" event can carry only a number, so verify it against the repo.
+  const readFeed = async () => {
+    const feed = await get('/users/' + user + '/events/public?per_page=100');
+    events.push(...feed.map(radar.fromPublicEvent));
+    const missing = new Map();
+    for (const event of feed) {
+      if (event.type !== 'PullRequestEvent' || event.payload?.action !== 'opened' ||
+          !event.public || !radar.mine(event.actor?.login)) continue;
+      const repo = event.repo?.name;
+      const number = event.payload.number ?? event.payload.pull_request?.number;
+      if (!radar.publicRepo(repo) || !Number.isInteger(number) || number < 1) continue;
+      const id = radar.itemKey(repo, number);
+      if (!rows.has(id)) missing.set(id, { repo, number });
+    }
+    if (missing.size > 2) warnings.add('own');
+    await Promise.all([...missing.values()].slice(0, 2).map(({ repo, number }) => optional('pulls', async () => {
+      const root = '/repos/' + repo;
+      const pr = await get(root + '/pulls/' + number);
+      const target = pr.base?.repo;
+      if (target?.full_name?.toLowerCase() !== repo.toLowerCase() || target.private ||
+          pr.number !== number || !radar.mine(pr.user?.login)) return;
+      const row = radar.classify({ ...pr, repository_url: github + root, pull_request: pr });
+      if (!row?.own || !Number.isFinite(Date.parse(row.created)) || !Number.isFinite(Date.parse(row.updated)))
+        throw new Error('incomplete');
+      radar.updatePull(row, pr);
+      rows.set(row.id, row);
+    })));
+  };
   await Promise.all([
     ...pulls.slice(0, 2).map((row) => optional('pulls', () => enrich(row))),
-    optional('events', async () => {
-      const feed = await get('/users/' + user + '/events/public?per_page=100');
-      events.push(...feed.map(radar.fromPublicEvent));
-    }),
+    optional('events', readFeed),
     optional('commits', async () => {
       const commits = await get('/search/commits?q=author%3A' + user + '&sort=committer-date&order=desc&per_page=100');
       events.push(...commits.items.map(radar.fromCommit));

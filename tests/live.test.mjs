@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { classify, config, snapshot } from '../scripts/radar.mjs';
-import { refreshPublic, mergeSnapshot } from '../site/live.js';
+import { refreshPublic, mergeSnapshot, pullChanges, recentlyUpdated } from '../site/live.js';
 
 const synced = '2026-12-29T12:00:00Z';
 const later = '2026-12-29T13:00:00Z';
@@ -113,4 +113,66 @@ test('pagination and unavailable extra services preserve successful changes', as
   const result = await refreshPublic(old, { fetcher });
   assert.equal(result.items[0].state, 'merged');
   assert.deepEqual(result.live.warnings.sort(), ['budget', 'commits', 'pulls']);
+});
+
+test('an older PR with a new push ranks ahead of a newer creation without changing original dates', () => {
+  const earlier = classify({ ...raw, updated_at: later });
+  const newer = classify({ ...raw, number: 43, created_at: synced });
+  const data = snapshot([earlier, newer], [], synced);
+  assert.equal(data.items[0].number, 43);
+  const list = [...data.items].sort(recentlyUpdated);
+  assert.deepEqual(list.map((i) => i.number), [42, 43]);
+  assert.equal(list[0].created, raw.created_at);
+  assert.equal(list[0].updated, later);
+  assert.equal(data.items[0].number, 43);
+});
+
+test('manual refresh reports new and changed pulls once and ignores clock-only and issue changes', () => {
+  const added = classify({ ...raw, number: 43 });
+  const issue = classify({ ...raw, number: 44, pull_request: undefined });
+  const result = snapshot([classify(merged), added, issue], [], later);
+  assert.deepEqual(pullChanges(old, result), { added: [added.id], updated: [old.items[0].id] });
+  assert.deepEqual(pullChanges(result, { ...result, syncedAt: synced, items: [classify(merged), added] }),
+    { added: [], updated: [] });
+  const checked = { ...old.items[0], detail: { ci: { state: 'failure' } } };
+  assert.deepEqual(pullChanges(old, { items: [checked] }), { added: [], updated: [checked.id] });
+});
+
+test('a verified public opening fills a search gap, deduplicates events and excludes forks and other users', async () => {
+  const opening = {
+    type: 'PullRequestEvent', public: true, actor: raw.user, repo: { name: repo },
+    payload: { action: 'opened', number: 43 }, created_at: later
+  };
+  const requests = [];
+  const fetcher = api([], {
+    ['/users/' + config.user + '/events/public']: () => ok([
+      opening, opening, { ...opening, public: false, payload: { action: 'opened', number: 444 } },
+      { ...opening, repo: { name: config.user + '/arrow' } },
+      { ...opening, payload: { action: 'opened', pull_request: { number: 45 } } }
+    ]),
+    '/repos/apache/arrow/pulls/43': () => {
+      requests.push(43);
+      return ok({ ...raw, number: 43, base: { repo: { full_name: repo } }, head: { sha: 'new' } });
+    },
+    '/repos/apache/arrow/pulls/45': () => {
+      requests.push(45);
+      return ok({ ...raw, number: 45, base: { repo: { full_name: repo } }, user: { login: 'someone' } });
+    }
+  });
+  const next = await refreshPublic(old, { fetcher });
+  assert.deepEqual(next.live.warnings, []);
+  assert.deepEqual(requests, [43, 45]);
+  assert.deepEqual(pullChanges(old, next), { added: ['apache/arrow#43'], updated: [] });
+  assert.equal(next.events.filter((e) => e.ref === 'apache/arrow#43').length, 1);
+});
+
+test('a new Pages snapshot updates CI for PRs missed by the direct checks even without updated_at changes', () => {
+  const withCI = state => ({ ...old.items[0], detail: { ci: { state } } });
+  const current = { ...old, items: [withCI('pending')], live: { at: later, verified: [] } };
+  const next = { ...old, items: [withCI('success')], syncedAt: '2026-12-29T12:10:00Z' };
+  const combined = mergeSnapshot(current, next);
+  assert.equal(combined.items[0].detail.ci.state, 'success');
+  assert.deepEqual(pullChanges(current, combined), { added: [], updated: [old.items[0].id] });
+  current.live.verified.push(old.items[0].id);
+  assert.equal(mergeSnapshot(current, next).items[0].detail.ci.state, 'pending');
 });

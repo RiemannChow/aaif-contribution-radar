@@ -10,8 +10,8 @@
     />
     <title>开源贡献雷达 · RiemannChow</title>
     <link rel="icon" href="assets/radar.svg" />
-    <link rel="stylesheet" href="style.css?v=groups-2" />
-    <script type="module" src="app.js?v=live-1"></script>
+    <link rel="stylesheet" href="style.css?v=progress-1" />
+    <script type="module" src="app.js?v=progress-1"></script>
   </head>
   <body>
     <a class="skip" href="#records">跳至贡献记录</a>
@@ -95,7 +95,16 @@
           <section class="sky card" id="hero" aria-label="贡献统计" hidden></section>
           <article class="records card" id="records" tabindex="-1" aria-label="贡献记录">
             <div class="panelhead">
-              <h2 id="section-title">贡献记录</h2>
+              <div>
+                <h2 id="section-title">贡献记录</h2>
+                <label class="ordering" id="ordering" hidden>
+                  <select id="order" aria-label="PR 排序">
+                    <option value="updated">最近更新</option>
+                    <option value="created">最新创建</option>
+                  </select>
+                  <i data-icon="down"></i>
+                </label>
+              </div>
               <div id="tabs" class="tabs"></div>
               <label class="finder"
                 ><i data-icon="search"></i

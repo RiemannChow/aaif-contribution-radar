@@ -1,4 +1,4 @@
-import { mergeSnapshot, refreshPublic } from './live.js?v=live-1';
+import { mergeSnapshot, refreshPublic, recentlyUpdated, pullChanges } from './live.js?v=progress-1';
 import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-3';
 import { displayTitle } from './titles.js?v=groups-2';
 import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-2';
@@ -61,8 +61,8 @@ const notes = {
   budget: '请求额度不足'
 };
 const when = (s) => new Date(+new Date(s) + 28800000).toISOString().slice(0, 16).replace('T', ' ');
-const stamp = (s, full = false) =>
-  `<time datetime="${esc(s)}" title="${when(s)} 北京时间">${full ? when(s) : when(s).slice(5).replace('-', '/')}</time>`;
+const stamp = (s, full = false, label = '') =>
+  `<time datetime="${esc(s)}" title="${label}${when(s)} 北京时间">${label}${full ? when(s) : when(s).slice(5).replace('-', '/')}</time>`;
 const projectName = (p) => data.projects.find((x) => x.id === p)?.name || 'AAIF';
 const matchGroup = (i) => !group || groupOf(data, i.project) === group;
 const matchProject = (i) => matchGroup(i) && (!project || project === i.project);
@@ -312,10 +312,13 @@ function rowHTML(i) {
     !attention && tag
       ? `<span class="good ${esc(ci)}">${icon(ci === 'success' ? 'approved' : 'clock')}${esc(tag)}</span>`
       : '';
+  const showUpdate = i.kind === 'pr' && $('order').value === 'updated' &&
+    Date.parse(i.updated) > Date.parse(i.created);
+  const date = showUpdate ? stamp(i.updated, false, '更新 ') : stamp(i.created, false, '创建 ');
   return `<button class="record" data-id="${esc(i.id)}" title="${esc(i.title)}">
     <span class="projecticon">${logo({ id: i.project })}</span>
     <span class="text"><b>${esc(displayTitle(i))}</b>
-    <small>${esc(i.repo.split('/').at(-1))} <em>#${i.number}</em><i>·</i> ${stamp(i.created)}
+    <small>${esc(i.repo.split('/').at(-1))} <em>#${i.number}</em><i>·</i> ${date}
     ${i.comments ? icon('comment') + Number(i.comments) : ''}</small></span>
     ${check}${state}${icon('right')}</button>`;
 }
@@ -341,6 +344,7 @@ function renderList() {
     f = $('filter').value,
     feed = type === 'activity';
   const quick = type === 'issue' ? 'issue' : f;
+  $('ordering').hidden = type !== 'pr';
   for (const b of $('tabs').querySelectorAll('button')) {
     b.classList.toggle('current', b.dataset.quick === quick);
     b.setAttribute('aria-pressed', String(b.dataset.quick === quick));
@@ -363,6 +367,7 @@ function renderList() {
         .includes(q)
     );
   });
+  if (type === 'pr' && $('order').value === 'updated') results.sort(recentlyUpdated);
   const pages = Math.max(1, Math.ceil(results.length / pagesize));
   page = Math.min(pages, page);
   const params = new URLSearchParams();
@@ -371,6 +376,7 @@ function renderList() {
   if (group) params.set('group', group);
   if (project) params.set('project', project);
   if (days) params.set('days', String(days));
+  if (type === 'pr' && $('order').value === 'created') params.set('sort', 'created');
   if (f) params.set('status', f);
   history.replaceState(null, '', location.pathname + (params.size ? '?' + params : ''));
   $('list').innerHTML =
@@ -428,6 +434,13 @@ function detail(i) {
 function latestCheck() {
   return data.live && Date.parse(data.live.at) >= Date.parse(data.syncedAt) ? data.live.at : data.syncedAt;
 }
+function refreshLabel() {
+  const changes = data.live?.changes;
+  if (!changes) return '已查询';
+  const added = changes.added.length, updated = changes.updated.length;
+  if (!added && !updated) return 'PR 无变化';
+  return [added && `新增 ${added}`, updated && `更新 ${updated}`].filter(Boolean).join(' · ');
+}
 function renderSync() {
   const at = latestCheck();
   const live = at === data.live?.at;
@@ -436,22 +449,28 @@ function renderSync() {
   const status = $('sync');
   status.classList.toggle('warning', !syncing && !!(syncError || stale || partial));
   const label = syncing ? '正在同步…' : syncError || (stale ? '更新延迟' :
-    partial ? '部分数据待更新' : live ? '已刷新' : '同步于');
+    partial ? '部分数据待更新' : live ? refreshLabel() : '同步于');
   const clock = new Date(Date.parse(at) + 28800000).toISOString().slice(11, 19);
   const time = live && !stale ? `<time datetime="${esc(at)}" title="${when(at)} 北京时间">${clock}</time>` : stamp(at);
   status.innerHTML = `<i></i>${label} ${syncing || syncError ? '' : time}`;
 }
 function syncInfo() {
+  const changes = data.live?.changes;
+  const ids = changes ? [...changes.added, ...changes.updated] : [];
+  const changed = data.items.filter((row) => ids.includes(row.id)).sort(recentlyUpdated);
   showDialog(`<h2 id="modalTitle">同步状态</h2><p>时间均为北京时间。</p>
     ${syncError ? `<p class="bad">${esc(syncError)}，保留已有数据。请稍后重试。</p>` : ''}
     ${data.live ? `<p>上次手动刷新 ${stamp(data.live.at, true)}</p>` : ''}
+    ${changes ? `<p>与刷新前相比，所有项目共新增 ${changes.added.length} 条 PR，更新 ${changes.updated.length} 条。</p>` : ''}
+    ${changed.map((row) => link(itemURL(row), esc(row.repo) + ' #' + row.number + ' · ' +
+      states[row.state] + stamp(row.updated, true), 'log')).join('')}
     ${data.live?.warnings.length ? `<p class="bad">手动刷新未完成 · ${data.live.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
     <p>后台快照 ${stamp(data.syncedAt, true)}</p>
     ${data.warnings.length ? `<p class="bad">快照待更新 · ${data.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
     <p>手动刷新会直接查询 GitHub，更新本页的公开 PR、Issue 和近期动态。优先检查有变化或正在查看的 PR，最多两条。完整的审查、评论和 CI 由后台同步。</p>
     <p>GitHub Actions 每 30 分钟计划同步一次，排队和索引可能造成延迟。此页每 5 分钟重新读取已发布的快照。</p>
     <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF、CNCF 和 AgentScope 按项目组织追踪。Apache 各项目、OceanBase、seekdb 和 OceanSeek 分仓库统计，seekdb 包含配套 SDK。</p>
-    <p>PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
+    <p>PR 默认按 GitHub 最近更新时间排列。可在列表标题下切换到最新创建。时间范围按 PR 和 Issue 的创建时间、动态的发生时间筛选。</p>
     <p>“需跟进”包含有冲突、收到修改请求、检查失败或等待授权的开放 PR。CI 汇总仅反映已报告的检查，时间线记录观察到状态变化的时间。</p>
     ${link(repoURL + '/actions/workflows/radar.yml', '查看同步任务 ' + icon('external'), 'primary')}
     <button id="reload" class="ctrl">${icon('refresh')}立即从 GitHub 同步</button>`);
@@ -573,7 +592,7 @@ $('project').onchange = () => {
   page = 1;
   render();
 };
-$('search').oninput = $('filter').onchange = () => {
+$('search').oninput = $('filter').onchange = $('order').onchange = () => {
   page = 1;
   renderList();
 };
@@ -603,6 +622,7 @@ async function syncNow() {
   syncError = '';
   $('refresh').disabled = true;
   renderSync();
+  const before = data;
   const archive = readSnapshot().catch(() => null);
   try {
     const focus = results.slice((page - 1) * pagesize, page * pagesize)
@@ -622,6 +642,7 @@ async function syncNow() {
     syncing = false;
     $('refresh').disabled = false;
     if (next) data = mergeSnapshot(data, next);
+    if (!syncError && data.live) data.live.changes = pullChanges(before, data);
     render();
   }
 }
@@ -639,6 +660,7 @@ async function load() {
       ({ group, project } = selection(data, params));
       if (Object.hasOwn(nav, params.get('view'))) view = params.get('view');
       type = view === 'home' ? (params.get('tab') === 'issue' ? 'issue' : 'pr') : view;
+      $('order').value = params.get('sort') === 'created' ? 'created' : 'updated';
       if ([2, 7, 30, 90].includes(+params.get('days'))) days = +params.get('days');
       $('period').value = String(days);
       render();
