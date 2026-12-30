@@ -11,7 +11,7 @@
     <title>开源贡献雷达 · RiemannChow</title>
     <link rel="icon" href="assets/radar.svg" />
     <link rel="stylesheet" href="style.css?v=groups-2" />
-    <script type="module" src="app.js?v=groups-3"></script>
+    <script type="module" src="app.js?v=live-1"></script>
   </head>
   <body>
     <a class="skip" href="#records">跳至贡献记录</a>
@@ -29,12 +29,12 @@
           <button data-nav="activity">最近动态</button>
         </nav>
         <div class="spacer"></div>
-        <button id="sync" class="sync" title="查看同步状态">正在读取数据</button>
+        <button id="sync" class="sync" title="查看同步状态" aria-live="polite">正在读取数据</button>
         <button
           id="refresh"
           class="ctrl refresh"
-          title="重新读取已发布的数据"
-          aria-label="重新读取已发布的数据"
+          title="立即从 GitHub 同步"
+          aria-label="立即从 GitHub 同步"
         >
           <i data-icon="refresh"></i>
         </button>

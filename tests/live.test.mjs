@@ -1,0 +1,116 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { classify, config, snapshot } from '../scripts/radar.mjs';
+import { refreshPublic, mergeSnapshot } from '../site/live.js';
+
+const synced = '2026-12-29T12:00:00Z';
+const later = '2026-12-29T13:00:00Z';
+const repo = 'apache/arrow';
+const raw = {
+  repository_url: 'https://api.github.com/repos/' + repo,
+  user: { login: config.user }, number: 42, title: 'Test title',
+  state: 'open', created_at: '2024-01-02T03:04:05Z', updated_at: synced, pull_request: {}
+};
+const old = snapshot([classify(raw)], [], synced, ['apache:commits']);
+const merged = { ...raw, state: 'closed', updated_at: later, closed_at: later,
+  pull_request: { merged_at: later }, title: 'Reviewed title', comments: 2 };
+const ok = (value) => Response.json(value);
+function api(items, overrides = {}) {
+  return async (url, options) => {
+    const { origin, pathname, searchParams } = new URL(url);
+    assert.equal(origin, 'https://api.github.com');
+    assert.equal(options.cache, 'no-store');
+    assert.equal(options.credentials, 'omit');
+    assert.ok(options.signal instanceof AbortSignal);
+    if (overrides[pathname]) return overrides[pathname](searchParams);
+    if (pathname === '/search/issues') {
+      assert.equal(searchParams.get('q'), 'author:' + config.user + ' is:public updated:>=2026-12-28T12:00:00Z');
+      assert.equal(searchParams.get('sort'), 'updated');
+      return ok({ items, total_count: items.length });
+    }
+    if (pathname === '/search/commits') return ok({ items: [] });
+    if (pathname.endsWith('/events/public')) return ok([]);
+    if (pathname.endsWith('/pulls/42'))
+      return ok({ ...merged, merged_at: later, head: { sha: '123' } });
+    throw new Error('unexpected request ' + pathname);
+  };
+}
+
+test('one click shows merges and new issues before enrichment, without losing archive metadata', async () => {
+  const issue = { ...raw, number: 43, pull_request: undefined, updated_at: later };
+  let early;
+  const next = await refreshPublic(old, {
+    fetcher: api([merged, issue, { ...issue, number: 44, user: { login: 'other' } },
+      { ...issue, repository_url: 'https://api.github.com/repos/apache/untracked' }]),
+    onItems: (data) => { early = data; }
+  });
+  for (const data of [early, next]) {
+    assert.equal(data.items.length, 2);
+    assert.equal(data.items[0].state, 'merged');
+    assert.equal(data.items[0].title, merged.title);
+    assert.equal(data.items[0].comments, 2);
+    assert.equal(data.items[1].kind, 'issue');
+    assert.equal(data.events.filter((e) => e.kind === 'merged').length, 1);
+    assert.deepEqual(data.live.warnings, []);
+    assert.deepEqual(data.warnings, old.warnings);
+    assert.equal(data.syncedAt, synced);
+  }
+  assert.equal(old.items[0].state, 'open');
+  assert.equal(old.live, undefined);
+  const repeated = await refreshPublic(next, { fetcher: api([raw]) });
+  assert.deepEqual(repeated.items, next.items);
+  assert.deepEqual(repeated.events, next.events);
+});
+
+test('visibility and scheduled rereads cannot undo live changes, even if a newer archive lags', async () => {
+  const live = await refreshPublic(old, { fetcher: api([merged]) });
+  for (const syncedAt of [old.syncedAt, '2026-12-29T12:02:00Z', '2099-01-01T00:00:00Z']) {
+    const result = mergeSnapshot(live, { ...old, syncedAt });
+    assert.equal(result.items[0].state, 'merged');
+    assert.equal(result.events.filter((e) => e.kind === 'merged').length, 1);
+  }
+  assert.equal(mergeSnapshot(live, { ...old, syncedAt: '2026-12-01' }), live);
+  const fresh = snapshot([classify({ ...merged, updated_at: '2026-12-29T14:00:00Z', comments: 3 })], [], later);
+  assert.equal(mergeSnapshot(live, fresh).items[0].comments, 3);
+});
+
+test('an updated visible pull can change even if the search index is behind', async () => {
+  const fetcher = api([], {
+    '/repos/apache/arrow/pulls/42': () => ok({ ...raw, updated_at: later, head: { sha: '123' } }),
+    '/repos/apache/arrow/pulls/42/reviews': () => ok([{ id: 1, state: 'APPROVED', user: { login: 'alice' } }]),
+    '/repos/apache/arrow/commits/123/check-runs': () => ok({ check_runs: [{ conclusion: 'success' }] }),
+    '/repos/apache/arrow/commits/123/status': () => ok({ statuses: [] })
+  });
+  const result = await refreshPublic(old, { fetcher, focus: old.items[0].id });
+  assert.deepEqual(result.live.warnings, []);
+  assert.equal(result.items[0].detail.ci.state, 'success');
+  assert.equal(result.items[0].detail.review, 'approved');
+  assert.equal(result.items[0].updated, later);
+  assert.equal(old.items[0].detail, undefined);
+});
+
+test('partial, offline and rate limited searches do not stamp success', async () => {
+  for (const [reason, fetcher] of [
+    ['incomplete', async () => ok({ incomplete_results: true, items: [] })],
+    ['limited', async () => new Response(null, { status: 429 })],
+    ['offline', async () => { throw new Error('offline'); }]
+  ]) {
+    let rendered = false;
+    await assert.rejects(refreshPublic(old, { fetcher, onItems: () => { rendered = true; } }), { message: reason });
+    assert.equal(rendered, false);
+    assert.equal(old.live, undefined);
+  }
+});
+
+test('pagination and unavailable extra services preserve successful changes', async () => {
+  const fetcher = api([], {
+    '/search/issues': (params) => ok({
+      items: params.get('page') === '1' ? [raw] : [merged], total_count: 2
+    }),
+    '/search/commits': () => new Response(null, { status: 503 }),
+    '/repos/apache/arrow/pulls/42': () => new Response(null, { status: 403 })
+  });
+  const result = await refreshPublic(old, { fetcher });
+  assert.equal(result.items[0].state, 'merged');
+  assert.deepEqual(result.live.warnings.sort(), ['budget', 'commits', 'pulls']);
+});

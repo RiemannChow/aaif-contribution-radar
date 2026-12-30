@@ -1,3 +1,4 @@
+import { mergeSnapshot, refreshPublic } from './live.js?v=live-1';
 import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-3';
 import { displayTitle } from './titles.js?v=groups-2';
 import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-2';
@@ -83,7 +84,9 @@ let data,
   view = 'home',
   type = 'pr',
   results = [],
-  busy = false;
+  busy = false,
+  syncing = false,
+  syncError = '';
 const mine = () => data.items.filter((r) => within(r.created));
 const badge = (row) =>
   chip(row.state === 'open' ? row.kind : row.state === 'draft' ? 'clock' : row.state, states[row.state]);
@@ -209,7 +212,7 @@ function renderLatest() {
           `<span class="round ${esc(kind)}">${icon(kind)}</span>
       <div title="${esc(eventName(e) + ' · ' + eventTitle(e))}"><b>${esc(name)}</b>
       <small>${esc(repo + ref)}</small></div>
-      <time datetime="${esc(e.at)}" title="${when(e.at)} 北京时间">${when(e.at).slice(0, 10) === when(data.syncedAt).slice(0, 10) ? when(e.at).slice(-5) : when(e.at).slice(5, 10).replace('-', '/')}</time>`,
+      <time datetime="${esc(e.at)}" title="${when(e.at)} 北京时间">${when(e.at).slice(0, 10) === when(latestCheck()).slice(0, 10) ? when(e.at).slice(-5) : when(e.at).slice(5, 10).replace('-', '/')}</time>`,
           'moment'
         );
       })
@@ -234,11 +237,7 @@ function render() {
     });
   renderGroups(counts);
   renderProjects(projects);
-  const stale = Date.now() - Date.parse(data.syncedAt) > 3 * 3600000;
-  const warning = stale || data.warnings.length;
-  $('sync').classList.toggle('warning', !!warning);
-  $('sync').innerHTML =
-    `<i></i>${warning ? (stale ? '更新延迟' : '部分数据待更新') : '同步于'} ${stamp(data.syncedAt)}`;
+  renderSync();
   $('notice').replaceChildren();
   if (project) {
     const current = data.projects.find((p) => p.id === project);
@@ -426,15 +425,36 @@ function detail(i) {
     <h3>相关动态</h3>${ev.map((e) => link(e.url, esc(eventName(e)) + stamp(e.at, true), 'log')).join('')}
     ${link(url, '在 GitHub 查看 ' + icon('external'), 'primary')}`);
 }
+function latestCheck() {
+  return data.live && Date.parse(data.live.at) >= Date.parse(data.syncedAt) ? data.live.at : data.syncedAt;
+}
+function renderSync() {
+  const at = latestCheck();
+  const live = at === data.live?.at;
+  const stale = Date.now() - Date.parse(at) > 3 * 3600000;
+  const partial = live ? data.live.warnings.length : data.warnings.length;
+  const status = $('sync');
+  status.classList.toggle('warning', !syncing && !!(syncError || stale || partial));
+  const label = syncing ? '正在同步…' : syncError || (stale ? '更新延迟' :
+    partial ? '部分数据待更新' : live ? '已刷新' : '同步于');
+  const clock = new Date(Date.parse(at) + 28800000).toISOString().slice(11, 19);
+  const time = live && !stale ? `<time datetime="${esc(at)}" title="${when(at)} 北京时间">${clock}</time>` : stamp(at);
+  status.innerHTML = `<i></i>${label} ${syncing || syncError ? '' : time}`;
+}
 function syncInfo() {
-  showDialog(`<h2 id="modalTitle">同步状态</h2><p>上次获取于 ${stamp(data.syncedAt, true)}（北京时间）。</p>
-    ${data.warnings.length ? `<p class="bad">待更新 · ${data.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
+  showDialog(`<h2 id="modalTitle">同步状态</h2><p>时间均为北京时间。</p>
+    ${syncError ? `<p class="bad">${esc(syncError)}，保留已有数据。请稍后重试。</p>` : ''}
+    ${data.live ? `<p>上次手动刷新 ${stamp(data.live.at, true)}</p>` : ''}
+    ${data.live?.warnings.length ? `<p class="bad">手动刷新未完成 · ${data.live.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
+    <p>后台快照 ${stamp(data.syncedAt, true)}</p>
+    ${data.warnings.length ? `<p class="bad">快照待更新 · ${data.warnings.map((k) => esc(warningName(k))).join('、')}</p>` : ''}
+    <p>手动刷新会直接查询 GitHub，更新本页的公开 PR、Issue 和近期动态。优先检查有变化或正在查看的 PR，最多两条。完整的审查、评论和 CI 由后台同步。</p>
     <p>GitHub Actions 每 30 分钟计划同步一次，排队和索引可能造成延迟。此页每 5 分钟重新读取已发布的快照。</p>
     <p>统计 @${esc(data.user)} 在 ${data.projects.length} 个项目和 AAIF 组织中的公开记录。AAIF、CNCF 和 AgentScope 按项目组织追踪。Apache 各项目、OceanBase、seekdb 和 OceanSeek 分仓库统计，seekdb 包含配套 SDK。</p>
     <p>PR 和 Issue 按创建时间筛选，动态按发生时间筛选。公开事件可能不完整。</p>
     <p>“需跟进”包含有冲突、收到修改请求、检查失败或等待授权的开放 PR。CI 汇总仅反映已报告的检查，时间线记录观察到状态变化的时间。</p>
     ${link(repoURL + '/actions/workflows/radar.yml', '查看同步任务 ' + icon('external'), 'primary')}
-    <button id="reload" class="ctrl">${icon('refresh')}重新读取快照</button>`);
+    <button id="reload" class="ctrl">${icon('refresh')}立即从 GitHub 同步</button>`);
 }
 function download() {
   const feed = type === 'activity';
@@ -460,7 +480,7 @@ function download() {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob(['\uFEFF', csv], { type: 'text/csv;charset=utf-8' }));
   a.download = (project || group || 'contributions') +
-    '-' + type + '-' + when(data.syncedAt).slice(0, 10) + '.csv';
+    '-' + type + '-' + when(latestCheck()).slice(0, 10) + '.csv';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
@@ -487,7 +507,7 @@ document.addEventListener('click', (e) => {
     $('modal').close();
   const b = e.target.closest('button');
   if (!b) return;
-  if (b.id === 'refresh') return load();
+  if (b.id === 'refresh') return syncNow();
   if (b.hasAttribute('data-scope')) {
     group = b.dataset.scope;
     project = '';
@@ -506,7 +526,7 @@ document.addEventListener('click', (e) => {
   }
   if (b.id === 'reload') {
     $('modal').close();
-    return load();
+    return syncNow();
   }
   if (!data) return;
   if (b.id === 'export') return download();
@@ -562,21 +582,57 @@ $('period').onchange = () => {
   page = 1;
   render();
 };
-async function load() {
-  if (busy) return;
-  busy = true;
+async function readSnapshot() {
+  const response = await fetch('data.json', { cache: 'no-store', signal: AbortSignal.timeout(10000) });
+  if (!response.ok) throw new Error('fetch failed');
+  const next = await response.json();
+  if (!Array.isArray(next.items) || !Array.isArray(next.events) || !Array.isArray(next.projects))
+    throw new Error('bad data');
+  if (!next.groups) {
+    next.groups = [{ id: 'aaif', name: 'AAIF' }];
+    next.projects.forEach((p) => (p.group = 'aaif'));
+  }
+  return next;
+}
+
+async function syncNow() {
+  if (syncing) return;
+  if (!data) await load();
+  if (!data || syncing) return;
+  syncing = true;
+  syncError = '';
   $('refresh').disabled = true;
+  renderSync();
+  const archive = readSnapshot().catch(() => null);
   try {
-    const response = await fetch('data.json', { cache: 'no-store' });
-    if (!response.ok) throw new Error('fetch failed');
-    const next = await response.json();
-    if (!Array.isArray(next.items) || !Array.isArray(next.events) || !Array.isArray(next.projects))
-      throw new Error('bad data');
-    // A cached snapshot from before the group rollout only contains AAIF.
-    if (!next.groups) {
-      next.groups = [{ id: 'aaif', name: 'AAIF' }];
-      next.projects.forEach((p) => (p.group = 'aaif'));
-    }
+    const focus = results.slice((page - 1) * pagesize, page * pagesize)
+      .find((row) => row.kind === 'pr' && ['open', 'draft'].includes(row.state))?.id;
+    data = await refreshPublic(data, {
+      focus,
+      onItems(next) {
+        data = next;
+        render();
+      }
+    });
+  } catch (error) {
+    syncError = error.message === 'limited' ? 'GitHub 限流' :
+      error.message === 'incomplete' ? '查询不完整' : '刷新失败';
+  } finally {
+    const next = await archive;
+    syncing = false;
+    $('refresh').disabled = false;
+    if (next) data = mergeSnapshot(data, next);
+    render();
+  }
+}
+
+async function load() {
+  if (busy || syncing) return;
+  busy = true;
+  if (!data) $('refresh').disabled = true;
+  try {
+    const next = await readSnapshot();
+    if (syncing) return;
     if (!data) {
       data = next;
       const params = new URLSearchParams(location.search);
@@ -591,10 +647,12 @@ async function load() {
         renderList();
       }
     } else {
-      data = next;
+      if (Date.parse(next.syncedAt) > Date.parse(latestCheck())) syncError = '';
+      data = mergeSnapshot(data, next);
       render();
     }
   } catch (error) {
+    if (syncing) return;
     console.error(error);
     $('sync').innerHTML = '读取失败';
     $('notice').innerHTML =
@@ -602,7 +660,7 @@ async function load() {
     if (!data) $('list').innerHTML = empty('请检查网络后重试');
   } finally {
     busy = false;
-    $('refresh').disabled = false;
+    if (!syncing) $('refresh').disabled = false;
   }
 }
 document.querySelectorAll('[data-icon]').forEach((i) => (i.innerHTML = icon(i.dataset.icon)));

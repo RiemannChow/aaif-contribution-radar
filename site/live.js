@@ -1,0 +1,138 @@
+import { createRadar } from './records.js?v=live-1';
+
+const day = 86400000;
+const github = 'https://api.github.com';
+
+// A later read from Pages can still contain older results from GitHub Search.
+// Preserve records already observed in this tab until the archive catches up.
+export function mergeSnapshot(current, next) {
+  if (!current || current.user !== next.user) return next;
+  if (Date.parse(next.syncedAt) < Date.parse(current.syncedAt)) return current;
+  if (!current.live) return next;
+  const newer = Date.parse(current.live.at) >= Date.parse(next.syncedAt);
+  const rows = new Map(next.items.map((row) => [row.id, row]));
+  for (const row of current.items) {
+    const other = rows.get(row.id);
+    if (!other || Date.parse(row.updated) > Date.parse(other.updated) ||
+        (row.updated === other.updated && (newer || (row.mergedAt && !other.mergedAt))))
+      rows.set(row.id, row);
+  }
+  const merged = createRadar(next).snapshot([...rows.values()], [...current.events, ...next.events],
+    next.syncedAt, next.warnings);
+  return { ...merged, refreshed: next.refreshed, live: current.live };
+}
+
+export async function refreshPublic(base, { fetcher = fetch, focus, onItems } = {}) {
+  const radar = createRadar(base);
+  const user = encodeURIComponent(base.user);
+  const signal = AbortSignal.timeout(15000);
+  const get = async (path) => {
+    const response = await fetcher(github + path, { cache: 'no-store', credentials: 'omit', signal });
+    if (!response.ok) {
+      const limited = [403, 429].includes(response.status);
+      throw new Error(limited ? 'limited' : 'unavailable');
+    }
+    const body = await response.json();
+    if (body.incomplete_results) throw new Error('incomplete');
+    return body;
+  };
+
+  // Overlap the last published poll by a day so delayed indexing and edits
+  // to old PRs are picked up. Search once across groups, then filter locally.
+  const since = new Date(Date.parse(base.syncedAt) - day).toISOString().slice(0, 19) + 'Z';
+  const query = encodeURIComponent('author:' + base.user + ' is:public updated:>=' + since);
+  const rows = new Map(base.items.map((row) => [row.id, row]));
+  const events = [...base.events];
+  const warnings = new Set();
+  const changed = new Map();
+  let received = 0;
+  for (let page = 1; page <= 3; page++) {
+    const result = await get('/search/issues?q=' + query + '&sort=updated&order=desc&per_page=100&page=' + page);
+    if (!Number.isInteger(result.total_count) || !Array.isArray(result.items))
+      throw new Error('incomplete');
+    for (const raw of result.items) {
+      const repo = raw.repository_url?.split('/repos/')[1];
+      if (!radar.publicRepo(repo) || !radar.mine(raw.user?.login)) continue;
+      const id = radar.itemKey(repo, raw.number);
+      const prior = rows.get(id);
+      const row = radar.classify(raw, prior);
+      if (!row?.own || !Number.isFinite(Date.parse(row.updated)) || !Number.isFinite(Date.parse(row.created))) continue;
+      rows.set(id, row);
+      if (prior?.updated !== row.updated || prior?.state !== row.state) changed.set(id, row);
+    }
+    received += result.items.length;
+    if (received >= result.total_count) break;
+    if (!result.items.length || page === 3) {
+      warnings.add('own');
+      break;
+    }
+  }
+
+  const at = new Date().toISOString();
+  const result = () => ({
+    ...radar.snapshot([...rows.values()], events, base.syncedAt, base.warnings),
+    refreshed: base.refreshed,
+    live: { at, warnings: [...warnings] }
+  });
+  // Show new counts and merges without waiting for slower details.
+  onItems?.(result());
+
+  const optional = async (label, run) => {
+    try {
+      await run();
+    } catch (error) {
+      warnings.add(label);
+      if (error.message === 'limited') warnings.add('budget');
+    }
+  };
+  const enrich = async (item) => {
+    const row = { ...item };
+    const root = '/repos/' + row.repo;
+    const pull = root + '/pulls/' + row.number;
+    const pr = await get(pull);
+    if (Date.parse(pr.updated_at) < Date.parse(row.updated)) return;
+    const prior = row.detail;
+    radar.updatePull(row, pr);
+    row.title = pr.title || row.title;
+    row.comments = pr.comments ?? row.comments;
+    rows.set(row.id, row);
+    if (prior?.sha && prior.sha !== row.detail.sha)
+      events.push(radar.event('push', row.repo, row.updated, row.detail.sha, row.title,
+        radar.itemUrl(row) + '/commits/' + row.detail.sha, row.id, base.user));
+    if (row.state === 'merged' || row.state === 'closed') return;
+    const head = root + '/commits/' + row.detail.sha;
+    await Promise.all([
+      optional('reviews', async () => {
+        const reviews = await get(pull + '/reviews?per_page=100');
+        if (reviews.length === 100) throw new Error('incomplete');
+        row.detail.review = radar.reviewState(reviews);
+        events.push(...reviews.map((r) => radar.interaction(row, r, 'review')));
+      }),
+      optional('checks', async () => {
+        const [checks, status] = await Promise.all([
+          get(head + '/check-runs?per_page=100'), get(head + '/status?per_page=100')
+        ]);
+        if (checks.total_count > checks.check_runs.length || status.total_count > status.statuses.length)
+          throw new Error('incomplete');
+        row.detail.ci = radar.checkState(checks.check_runs, status.statuses);
+      })
+    ]);
+  };
+
+  // Never fan out to every open PR on an anonymous browser connection.
+  const pulls = [...changed.values()].filter((r) => r.kind === 'pr');
+  const selected = rows.get(focus);
+  if (selected?.kind === 'pr' && !changed.has(focus)) pulls.push(selected);
+  await Promise.all([
+    ...pulls.slice(0, 2).map((row) => optional('pulls', () => enrich(row))),
+    optional('events', async () => {
+      const feed = await get('/users/' + user + '/events/public?per_page=100');
+      events.push(...feed.map(radar.fromPublicEvent));
+    }),
+    optional('commits', async () => {
+      const commits = await get('/search/commits?q=author%3A' + user + '&sort=committer-date&order=desc&per_page=100');
+      events.push(...commits.items.map(radar.fromCommit));
+    })
+  ]);
+  return result();
+}
