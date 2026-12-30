@@ -366,9 +366,11 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T12:33:01.385Z",
+  "syncedAt": "2026-12-30T12:53:54.858Z",
   "warnings": [
     "agentscope:commits",
+    "apache:commits",
+    "cncf:commits",
     "independent:commits"
   ],
   "items": [
@@ -541,17 +543,17 @@
       "own": true,
       "state": "open",
       "created": "2026-12-30T01:11:27Z",
-      "updated": "2026-12-30T08:07:50Z",
+      "updated": "2026-12-30T12:48:29Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "6c2efff78381024c32132dabb041acf668603cb2",
-        "additions": 14,
-        "deletions": 7,
+        "sha": "cc0babba72a3c08e733f087ca149d78f15a5ccde",
+        "additions": 36,
+        "deletions": 15,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
@@ -646,17 +648,17 @@
       "own": true,
       "state": "open",
       "created": "2026-12-30T01:06:36Z",
-      "updated": "2026-12-30T08:07:35Z",
+      "updated": "2026-12-30T12:48:29Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "adcc6b24d7e04db76ee014df8b9d74778d140ab1",
-        "additions": 21,
-        "deletions": 23,
+        "sha": "63aebee5d42df1d4ffd0544b77dd1ca3a0cd8b38",
+        "additions": 30,
+        "deletions": 29,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
@@ -4557,6 +4559,28 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/seekdb:push:63aebee5d42df1d4ffd0544b77dd1ca3a0cd8b38",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T12:48:29Z",
+      "kind": "push",
+      "title": "fix(ai-gateway): report truncated upstream responses as transport errors",
+      "url": "https://github.com/oceanbase/seekdb/pull/2932/commits/63aebee5d42df1d4ffd0544b77dd1ca3a0cd8b38",
+      "ref": "oceanbase/seekdb#2932",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "oceanbase/seekdb:push:cc0babba72a3c08e733f087ca149d78f15a5ccde",
+      "project": "seekdb",
+      "repo": "oceanbase/seekdb",
+      "at": "2026-12-30T12:48:29Z",
+      "kind": "push",
+      "title": "fix(deploy): recheck the managed process after readiness probes",
+      "url": "https://github.com/oceanbase/seekdb/pull/2933/commits/cc0babba72a3c08e733f087ca149d78f15a5ccde",
+      "ref": "oceanbase/seekdb#2933",
+      "actor": "RiemannChow"
+    },
     {
       "id": "agentscope-ai/agentscope:pr:5336",
       "project": "agentscope",
