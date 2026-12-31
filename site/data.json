@@ -366,13 +366,9 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T12:16:14.309Z",
+  "syncedAt": "2026-12-31T14:59:44.761Z",
   "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "budget",
-    "cncf:commits",
-    "independent:commits"
+    "budget"
   ],
   "items": [
     {
@@ -807,7 +803,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T10:54:03Z",
-      "updated": "2026-12-31T10:54:03Z",
+      "updated": "2026-12-31T13:51:31Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -821,11 +817,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 8,
-          "good": 19,
+          "pending": 0,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -841,10 +837,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T10:53:52Z",
-      "updated": "2026-12-31T10:53:52Z",
+      "updated": "2026-12-31T13:54:01Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "143eec0eb01f699e8f866abb6c6881a435ee99f7",
@@ -855,11 +851,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 14,
-          "good": 13,
+          "pending": 0,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -1071,13 +1067,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
-          "bad": 0,
-          "pending": 31,
-          "good": 9,
+          "state": "failure",
+          "total": 45,
+          "bad": 15,
+          "pending": 0,
+          "good": 26,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "CI result",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 2",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.12 / shard 3",
+            "Python / Native / Python 3.12 / shard 4"
+          ]
         }
       }
     },
@@ -1155,7 +1162,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T09:04:16Z",
-      "updated": "2026-12-31T11:26:34Z",
+      "updated": "2026-12-31T14:24:23Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -1171,11 +1178,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 7,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 6,
-          "good": 1,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -2006,13 +2013,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
-          "bad": 0,
-          "pending": 31,
-          "good": 9,
+          "state": "failure",
+          "total": 45,
+          "bad": 15,
+          "pending": 0,
+          "good": 26,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "CI result",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 2",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.12 / shard 3",
+            "Python / Native / Python 3.12 / shard 4"
+          ]
         }
       }
     },
@@ -2060,7 +2078,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T05:23:03Z",
-      "updated": "2026-12-31T06:49:56Z",
+      "updated": "2026-12-31T14:42:32Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -2311,13 +2329,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
-          "bad": 0,
-          "pending": 37,
-          "good": 3,
+          "state": "failure",
+          "total": 45,
+          "bad": 18,
+          "pending": 0,
+          "good": 23,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "CI result",
+            "Python / Native / Python 3.10 / shard 1",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 2",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 1",
+            "Python / Native / Python 3.12 / shard 2"
+          ]
         }
       }
     },
@@ -7350,6 +7379,132 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/paimon:ci_failure:12522-2026-12-31T14:57:29.184Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T14:57:29.184Z",
+      "kind": "ci_failure",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/checks",
+      "ref": "apache/paimon#12522"
+    },
+    {
+      "id": "apache/paimon:ci_failure:12540-2026-12-31T14:57:17.909Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T14:57:17.909Z",
+      "kind": "ci_failure",
+      "title": "[python] Keep exact decimal bounds when pruning Mosaic row groups",
+      "url": "https://github.com/apache/paimon/pull/12540/checks",
+      "ref": "apache/paimon#12540"
+    },
+    {
+      "id": "apache/paimon:ci_failure:12514-2026-12-31T14:57:12.869Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T14:57:12.869Z",
+      "kind": "ci_failure",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/checks",
+      "ref": "apache/paimon#12514"
+    },
+    {
+      "id": "apache/druid:ci_success:21383-2026-12-31T14:56:46.399Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T14:56:46.399Z",
+      "kind": "ci_success",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383/checks",
+      "ref": "apache/druid#21383"
+    },
+    {
+      "id": "apache/druid:ci_success:21382-2026-12-31T14:56:44.767Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T14:56:44.767Z",
+      "kind": "ci_success",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382/checks",
+      "ref": "apache/druid#21382"
+    },
+    {
+      "id": "apache/dubbo:ci_success:16964-2026-12-31T14:56:43.047Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T14:56:43.047Z",
+      "kind": "ci_success",
+      "title": "fix(triple): preserve large integer values in REST decimal conversions",
+      "url": "https://github.com/apache/dubbo/pull/16964/checks",
+      "ref": "apache/dubbo#16964"
+    },
+    {
+      "id": "apache/druid:comment:8255850665",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T13:54:01Z",
+      "kind": "comment",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382#issuecomment-8255850665",
+      "ref": "apache/druid#21382",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:comment:5109677477",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T13:51:31Z",
+      "kind": "comment",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383#discussion_r5109677477",
+      "ref": "apache/druid#21383",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:comment:5109677481",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T13:51:31Z",
+      "kind": "comment",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383#discussion_r5109677481",
+      "ref": "apache/druid#21383",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:review:6574735745",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T13:51:31Z",
+      "kind": "review",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383#pullrequestreview-6574735745",
+      "ref": "apache/druid#21383",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:review:6574118734",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T12:34:55Z",
+      "kind": "review",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382#pullrequestreview-6574118734",
+      "ref": "apache/druid#21382",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:review:6574112109",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T12:34:02Z",
+      "kind": "review",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383#pullrequestreview-6574112109",
+      "ref": "apache/druid#21383",
+      "actor": "FrankChen021"
+    },
     {
       "id": "apache/dubbo:ci_success:16962-2026-12-31T12:12:41.260Z",
       "project": "dubbo",
