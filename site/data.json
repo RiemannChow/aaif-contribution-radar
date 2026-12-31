@@ -366,9 +366,77 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-30T18:47:24.463Z",
+  "syncedAt": "2026-12-31T00:11:16.320Z",
   "warnings": [],
   "items": [
+    {
+      "id": "oceanbase/oceanseek#12",
+      "repo": "oceanbase/oceanseek",
+      "number": 12,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Fail incomplete upgrade steps when the timeout ends between polls",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T00:04:59Z",
+      "updated": "2026-12-31T00:04:59Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "3f21f79f5358642fa25236dd04f25a3371992334",
+        "additions": 161,
+        "deletions": 84,
+        "files": 6,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanseek#11",
+      "repo": "oceanbase/oceanseek",
+      "number": 11,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Use tenant compatibility for compaction and CS encoding upgrade checks",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T00:03:59Z",
+      "updated": "2026-12-31T00:03:59Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "b114b5f3ce94d007b4167c8bae50e8210368a280",
+        "additions": 68,
+        "deletions": 6,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/pinot#20742",
       "repo": "apache/pinot",
@@ -452,7 +520,7 @@
           "state": "failure",
           "total": 5,
           "bad": 1,
-          "pending": 1,
+          "pending": 0,
           "good": 1,
           "blocked": 0,
           "problems": [
@@ -588,7 +656,7 @@
           "state": "failure",
           "total": 8,
           "bad": 5,
-          "pending": 1,
+          "pending": 0,
           "good": 2,
           "blocked": 0,
           "problems": [
@@ -3303,7 +3371,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -4854,6 +4922,26 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/oceanseek:pr:12",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-31T00:04:59Z",
+      "kind": "pr",
+      "title": "Fail incomplete upgrade steps when the timeout ends between polls",
+      "url": "https://github.com/oceanbase/oceanseek/pull/12",
+      "ref": "oceanbase/oceanseek#12"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:11",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-31T00:03:59Z",
+      "kind": "pr",
+      "title": "Use tenant compatibility for compaction and CS encoding upgrade checks",
+      "url": "https://github.com/oceanbase/oceanseek/pull/11",
+      "ref": "oceanbase/oceanseek#11"
+    },
     {
       "id": "apache/pinot:pr:20742",
       "project": "pinot",
