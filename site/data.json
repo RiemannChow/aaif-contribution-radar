@@ -366,11 +366,234 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T09:23:30.425Z",
+  "syncedAt": "2026-12-31T10:27:31.797Z",
   "warnings": [
-    "budget"
+    "agentscope:commits",
+    "apache:commits",
+    "budget",
+    "independent:commits"
   ],
   "items": [
+    {
+      "id": "helm/helm#33234",
+      "repo": "helm/helm",
+      "number": 33234,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(downloader): append .prov to the chart path before the query",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:23:28Z",
+      "updated": "2026-12-31T10:23:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "165fc69db231f2a3ed9e62b3df833a6919e00f26",
+        "additions": 59,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/kafka#24943",
+      "repo": "apache/kafka",
+      "number": 24943,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Keep small nonzero numbers from becoming zero in Connect headers",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:12:32Z",
+      "updated": "2026-12-31T10:12:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "12c605fbca3a6efaf737f3556f12dd3093ab06ad",
+        "additions": 14,
+        "deletions": 5,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19067",
+      "repo": "apache/dolphinscheduler",
+      "number": 19067,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19066][Task-API] Keep literal path separators in formatted time placeholders",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:57:02Z",
+      "updated": "2026-12-31T10:05:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19066
+      ],
+      "detail": {
+        "sha": "67e8089bfd49f0adecfee2e50667d69fca570d8e",
+        "additions": 18,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19066",
+      "repo": "apache/dolphinscheduler",
+      "number": 19066,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [TaskPlugin] Time placeholders lose path separators or fail on a trailing backslash",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:53:57Z",
+      "updated": "2026-12-31T09:53:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "openresponses/openresponses#107",
+      "repo": "openresponses/openresponses",
+      "number": 107,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Resolve schema references by local JSON Pointer in the API reference",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:39:16Z",
+      "updated": "2026-12-31T09:39:20Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "1b2c4942fc78123ff12751d6a06bd36305d10a69",
+        "additions": 95,
+        "deletions": 22,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12540",
+      "repo": "apache/paimon",
+      "number": 12540,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Keep exact decimal bounds when pruning Mosaic row groups",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:25:43Z",
+      "updated": "2026-12-31T09:25:43Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "d47e9d443d80726fbb79a8ea4a852e3d9ed0422b",
+        "additions": 20,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "tikv/tikv#20602",
+      "repo": "tikv/tikv",
+      "number": 20602,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "config: reject NaN for the unified read pool CPU threshold",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:22:51Z",
+      "updated": "2026-12-31T09:25:30Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20588
+      ],
+      "detail": {
+        "sha": "2ae585ba2c12d9640a71726684c342dd6024c8db",
+        "additions": 15,
+        "deletions": 1,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 1,
+          "good": 4,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/kafka#24940",
       "repo": "apache/kafka",
@@ -381,7 +604,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T09:12:56Z",
-      "updated": "2026-12-31T09:12:56Z",
+      "updated": "2026-12-31T09:48:11Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -424,10 +647,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 7,
+          "total": 24,
           "bad": 0,
-          "pending": 6,
-          "good": 1,
+          "pending": 17,
+          "good": 7,
           "blocked": 0,
           "problems": []
         }
@@ -459,7 +682,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:58:36Z",
-      "updated": "2026-12-31T08:58:37Z",
+      "updated": "2026-12-31T09:23:48Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -495,10 +718,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:56:39Z",
-      "updated": "2026-12-31T08:56:39Z",
+      "updated": "2026-12-31T09:36:47Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": []
     },
     {
@@ -549,10 +772,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:36:54Z",
-      "updated": "2026-12-31T08:37:54Z",
+      "updated": "2026-12-31T10:06:19Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16960
       ],
@@ -566,10 +789,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 24,
+          "total": 26,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 3,
+          "good": 23,
           "blocked": 0,
           "problems": []
         }
@@ -585,10 +808,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:30:30Z",
-      "updated": "2026-12-31T08:31:40Z",
+      "updated": "2026-12-31T10:10:52Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16959
       ],
@@ -602,10 +825,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 24,
+          "total": 28,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 4,
+          "good": 24,
           "blocked": 0,
           "problems": []
         }
@@ -668,10 +891,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 6,
+          "total": 43,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 31,
+          "good": 9,
           "blocked": 0,
           "problems": []
         }
@@ -702,10 +925,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 6,
+          "total": 43,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 29,
+          "good": 11,
           "blocked": 0,
           "problems": []
         }
@@ -877,13 +1100,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
-          "bad": 0,
-          "pending": 31,
-          "good": 9,
+          "state": "failure",
+          "total": 45,
+          "bad": 12,
+          "pending": 1,
+          "good": 28,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Python / Native / Python 3.10 / shard 1",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 1",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.12 / shard 3",
+            "Python / Native / Python 3.13 / shard 1",
+            "Python / Native / Python 3.13 / shard 2"
+          ]
         }
       }
     },
@@ -1224,7 +1458,15 @@
         "commits": 3,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
       }
     },
     {
@@ -1440,11 +1682,11 @@
       "kind": "pr",
       "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-31T03:54:48Z",
-      "updated": "2026-12-31T07:18:05Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T09:40:44Z",
+      "closed": "2026-12-31T09:40:44Z",
+      "mergedAt": "2026-12-31T09:40:44Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1454,7 +1696,7 @@
         "files": 2,
         "commits": 2,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "failure",
           "total": 43,
@@ -1508,38 +1750,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T03:20:24Z",
-      "updated": "2026-12-31T09:18:59Z",
+      "updated": "2026-12-31T09:58:09Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
       "related": [],
       "detail": {
-        "sha": "e897137fba757ba4975adc58eef747bcf7471a39",
-        "additions": 20,
-        "deletions": 10,
+        "sha": "dc7163d939c96f7abe6884c8640c9c5685a4d324",
+        "additions": 34,
+        "deletions": 1,
         "files": 2,
-        "commits": 2,
+        "commits": 3,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
-          "total": 43,
-          "bad": 13,
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
           "pending": 1,
-          "good": 26,
+          "good": 0,
           "blocked": 0,
-          "problems": [
-            "Python / Legacy Python / Python 3.6.15",
-            "Python / Native / Python 3.10 / shard 1",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 3",
-            "Python / Native / Python 3.12 / shard 1",
-            "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3",
-            "Python / Native / Python 3.13 / shard 1"
-          ]
+          "problems": []
         }
       }
     },
@@ -6572,6 +6803,150 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/paimon:ci_failure:12529-2026-12-31T10:24:52.156Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T10:24:52.156Z",
+      "kind": "ci_failure",
+      "title": "[python] Keep whole milliseconds in commit timeout and retry settings",
+      "url": "https://github.com/apache/paimon/pull/12529/checks",
+      "ref": "apache/paimon#12529"
+    },
+    {
+      "id": "apache/paimon:ci_pending:12514-2026-12-31T10:24:26.236Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T10:24:26.236Z",
+      "kind": "ci_pending",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/checks",
+      "ref": "apache/paimon#12514"
+    },
+    {
+      "id": "helm/helm:pr:33234",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T10:23:28Z",
+      "kind": "pr",
+      "title": "fix(downloader): append .prov to the chart path before the query",
+      "url": "https://github.com/helm/helm/pull/33234",
+      "ref": "helm/helm#33234"
+    },
+    {
+      "id": "apache/kafka:pr:24943",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-31T10:12:32Z",
+      "kind": "pr",
+      "title": "MINOR: Keep small nonzero numbers from becoming zero in Connect headers",
+      "url": "https://github.com/apache/kafka/pull/24943",
+      "ref": "apache/kafka#24943"
+    },
+    {
+      "id": "apache/paimon:push:dc7163d939c96f7abe6884c8640c9c5685a4d324",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:58:09Z",
+      "kind": "push",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/commits/dc7163d939c96f7abe6884c8640c9c5685a4d324",
+      "ref": "apache/paimon#12514",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19067",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T09:57:02Z",
+      "kind": "pr",
+      "title": "[Fix-19066][Task-API] Keep literal path separators in formatted time placeholders",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19067",
+      "ref": "apache/dolphinscheduler#19067"
+    },
+    {
+      "id": "apache/dubbo:comment:8250701908",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T09:56:31Z",
+      "kind": "comment",
+      "title": "fix(triple): use a single sign for negative REST TimeZone offsets",
+      "url": "https://github.com/apache/dubbo/pull/16962#issuecomment-8250701908",
+      "ref": "apache/dubbo#16962",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/dubbo:comment:8250678687",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T09:55:24Z",
+      "kind": "comment",
+      "title": "fix(triple): preserve nonzero integers in REST boolean conversion",
+      "url": "https://github.com/apache/dubbo/pull/16961#issuecomment-8250678687",
+      "ref": "apache/dubbo#16961",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19066",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T09:53:57Z",
+      "kind": "issue",
+      "title": "[Bug] [TaskPlugin] Time placeholders lose path separators or fail on a trailing backslash",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19066",
+      "ref": "apache/dolphinscheduler#19066"
+    },
+    {
+      "id": "apache/paimon:merged:12516",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:40:44Z",
+      "kind": "merged",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516",
+      "ref": "apache/paimon#12516"
+    },
+    {
+      "id": "openresponses/openresponses:pr:107",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-31T09:39:16Z",
+      "kind": "pr",
+      "title": "[openresponses] Resolve schema references by local JSON Pointer in the API reference",
+      "url": "https://github.com/openresponses/openresponses/pull/107",
+      "ref": "openresponses/openresponses#107"
+    },
+    {
+      "id": "apache/paimon:approved:6572649785",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:38:43Z",
+      "kind": "approved",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516#pullrequestreview-6572649785",
+      "ref": "apache/paimon#12516",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/paimon:pr:12540",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:25:43Z",
+      "kind": "pr",
+      "title": "[python] Keep exact decimal bounds when pruning Mosaic row groups",
+      "url": "https://github.com/apache/paimon/pull/12540",
+      "ref": "apache/paimon#12540"
+    },
+    {
+      "id": "tikv/tikv:pr:20602",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T09:22:51Z",
+      "kind": "pr",
+      "title": "config: reject NaN for the unified read pool CPU threshold",
+      "url": "https://github.com/tikv/tikv/pull/20602",
+      "ref": "tikv/tikv#20602"
+    },
     {
       "id": "apache/paimon:ci_failure:12516-2026-12-31T09:20:47.078Z",
       "project": "paimon",
