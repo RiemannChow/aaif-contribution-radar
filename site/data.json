@@ -366,13 +366,439 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T07:42:34.993Z",
+  "syncedAt": "2026-12-31T09:23:30.425Z",
   "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "independent:commits"
+    "budget"
   ],
   "items": [
+    {
+      "id": "apache/kafka#24940",
+      "repo": "apache/kafka",
+      "number": 24940,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Preserve integer precision in Connect decimal conversions",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:12:56Z",
+      "updated": "2026-12-31T09:12:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "87c3531247614a5aa3881e40860d75744df8fe76",
+        "additions": 36,
+        "deletions": 2,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/dubbo#16964",
+      "repo": "apache/dubbo",
+      "number": 16964,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(triple): preserve large integer values in REST decimal conversions",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T09:04:16Z",
+      "updated": "2026-12-31T09:05:25Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16963
+      ],
+      "detail": {
+        "sha": "a1f509008d25db14c11161c9ab4d45a8cf65eaf3",
+        "additions": 58,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 7,
+          "bad": 0,
+          "pending": 6,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16963",
+      "repo": "apache/dubbo",
+      "number": 16963,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] Triple REST narrows large numbers when converting to BigDecimal and BigInteger",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:59:34Z",
+      "updated": "2026-12-31T08:59:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/dolphinscheduler#19065",
+      "repo": "apache/dolphinscheduler",
+      "number": 19065,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19064][Task-API] Preserve boolean and null elements in SQL LIST parameters",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:58:36Z",
+      "updated": "2026-12-31T08:58:37Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19064
+      ],
+      "detail": {
+        "sha": "aad88ef9228199f494c7cadf01d2e54992cf08e1",
+        "additions": 36,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19064",
+      "repo": "apache/dolphinscheduler",
+      "number": 19064,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] SQL LIST input parameters lose boolean types and fail on null elements",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:56:39Z",
+      "updated": "2026-12-31T08:56:39Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "tikv/tikv#20600",
+      "repo": "tikv/tikv",
+      "number": 20600,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "tidb_query_expr: match TiDB delimiter order for negative SUBSTRING_INDEX counts",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:50:30Z",
+      "updated": "2026-12-31T08:52:50Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20595
+      ],
+      "detail": {
+        "sha": "3b711b86788a4d1a86b2b224537f27d29ba84791",
+        "additions": 45,
+        "deletions": 29,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 1,
+          "good": 4,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16962",
+      "repo": "apache/dubbo",
+      "number": 16962,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(triple): use a single sign for negative REST TimeZone offsets",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:36:54Z",
+      "updated": "2026-12-31T08:37:54Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16960
+      ],
+      "detail": {
+        "sha": "f15f34faf83f65697727fe75c0ff4c87c6d19c94",
+        "additions": 12,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16961",
+      "repo": "apache/dubbo",
+      "number": 16961,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(triple): preserve nonzero integers in REST boolean conversion",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:30:30Z",
+      "updated": "2026-12-31T08:31:40Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16959
+      ],
+      "detail": {
+        "sha": "64cc0b9dd232415ad4332e6c8d18ed5529fc4dc8",
+        "additions": 16,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16960",
+      "repo": "apache/dubbo",
+      "number": 16960,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] Triple REST loses negative hour offsets when converting numbers to TimeZone",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:29:58Z",
+      "updated": "2026-12-31T08:29:58Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/dubbo#16959",
+      "repo": "apache/dubbo",
+      "number": 16959,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] Triple REST converts nonzero integers to false when the low 32 bits are zero",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:28:55Z",
+      "updated": "2026-12-31T08:28:55Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/paimon#12533",
+      "repo": "apache/paimon",
+      "number": 12533,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Preserve nullable BIGINTs in full-text search JSON",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:12:02Z",
+      "updated": "2026-12-31T08:12:02Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "5480710a9674b12416b70a930cba3bb97b808916",
+        "additions": 35,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12532",
+      "repo": "apache/paimon",
+      "number": 12532,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Serialize dates, times, decimals and binary values in SQL CLI JSON",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T08:08:47Z",
+      "updated": "2026-12-31T08:08:47Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "c930ef8ba8c54fceec37dbbcd5ca72713b578c8b",
+        "additions": 32,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19063",
+      "repo": "apache/dolphinscheduler",
+      "number": 19063,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19062][Task-API] Use the last day of the month for thisMonthEnd dependencies",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:55:36Z",
+      "updated": "2026-12-31T07:59:07Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19062
+      ],
+      "detail": {
+        "sha": "ef717a8d18d7ff606b210ef978750e72ad0e64ad",
+        "additions": 19,
+        "deletions": 8,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19062",
+      "repo": "apache/dolphinscheduler",
+      "number": 19062,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] thisMonthEnd resolves to the first day of the month",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:51:36Z",
+      "updated": "2026-12-31T08:27:51Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/dolphinscheduler#19061",
+      "repo": "apache/dolphinscheduler",
+      "number": 19061,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19060][Common] Preserve repeated hours in dependency windows",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:39:32Z",
+      "updated": "2026-12-31T07:46:37Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19060
+      ],
+      "detail": {
+        "sha": "d6629a41c2079a86da59cc06fb75b7ccb0e9d4f0",
+        "additions": 35,
+        "deletions": 24,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "tikv/tikv#20598",
       "repo": "tikv/tikv",
@@ -383,7 +809,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T07:37:50Z",
-      "updated": "2026-12-31T07:39:08Z",
+      "updated": "2026-12-31T07:40:26Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -402,8 +828,8 @@
           "state": "failure",
           "total": 6,
           "bad": 1,
-          "pending": 2,
-          "good": 3,
+          "pending": 1,
+          "good": 4,
           "blocked": 0,
           "problems": [
             "check-issue-triage-complete"
@@ -421,10 +847,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T07:36:50Z",
-      "updated": "2026-12-31T07:36:50Z",
+      "updated": "2026-12-31T08:16:07Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": []
     },
     {
@@ -452,10 +878,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 1,
+          "total": 43,
           "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "pending": 31,
+          "good": 9,
           "blocked": 0,
           "problems": []
         }
@@ -471,10 +897,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T07:10:27Z",
-      "updated": "2026-12-31T07:11:27Z",
+      "updated": "2026-12-31T08:45:50Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16954
       ],
@@ -487,11 +913,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 24,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -507,10 +933,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T07:10:13Z",
-      "updated": "2026-12-31T07:11:25Z",
+      "updated": "2026-12-31T08:35:45Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16953
       ],
@@ -523,11 +949,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 24,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -785,28 +1211,20 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T05:35:42Z",
-      "updated": "2026-12-31T07:18:15Z",
+      "updated": "2026-12-31T08:43:30Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
-        "sha": "126f6c8764bf6e619e2f7523c138a6981d9f6dc3",
-        "additions": 38,
-        "deletions": 5,
-        "files": 7,
-        "commits": 2,
+        "sha": "e95ea53a68c66da37fe90d08dd66f9b956a023ac",
+        "additions": 82,
+        "deletions": 26,
+        "files": 8,
+        "commits": 3,
         "conflict": false,
         "review": null,
-        "ci": {
-          "state": "pending",
-          "total": 1,
-          "bad": 0,
-          "pending": 1,
-          "good": 0,
-          "blocked": 0,
-          "problems": []
-        }
+        "ci": null
       }
     },
     {
@@ -1038,13 +1456,19 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 1,
-          "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "state": "failure",
+          "total": 43,
+          "bad": 5,
+          "pending": 11,
+          "good": 24,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.12 / shard 1",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.13 / shard 1",
+            "Python / Native / Python 3.13 / shard 3"
+          ]
         }
       }
     },
@@ -1084,10 +1508,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T03:20:24Z",
-      "updated": "2026-12-31T07:17:52Z",
+      "updated": "2026-12-31T09:18:59Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "e897137fba757ba4975adc58eef747bcf7471a39",
@@ -1098,13 +1522,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 1,
-          "bad": 0,
+          "state": "failure",
+          "total": 43,
+          "bad": 13,
           "pending": 1,
-          "good": 0,
+          "good": 26,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Python / Legacy Python / Python 3.6.15",
+            "Python / Native / Python 3.10 / shard 1",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 1",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.12 / shard 3",
+            "Python / Native / Python 3.13 / shard 1"
+          ]
         }
       }
     },
@@ -1316,11 +1751,11 @@
       "kind": "pr",
       "title": "[docs] Fix named arguments in Flink function, compaction and tag examples",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-31T01:30:29Z",
-      "updated": "2026-12-31T01:30:29Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T09:13:59Z",
+      "closed": "2026-12-31T09:13:59Z",
+      "mergedAt": "2026-12-31T09:13:59Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1330,7 +1765,7 @@
         "files": 3,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 6,
@@ -1350,11 +1785,11 @@
       "kind": "pr",
       "title": "[docs] Make the Flink Hive catalog and table-scoped option examples executable",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-31T01:30:29Z",
-      "updated": "2026-12-31T01:30:29Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T09:13:40Z",
+      "closed": "2026-12-31T09:13:40Z",
+      "mergedAt": "2026-12-31T09:13:40Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1364,7 +1799,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 6,
@@ -2331,11 +2766,11 @@
       "kind": "pr",
       "title": "[docs] Distinguish Flink rollback by commit time and watermark",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-29T16:10:38Z",
-      "updated": "2026-12-29T16:10:38Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T09:16:02Z",
+      "closed": "2026-12-31T09:16:01Z",
+      "mergedAt": "2026-12-31T09:16:01Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -2345,7 +2780,7 @@
         "files": 1,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 6,
@@ -2365,11 +2800,11 @@
       "kind": "pr",
       "title": "[docs] Show how to inspect and selectively clear Flink consumers",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-29T16:10:38Z",
-      "updated": "2026-12-29T16:10:38Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T09:15:55Z",
+      "closed": "2026-12-31T09:15:55Z",
+      "mergedAt": "2026-12-31T09:15:55Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -2379,7 +2814,7 @@
         "files": 1,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 6,
@@ -4123,7 +4558,7 @@
         "files": 3,
         "commits": 1,
         "conflict": false,
-        "review": "changes",
+        "review": null,
         "ci": {
           "state": "success",
           "total": 35,
@@ -5210,7 +5645,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -6138,6 +6573,361 @@
   ],
   "events": [
     {
+      "id": "apache/paimon:ci_failure:12516-2026-12-31T09:20:47.078Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:20:47.078Z",
+      "kind": "ci_failure",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516/checks",
+      "ref": "apache/paimon#12516"
+    },
+    {
+      "id": "apache/dubbo:ci_success:16955-2026-12-31T09:20:34.559Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T09:20:34.559Z",
+      "kind": "ci_success",
+      "title": "fix(common): advance past the full separator in substringAfter and substringAfterLast",
+      "url": "https://github.com/apache/dubbo/pull/16955/checks",
+      "ref": "apache/dubbo#16955"
+    },
+    {
+      "id": "apache/dubbo:ci_success:16956-2026-12-31T09:20:29.976Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T09:20:29.976Z",
+      "kind": "ci_success",
+      "title": "fix(common): avoid overflow when checking for a next page",
+      "url": "https://github.com/apache/dubbo/pull/16956/checks",
+      "ref": "apache/dubbo#16956"
+    },
+    {
+      "id": "apache/paimon:ci_failure:12514-2026-12-31T09:20:18.703Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:20:18.703Z",
+      "kind": "ci_failure",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/checks",
+      "ref": "apache/paimon#12514"
+    },
+    {
+      "id": "apache/paimon:comment:8249906864",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:18:59Z",
+      "kind": "comment",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514#issuecomment-8249906864",
+      "ref": "apache/paimon#12514",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/paimon:commit:fd8d67ce78d4d7d454904205663d63be8225a8fd",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T17:16:01.000+08:00",
+      "kind": "commit",
+      "title": "[docs] Distinguish Flink rollback by commit time and watermark (#12412)",
+      "url": "https://github.com/apache/paimon/commit/fd8d67ce78d4d7d454904205663d63be8225a8fd"
+    },
+    {
+      "id": "apache/paimon:merged:12412",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:16:01Z",
+      "kind": "merged",
+      "title": "[docs] Distinguish Flink rollback by commit time and watermark",
+      "url": "https://github.com/apache/paimon/pull/12412",
+      "ref": "apache/paimon#12412"
+    },
+    {
+      "id": "apache/paimon:approved:6572458233",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:15:58Z",
+      "kind": "approved",
+      "title": "[docs] Distinguish Flink rollback by commit time and watermark",
+      "url": "https://github.com/apache/paimon/pull/12412#pullrequestreview-6572458233",
+      "ref": "apache/paimon#12412",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/paimon:commit:39639f047e9167d6987737051c8ff8101143120a",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T17:15:55.000+08:00",
+      "kind": "commit",
+      "title": "[docs] Show how to inspect and selectively clear Flink consumers (#12413)",
+      "url": "https://github.com/apache/paimon/commit/39639f047e9167d6987737051c8ff8101143120a"
+    },
+    {
+      "id": "apache/paimon:merged:12413",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:15:55Z",
+      "kind": "merged",
+      "title": "[docs] Show how to inspect and selectively clear Flink consumers",
+      "url": "https://github.com/apache/paimon/pull/12413",
+      "ref": "apache/paimon#12413"
+    },
+    {
+      "id": "apache/paimon:approved:6572457441",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:15:52Z",
+      "kind": "approved",
+      "title": "[docs] Show how to inspect and selectively clear Flink consumers",
+      "url": "https://github.com/apache/paimon/pull/12413#pullrequestreview-6572457441",
+      "ref": "apache/paimon#12413",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/paimon:merged:12505",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:13:59Z",
+      "kind": "merged",
+      "title": "[docs] Fix named arguments in Flink function, compaction and tag examples",
+      "url": "https://github.com/apache/paimon/pull/12505",
+      "ref": "apache/paimon#12505"
+    },
+    {
+      "id": "apache/paimon:commit:cdc7b9becc9bb7e1eb65e51ad9462b45b18c4b59",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T17:13:58.000+08:00",
+      "kind": "commit",
+      "title": "[docs] Fix named arguments in Flink function, compaction and tag examples (#12505)",
+      "url": "https://github.com/apache/paimon/commit/cdc7b9becc9bb7e1eb65e51ad9462b45b18c4b59"
+    },
+    {
+      "id": "apache/paimon:approved:6572435162",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:13:56Z",
+      "kind": "approved",
+      "title": "[docs] Fix named arguments in Flink function, compaction and tag examples",
+      "url": "https://github.com/apache/paimon/pull/12505#pullrequestreview-6572435162",
+      "ref": "apache/paimon#12505",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/paimon:merged:12506",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:13:40Z",
+      "kind": "merged",
+      "title": "[docs] Make the Flink Hive catalog and table-scoped option examples executable",
+      "url": "https://github.com/apache/paimon/pull/12506",
+      "ref": "apache/paimon#12506"
+    },
+    {
+      "id": "apache/paimon:commit:7d4e1e8f9164d8b2c6fdb9b14b411a441972f569",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T17:13:39.000+08:00",
+      "kind": "commit",
+      "title": "[docs] Make the Flink Hive catalog and table-scoped option examples executable (#12506)",
+      "url": "https://github.com/apache/paimon/commit/7d4e1e8f9164d8b2c6fdb9b14b411a441972f569"
+    },
+    {
+      "id": "apache/paimon:approved:6572432689",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T09:13:36Z",
+      "kind": "approved",
+      "title": "[docs] Make the Flink Hive catalog and table-scoped option examples executable",
+      "url": "https://github.com/apache/paimon/pull/12506#pullrequestreview-6572432689",
+      "ref": "apache/paimon#12506",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/kafka:pr:24940",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-31T09:12:56Z",
+      "kind": "pr",
+      "title": "MINOR: Preserve integer precision in Connect decimal conversions",
+      "url": "https://github.com/apache/kafka/pull/24940",
+      "ref": "apache/kafka#24940"
+    },
+    {
+      "id": "apache/dubbo:pr:16964",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T09:04:16Z",
+      "kind": "pr",
+      "title": "fix(triple): preserve large integer values in REST decimal conversions",
+      "url": "https://github.com/apache/dubbo/pull/16964",
+      "ref": "apache/dubbo#16964"
+    },
+    {
+      "id": "apache/dubbo:issue:16963",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:59:34Z",
+      "kind": "issue",
+      "title": "[Bug] Triple REST narrows large numbers when converting to BigDecimal and BigInteger",
+      "url": "https://github.com/apache/dubbo/issues/16963",
+      "ref": "apache/dubbo#16963"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19065",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T08:58:36Z",
+      "kind": "pr",
+      "title": "[Fix-19064][Task-API] Preserve boolean and null elements in SQL LIST parameters",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19065",
+      "ref": "apache/dolphinscheduler#19065"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19064",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T08:56:39Z",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] SQL LIST input parameters lose boolean types and fail on null elements",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19064",
+      "ref": "apache/dolphinscheduler#19064"
+    },
+    {
+      "id": "tikv/tikv:pr:20600",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T08:50:30Z",
+      "kind": "pr",
+      "title": "tidb_query_expr: match TiDB delimiter order for negative SUBSTRING_INDEX counts",
+      "url": "https://github.com/tikv/tikv/pull/20600",
+      "ref": "tikv/tikv#20600"
+    },
+    {
+      "id": "apache/paimon:push:e95ea53a68c66da37fe90d08dd66f9b956a023ac",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T08:43:30Z",
+      "kind": "push",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/commits/e95ea53a68c66da37fe90d08dd66f9b956a023ac",
+      "ref": "apache/paimon#12522",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:pr:16962",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:36:54Z",
+      "kind": "pr",
+      "title": "fix(triple): use a single sign for negative REST TimeZone offsets",
+      "url": "https://github.com/apache/dubbo/pull/16962",
+      "ref": "apache/dubbo#16962"
+    },
+    {
+      "id": "apache/dubbo:pr:16961",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:30:30Z",
+      "kind": "pr",
+      "title": "fix(triple): preserve nonzero integers in REST boolean conversion",
+      "url": "https://github.com/apache/dubbo/pull/16961",
+      "ref": "apache/dubbo#16961"
+    },
+    {
+      "id": "apache/dubbo:issue:16960",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:29:58Z",
+      "kind": "issue",
+      "title": "[Bug] Triple REST loses negative hour offsets when converting numbers to TimeZone",
+      "url": "https://github.com/apache/dubbo/issues/16960",
+      "ref": "apache/dubbo#16960"
+    },
+    {
+      "id": "apache/dubbo:issue:16959",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:28:55Z",
+      "kind": "issue",
+      "title": "[Bug] Triple REST converts nonzero integers to false when the low 32 bits are zero",
+      "url": "https://github.com/apache/dubbo/issues/16959",
+      "ref": "apache/dubbo#16959"
+    },
+    {
+      "id": "apache/dubbo:comment:8248692511",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:21:16Z",
+      "kind": "comment",
+      "title": "fix(common): advance past the full separator in substringAfter and substringAfterLast",
+      "url": "https://github.com/apache/dubbo/pull/16955#issuecomment-8248692511",
+      "ref": "apache/dubbo#16955",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/dubbo:comment:8248677585",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T08:20:33Z",
+      "kind": "comment",
+      "title": "fix(common): avoid overflow when checking for a next page",
+      "url": "https://github.com/apache/dubbo/pull/16956#issuecomment-8248677585",
+      "ref": "apache/dubbo#16956",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/paimon:pr:12533",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T08:12:02Z",
+      "kind": "pr",
+      "title": "[python] Preserve nullable BIGINTs in full-text search JSON",
+      "url": "https://github.com/apache/paimon/pull/12533",
+      "ref": "apache/paimon#12533"
+    },
+    {
+      "id": "apache/paimon:pr:12532",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T08:08:47Z",
+      "kind": "pr",
+      "title": "[python] Serialize dates, times, decimals and binary values in SQL CLI JSON",
+      "url": "https://github.com/apache/paimon/pull/12532",
+      "ref": "apache/paimon#12532"
+    },
+    {
+      "id": "apache/paimon:comment:8248395217",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T08:07:07Z",
+      "kind": "comment",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522#issuecomment-8248395217",
+      "ref": "apache/paimon#12522",
+      "actor": "JingsongLi"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19063",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T07:55:36Z",
+      "kind": "pr",
+      "title": "[Fix-19062][Task-API] Use the last day of the month for thisMonthEnd dependencies",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19063",
+      "ref": "apache/dolphinscheduler#19063"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19062",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T07:51:36Z",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] thisMonthEnd resolves to the first day of the month",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19062",
+      "ref": "apache/dolphinscheduler#19062"
+    },
+    {
       "id": "apache/dubbo:ci_success:16948-2026-12-31T07:39:53.303Z",
       "project": "dubbo",
       "repo": "apache/dubbo",
@@ -6186,6 +6976,16 @@
       "title": "fix(common): compare the visible AtomicPositiveInteger value after wraparound",
       "url": "https://github.com/apache/dubbo/pull/16952/checks",
       "ref": "apache/dubbo#16952"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19061",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T07:39:32Z",
+      "kind": "pr",
+      "title": "[Fix-19060][Common] Preserve repeated hours in dependency windows",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19061",
+      "ref": "apache/dolphinscheduler#19061"
     },
     {
       "id": "tikv/tikv:pr:20598",
