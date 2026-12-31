@@ -366,14 +366,275 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T10:27:31.797Z",
+  "syncedAt": "2026-12-31T11:24:43.334Z",
   "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "budget",
-    "independent:commits"
+    "budget"
   ],
   "items": [
+    {
+      "id": "apache/pinot#20748",
+      "repo": "apache/pinot",
+      "number": 20748,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "TRANSLATE changes unrelated supplementary characters and misaligns replacements",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:11:03Z",
+      "updated": "2026-12-31T11:11:03Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/pinot#20747",
+      "repo": "apache/pinot",
+      "number": 20747,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "OVERLAY can split a supplementary character or overflow while clamping the replacement range",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:10:56Z",
+      "updated": "2026-12-31T11:10:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/pinot#20746",
+      "repo": "apache/pinot",
+      "number": 20746,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "hexDecimalToLong cannot read the output of longToHexDecimal for negative longs",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:10:51Z",
+      "updated": "2026-12-31T11:10:51Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "tikv/tikv#20606",
+      "repo": "tikv/tikv",
+      "number": 20606,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "resolved_ts: keep pending index after lock scan",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:05:41Z",
+      "updated": "2026-12-31T11:08:54Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20586
+      ],
+      "detail": {
+        "sha": "a787d6e1af3f5de548f6c30a5d6455a1ae9b324c",
+        "additions": 71,
+        "deletions": 2,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 1,
+          "good": 4,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tikv/tikv#20605",
+      "repo": "tikv/tikv",
+      "number": 20605,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "storage: preserve MVCC write change metadata",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:58:10Z",
+      "updated": "2026-12-31T11:01:26Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20599
+      ],
+      "detail": {
+        "sha": "6622335734ca6618756c9b3103db6adc5fbadca2",
+        "additions": 30,
+        "deletions": 1,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 1,
+          "good": 4,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "tikv/tikv#20604",
+      "repo": "tikv/tikv",
+      "number": 20604,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "tidb_query_expr: fix UTF-8 positions in INSTR",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:57:58Z",
+      "updated": "2026-12-31T11:00:45Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20596
+      ],
+      "detail": {
+        "sha": "ea1257f668be423d0df544105790923fa58020dc",
+        "additions": 18,
+        "deletions": 10,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 1,
+          "good": 4,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21383",
+      "repo": "apache/druid",
+      "number": 21383,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:54:03Z",
+      "updated": "2026-12-31T10:54:03Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4dae6fa9d144a43b3e446c89b270afa39f0e10e3",
+        "additions": 16,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 13,
+          "bad": 0,
+          "pending": 7,
+          "good": 5,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21382",
+      "repo": "apache/druid",
+      "number": 21382,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:53:52Z",
+      "updated": "2026-12-31T10:53:52Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "143eec0eb01f699e8f866abb6c6881a435ee99f7",
+        "additions": 11,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 13,
+          "bad": 0,
+          "pending": 5,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "helm/helm#33235",
+      "repo": "helm/helm",
+      "number": 33235,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(downloader): split OCI dependency tags after the registry address",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T10:34:21Z",
+      "updated": "2026-12-31T10:34:25Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4dee13cf425398a7ce00afbdeb7ec711a305df78",
+        "additions": 32,
+        "deletions": 8,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "helm/helm#33234",
       "repo": "helm/helm",
@@ -418,7 +679,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T10:12:32Z",
-      "updated": "2026-12-31T10:12:32Z",
+      "updated": "2026-12-31T10:39:00Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -480,10 +741,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T09:53:57Z",
-      "updated": "2026-12-31T09:53:57Z",
+      "updated": "2026-12-31T10:26:33Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": []
     },
     {
@@ -549,8 +810,8 @@
           "state": "pending",
           "total": 6,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 1,
+          "good": 2,
           "blocked": 0,
           "problems": []
         }
@@ -630,10 +891,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T09:04:16Z",
-      "updated": "2026-12-31T09:05:25Z",
+      "updated": "2026-12-31T11:21:25Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16963
       ],
@@ -647,10 +908,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 24,
+          "total": 30,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 3,
+          "good": 27,
           "blocked": 0,
           "problems": []
         }
@@ -772,7 +1033,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:36:54Z",
-      "updated": "2026-12-31T10:06:19Z",
+      "updated": "2026-12-31T11:00:46Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -789,10 +1050,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 26,
+          "total": 32,
           "bad": 0,
-          "pending": 3,
-          "good": 23,
+          "pending": 2,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -808,7 +1069,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:30:30Z",
-      "updated": "2026-12-31T10:10:52Z",
+      "updated": "2026-12-31T10:58:36Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -824,11 +1085,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 28,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 4,
-          "good": 24,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -890,13 +1151,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
-          "bad": 0,
-          "pending": 31,
-          "good": 9,
+          "state": "failure",
+          "total": 45,
+          "bad": 17,
+          "pending": 1,
+          "good": 23,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Python / Native / Python 3.10 / shard 1",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 2",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 1",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.12 / shard 3"
+          ]
         }
       }
     },
@@ -924,13 +1196,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
-          "bad": 0,
-          "pending": 29,
-          "good": 11,
+          "state": "failure",
+          "total": 45,
+          "bad": 16,
+          "pending": 1,
+          "good": 24,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Python / Native / Python 3.10 / shard 1",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 3",
+            "Python / Native / Python 3.12 / shard 1",
+            "Python / Native / Python 3.12 / shard 2",
+            "Python / Native / Python 3.12 / shard 3",
+            "Python / Native / Python 3.12 / shard 4"
+          ]
         }
       }
     },
@@ -1102,11 +1385,12 @@
         "ci": {
           "state": "failure",
           "total": 45,
-          "bad": 12,
-          "pending": 1,
+          "bad": 13,
+          "pending": 0,
           "good": 28,
           "blocked": 0,
           "problems": [
+            "CI result",
             "Python / Native / Python 3.10 / shard 1",
             "Python / Native / Python 3.10 / shard 2",
             "Python / Native / Python 3.10 / shard 3",
@@ -1115,8 +1399,7 @@
             "Python / Native / Python 3.12 / shard 1",
             "Python / Native / Python 3.12 / shard 2",
             "Python / Native / Python 3.12 / shard 3",
-            "Python / Native / Python 3.13 / shard 1",
-            "Python / Native / Python 3.13 / shard 2"
+            "Python / Native / Python 3.13 / shard 1"
           ]
         }
       }
@@ -1460,10 +1743,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 6,
+          "total": 43,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 36,
+          "good": 4,
           "blocked": 0,
           "problems": []
         }
@@ -1765,10 +2048,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 1,
+          "total": 6,
           "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "pending": 2,
+          "good": 1,
           "blocked": 0,
           "problems": []
         }
@@ -2452,10 +2735,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-30T16:28:06Z",
-      "updated": "2026-12-30T16:53:01Z",
+      "updated": "2026-12-31T10:29:18Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 0,
       "related": [],
       "detail": {
         "sha": "3546b47b53b6036a80e4e56b92d685e30ab3ba95",
@@ -2466,11 +2749,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 2,
           "bad": 0,
-          "pending": 1,
-          "good": 1,
+          "pending": 0,
+          "good": 2,
           "blocked": 0,
           "problems": []
         }
@@ -2486,7 +2769,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-30T16:28:06Z",
-      "updated": "2026-12-30T16:52:58Z",
+      "updated": "2026-12-31T10:29:22Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -2500,11 +2783,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 2,
           "bad": 0,
-          "pending": 1,
-          "good": 1,
+          "pending": 0,
+          "good": 2,
           "blocked": 0,
           "problems": []
         }
@@ -5876,7 +6159,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -6804,6 +7087,168 @@
   ],
   "events": [
     {
+      "id": "apache/paimon:ci_failure:12532-2026-12-31T11:22:18.997Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T11:22:18.997Z",
+      "kind": "ci_failure",
+      "title": "[python] Serialize dates, times, decimals and binary values in SQL CLI JSON",
+      "url": "https://github.com/apache/paimon/pull/12532/checks",
+      "ref": "apache/paimon#12532"
+    },
+    {
+      "id": "apache/paimon:ci_failure:12533-2026-12-31T11:22:17.996Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T11:22:17.996Z",
+      "kind": "ci_failure",
+      "title": "[python] Preserve nullable BIGINTs in full-text search JSON",
+      "url": "https://github.com/apache/paimon/pull/12533/checks",
+      "ref": "apache/paimon#12533"
+    },
+    {
+      "id": "apache/hudi:ci_success:21520-2026-12-31T11:21:58.936Z",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-31T11:21:58.936Z",
+      "kind": "ci_success",
+      "title": "fix(common): close remaining concatenated iterators after a close failure",
+      "url": "https://github.com/apache/hudi/pull/21520/checks",
+      "ref": "apache/hudi#21520"
+    },
+    {
+      "id": "apache/hudi:ci_success:21521-2026-12-31T11:21:57.634Z",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-31T11:21:57.634Z",
+      "kind": "ci_success",
+      "title": "fix(common): preserve null elements during filtering and sorted deduplication",
+      "url": "https://github.com/apache/hudi/pull/21521/checks",
+      "ref": "apache/hudi#21521"
+    },
+    {
+      "id": "apache/dubbo:ci_success:16961-2026-12-31T11:21:50.796Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T11:21:50.796Z",
+      "kind": "ci_success",
+      "title": "fix(triple): preserve nonzero integers in REST boolean conversion",
+      "url": "https://github.com/apache/dubbo/pull/16961/checks",
+      "ref": "apache/dubbo#16961"
+    },
+    {
+      "id": "apache/pinot:issue:20748",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-31T11:11:03Z",
+      "kind": "issue",
+      "title": "TRANSLATE changes unrelated supplementary characters and misaligns replacements",
+      "url": "https://github.com/apache/pinot/issues/20748",
+      "ref": "apache/pinot#20748"
+    },
+    {
+      "id": "apache/pinot:issue:20747",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-31T11:10:56Z",
+      "kind": "issue",
+      "title": "OVERLAY can split a supplementary character or overflow while clamping the replacement range",
+      "url": "https://github.com/apache/pinot/issues/20747",
+      "ref": "apache/pinot#20747"
+    },
+    {
+      "id": "apache/pinot:issue:20746",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-31T11:10:51Z",
+      "kind": "issue",
+      "title": "hexDecimalToLong cannot read the output of longToHexDecimal for negative longs",
+      "url": "https://github.com/apache/pinot/issues/20746",
+      "ref": "apache/pinot#20746"
+    },
+    {
+      "id": "apache/dubbo:comment:8252215504",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T11:06:08Z",
+      "kind": "comment",
+      "title": "fix(triple): preserve large integer values in REST decimal conversions",
+      "url": "https://github.com/apache/dubbo/pull/16964#issuecomment-8252215504",
+      "ref": "apache/dubbo#16964",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "tikv/tikv:pr:20606",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T11:05:41Z",
+      "kind": "pr",
+      "title": "resolved_ts: keep pending index after lock scan",
+      "url": "https://github.com/tikv/tikv/pull/20606",
+      "ref": "tikv/tikv#20606"
+    },
+    {
+      "id": "tikv/tikv:pr:20605",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T10:58:10Z",
+      "kind": "pr",
+      "title": "storage: preserve MVCC write change metadata",
+      "url": "https://github.com/tikv/tikv/pull/20605",
+      "ref": "tikv/tikv#20605"
+    },
+    {
+      "id": "tikv/tikv:pr:20604",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T10:57:58Z",
+      "kind": "pr",
+      "title": "tidb_query_expr: fix UTF-8 positions in INSTR",
+      "url": "https://github.com/tikv/tikv/pull/20604",
+      "ref": "tikv/tikv#20604"
+    },
+    {
+      "id": "apache/druid:pr:21383",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T10:54:03Z",
+      "kind": "pr",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383",
+      "ref": "apache/druid#21383"
+    },
+    {
+      "id": "apache/druid:pr:21382",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T10:53:52Z",
+      "kind": "pr",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382",
+      "ref": "apache/druid#21382"
+    },
+    {
+      "id": "helm/helm:pr:33235",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T10:34:21Z",
+      "kind": "pr",
+      "title": "fix(downloader): split OCI dependency tags after the registry address",
+      "url": "https://github.com/helm/helm/pull/33235",
+      "ref": "helm/helm#33235"
+    },
+    {
+      "id": "apache/hudi:comment:8251415004",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2026-12-31T10:29:22Z",
+      "kind": "comment",
+      "title": "fix(common): preserve null elements during filtering and sorted deduplication",
+      "url": "https://github.com/apache/hudi/pull/21521#issuecomment-8251415004",
+      "ref": "apache/hudi#21521",
+      "actor": "hudi-bot"
+    },
+    {
       "id": "apache/paimon:ci_failure:12529-2026-12-31T10:24:52.156Z",
       "project": "paimon",
       "repo": "apache/paimon",
@@ -6895,6 +7340,15 @@
       "title": "[Bug] [TaskPlugin] Time placeholders lose path separators or fail on a trailing backslash",
       "url": "https://github.com/apache/dolphinscheduler/issues/19066",
       "ref": "apache/dolphinscheduler#19066"
+    },
+    {
+      "id": "apache/paimon:commit:6533a87e11b5af7a62fce29f270754189f125d68",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T17:40:44.000+08:00",
+      "kind": "commit",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion (#12516)",
+      "url": "https://github.com/apache/paimon/commit/6533a87e11b5af7a62fce29f270754189f125d68"
     },
     {
       "id": "apache/paimon:merged:12516",
