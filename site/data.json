@@ -366,13 +366,172 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T05:30:54.732Z",
+  "syncedAt": "2026-12-31T06:34:08.849Z",
   "warnings": [
     "agentscope:commits",
     "apache:commits",
     "independent:commits"
   ],
   "items": [
+    {
+      "id": "apache/spark#62042",
+      "repo": "apache/spark",
+      "number": 62042,
+      "project": "spark",
+      "kind": "pr",
+      "title": "[SPARK-63316][PS] Bound iloc slice stops before constructing row filters",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T06:18:58Z",
+      "updated": "2026-12-31T06:21:41Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4421db5ac53d9547996176861353177df4f2f579",
+        "additions": 8,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 1,
+          "bad": 1,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "Build"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16952",
+      "repo": "apache/dubbo",
+      "number": 16952,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): compare the visible AtomicPositiveInteger value after wraparound",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T06:01:23Z",
+      "updated": "2026-12-31T06:02:40Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16949
+      ],
+      "detail": {
+        "sha": "34e6fa2ca8bf9f61e454c3333fbb55da9f3c66b7",
+        "additions": 36,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16949",
+      "repo": "apache/dubbo",
+      "number": 16949,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] AtomicPositiveInteger.compareAndSet fails with the value returned by get after wraparound",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T05:57:07Z",
+      "updated": "2026-12-31T05:57:07Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "helm/helm#33233",
+      "repo": "helm/helm",
+      "number": 33233,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(template): return errors when writing rendered manifests",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T05:54:16Z",
+      "updated": "2026-12-31T05:54:20Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "ce0ce7bb11e42ed5e9c2d4a4a0bf5e4c5d665abe",
+        "additions": 39,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12522",
+      "repo": "apache/paimon",
+      "number": 12522,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T05:35:42Z",
+      "updated": "2026-12-31T05:35:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "1d64a52bf56b14ad13d88efc7df320d3487fe68d",
+        "additions": 38,
+        "deletions": 5,
+        "files": 7,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 2,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "CI result",
+            "Select tests and validate CI"
+          ]
+        }
+      }
+    },
     {
       "id": "oceanbase/oceanseek#13",
       "repo": "oceanbase/oceanseek",
@@ -434,10 +593,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 1,
+          "total": 28,
           "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "pending": 8,
+          "good": 20,
           "blocked": 0,
           "problems": []
         }
@@ -667,11 +826,12 @@
         "ci": {
           "state": "failure",
           "total": 45,
-          "bad": 21,
-          "pending": 1,
+          "bad": 22,
+          "pending": 0,
           "good": 19,
           "blocked": 0,
           "problems": [
+            "CI result",
             "Python / LeRobot 0.4.4 / Python 3.10 / TorchCodec 0.3.0",
             "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
             "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
@@ -680,8 +840,7 @@
             "Python / Native / Python 3.10 / shard 2",
             "Python / Native / Python 3.10 / shard 3",
             "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 2"
+            "Python / Native / Python 3.11 / shard 1"
           ]
         }
       }
@@ -696,7 +855,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T03:20:24Z",
-      "updated": "2026-12-31T03:20:28Z",
+      "updated": "2026-12-31T05:33:50Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -1006,7 +1165,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T00:44:25Z",
-      "updated": "2026-12-31T00:44:29Z",
+      "updated": "2026-12-31T05:33:37Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -5715,6 +5874,100 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/spark:pr:62042",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2026-12-31T06:18:58Z",
+      "kind": "pr",
+      "title": "[SPARK-63316][PS] Bound iloc slice stops before constructing row filters",
+      "url": "https://github.com/apache/spark/pull/62042",
+      "ref": "apache/spark#62042"
+    },
+    {
+      "id": "apache/dubbo:pr:16952",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T06:01:23Z",
+      "kind": "pr",
+      "title": "fix(common): compare the visible AtomicPositiveInteger value after wraparound",
+      "url": "https://github.com/apache/dubbo/pull/16952",
+      "ref": "apache/dubbo#16952"
+    },
+    {
+      "id": "apache/dubbo:issue:16949",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T05:57:07Z",
+      "kind": "issue",
+      "title": "[Bug] AtomicPositiveInteger.compareAndSet fails with the value returned by get after wraparound",
+      "url": "https://github.com/apache/dubbo/issues/16949",
+      "ref": "apache/dubbo#16949"
+    },
+    {
+      "id": "helm/helm:pr:33233",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T05:54:16Z",
+      "kind": "pr",
+      "title": "fix(template): return errors when writing rendered manifests",
+      "url": "https://github.com/helm/helm/pull/33233",
+      "ref": "helm/helm#33233"
+    },
+    {
+      "id": "apache/paimon:pr:12522",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T05:35:42Z",
+      "kind": "pr",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522",
+      "ref": "apache/paimon#12522"
+    },
+    {
+      "id": "helm/helm:comment:5106409187",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T05:33:50Z",
+      "kind": "comment",
+      "title": "fix(storage): synchronize memory namespace changes with release queries",
+      "url": "https://github.com/helm/helm/pull/33230#discussion_r5106409187",
+      "ref": "helm/helm#33230",
+      "actor": "ViktorBystrov72"
+    },
+    {
+      "id": "helm/helm:review:6570726823",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T05:33:50Z",
+      "kind": "review",
+      "title": "fix(storage): synchronize memory namespace changes with release queries",
+      "url": "https://github.com/helm/helm/pull/33230#pullrequestreview-6570726823",
+      "ref": "helm/helm#33230",
+      "actor": "ViktorBystrov72"
+    },
+    {
+      "id": "helm/helm:comment:5106408131",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T05:33:37Z",
+      "kind": "comment",
+      "title": "fix(engine): preserve whole milliseconds in fractional duration inputs",
+      "url": "https://github.com/helm/helm/pull/33228#discussion_r5106408131",
+      "ref": "helm/helm#33228",
+      "actor": "ViktorBystrov72"
+    },
+    {
+      "id": "helm/helm:review:6570725572",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T05:33:37Z",
+      "kind": "review",
+      "title": "fix(engine): preserve whole milliseconds in fractional duration inputs",
+      "url": "https://github.com/helm/helm/pull/33228#pullrequestreview-6570725572",
+      "ref": "helm/helm#33228",
+      "actor": "ViktorBystrov72"
+    },
     {
       "id": "apache/paimon:ci_failure:12514-2026-12-31T05:29:16.652Z",
       "project": "paimon",
