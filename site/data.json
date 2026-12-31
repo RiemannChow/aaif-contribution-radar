@@ -366,13 +366,293 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T06:34:08.849Z",
+  "syncedAt": "2026-12-31T07:42:34.993Z",
   "warnings": [
     "agentscope:commits",
     "apache:commits",
     "independent:commits"
   ],
   "items": [
+    {
+      "id": "tikv/tikv#20598",
+      "repo": "tikv/tikv",
+      "number": 20598,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "tidb_query_expr: use character boundaries for UTF-8 INSERT",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:37:50Z",
+      "updated": "2026-12-31T07:39:08Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        20594
+      ],
+      "detail": {
+        "sha": "f081d59f309e57ca66a7a0cea9577533aa01ca04",
+        "additions": 23,
+        "deletions": 10,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 6,
+          "bad": 1,
+          "pending": 2,
+          "good": 3,
+          "blocked": 0,
+          "problems": [
+            "check-issue-triage-complete"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19060",
+      "repo": "apache/dolphinscheduler",
+      "number": 19060,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Common] Hourly dependency windows can skip an hour at daylight saving transitions",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:36:50Z",
+      "updated": "2026-12-31T07:36:50Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/paimon#12529",
+      "repo": "apache/paimon",
+      "number": 12529,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Keep whole milliseconds in commit timeout and retry settings",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:25:06Z",
+      "updated": "2026-12-31T07:25:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "cb20386513f313e5384ed9386085e3a928ce4d5c",
+        "additions": 22,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16956",
+      "repo": "apache/dubbo",
+      "number": 16956,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): avoid overflow when checking for a next page",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:10:27Z",
+      "updated": "2026-12-31T07:11:27Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16954
+      ],
+      "detail": {
+        "sha": "22b910d0fc5248967c8c816378f4e8c95edb7fba",
+        "additions": 16,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16955",
+      "repo": "apache/dubbo",
+      "number": 16955,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): advance past the full separator in substringAfter and substringAfterLast",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:10:13Z",
+      "updated": "2026-12-31T07:11:25Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16953
+      ],
+      "detail": {
+        "sha": "cc9a5a6a272771dda163f9d0b6e5dcea8a1fe6f6",
+        "additions": 13,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16954",
+      "repo": "apache/dubbo",
+      "number": 16954,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] DefaultPage.hasNext returns true for an offset beyond the total size",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:09:14Z",
+      "updated": "2026-12-31T07:09:14Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/dubbo#16953",
+      "repo": "apache/dubbo",
+      "number": 16953,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] StringUtils leaves an unpaired surrogate after a supplementary separator",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T07:09:09Z",
+      "updated": "2026-12-31T07:09:09Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/kafka#24939",
+      "repo": "apache/kafka",
+      "number": 24939,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Keep partially parsed Connect temporal literals as strings",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T06:50:37Z",
+      "updated": "2026-12-31T07:16:45Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "065d6d50871ce1e681208d13e46ef97f4af10d86",
+        "additions": 29,
+        "deletions": 11,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/kafka#24938",
+      "repo": "apache/kafka",
+      "number": 24938,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Reject map key collisions during Connect schema projection",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T06:50:24Z",
+      "updated": "2026-12-31T07:13:31Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "16408dce413f818317cf59724e3b94da4f19b8f5",
+        "additions": 19,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/spark#62044",
+      "repo": "apache/spark",
+      "number": 62044,
+      "project": "spark",
+      "kind": "pr",
+      "title": "[SPARK-63261][PS] Use string length for pandas-on-Spark all and any",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T06:34:50Z",
+      "updated": "2026-12-31T06:45:28Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "10822b9cd45717ede8333504b322605e225765c2",
+        "additions": 68,
+        "deletions": 28,
+        "files": 7,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 1,
+          "bad": 1,
+          "pending": 0,
+          "good": 0,
+          "blocked": 0,
+          "problems": [
+            "Build"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/spark#62042",
       "repo": "apache/spark",
@@ -419,10 +699,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T06:01:23Z",
-      "updated": "2026-12-31T06:02:40Z",
+      "updated": "2026-12-31T07:35:28Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16949
       ],
@@ -435,11 +715,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 24,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -505,30 +785,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T05:35:42Z",
-      "updated": "2026-12-31T05:35:42Z",
+      "updated": "2026-12-31T07:18:15Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "1d64a52bf56b14ad13d88efc7df320d3487fe68d",
+        "sha": "126f6c8764bf6e619e2f7523c138a6981d9f6dc3",
         "additions": 38,
         "deletions": 5,
         "files": 7,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
-          "total": 6,
-          "bad": 2,
-          "pending": 0,
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
           "good": 0,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Select tests and validate CI"
-          ]
+          "problems": []
         }
       }
     },
@@ -576,10 +853,10 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T05:23:03Z",
-      "updated": "2026-12-31T05:24:06Z",
+      "updated": "2026-12-31T06:49:56Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16946
       ],
@@ -592,11 +869,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 28,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 8,
-          "good": 20,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -708,12 +985,12 @@
       "kind": "pr",
       "title": "[python] Check for the Rust reader before creating the Variant projection catalog",
       "own": true,
-      "state": "open",
+      "state": "closed",
       "created": "2026-12-31T03:55:08Z",
-      "updated": "2026-12-31T03:55:08Z",
-      "closed": null,
+      "updated": "2026-12-31T06:32:12Z",
+      "closed": "2026-12-31T06:32:12Z",
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "1816e3f9f8123e58a940637476ca748a1ef846d2",
@@ -747,30 +1024,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T03:54:48Z",
-      "updated": "2026-12-31T03:54:48Z",
+      "updated": "2026-12-31T07:18:05Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "375aaf1e38f7acd98e524cd399f5cfe12c906a70",
+        "sha": "698f0f7c0186518084cd93826bf7ef77a0f8fdab",
         "additions": 27,
         "deletions": 15,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
-          "total": 6,
-          "bad": 2,
-          "pending": 0,
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
           "good": 0,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Select tests and validate CI"
-          ]
+          "problems": []
         }
       }
     },
@@ -810,38 +1084,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T03:20:24Z",
-      "updated": "2026-12-31T03:20:24Z",
+      "updated": "2026-12-31T07:17:52Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "714feb1d13a7862bfbec39a854d3f72669371efd",
+        "sha": "e897137fba757ba4975adc58eef747bcf7471a39",
         "additions": 20,
         "deletions": 10,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
-          "total": 45,
-          "bad": 22,
-          "pending": 0,
-          "good": 19,
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Python / LeRobot 0.4.4 / Python 3.10 / TorchCodec 0.3.0",
-            "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
-            "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
-            "Python / Legacy Python / Python 3.6.15",
-            "Python / Native / Python 3.10 / shard 1",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1"
-          ]
+          "problems": []
         }
       }
     },
@@ -855,17 +1118,17 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T03:20:24Z",
-      "updated": "2026-12-31T05:33:50Z",
+      "updated": "2026-12-31T07:01:53Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "64619bc990c9443d8ea22fde481e2d9776cdc551",
-        "additions": 54,
-        "deletions": 4,
+        "sha": "a071780631292aaf3532d46788aaf988afba1b1c",
+        "additions": 136,
+        "deletions": 36,
         "files": 4,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
@@ -1165,17 +1428,17 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T00:44:25Z",
-      "updated": "2026-12-31T05:33:37Z",
+      "updated": "2026-12-31T07:02:06Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "70a4504cf2cf5d08ebaf156dd04a0e0573dd0474",
-        "additions": 22,
+        "sha": "23043483a714bf3a24f86de7a867c33d601a43c9",
+        "additions": 43,
         "deletions": 0,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
@@ -5874,6 +6137,254 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:ci_success:16948-2026-12-31T07:39:53.303Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:39:53.303Z",
+      "kind": "ci_success",
+      "title": "fix(common): distinguish absent keys from null values in mapEquals",
+      "url": "https://github.com/apache/dubbo/pull/16948/checks",
+      "ref": "apache/dubbo#16948"
+    },
+    {
+      "id": "apache/paimon:ci_pending:12514-2026-12-31T07:39:42.714Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:39:42.714Z",
+      "kind": "ci_pending",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/checks",
+      "ref": "apache/paimon#12514"
+    },
+    {
+      "id": "apache/paimon:ci_pending:12516-2026-12-31T07:39:41.470Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:39:41.470Z",
+      "kind": "ci_pending",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516/checks",
+      "ref": "apache/paimon#12516"
+    },
+    {
+      "id": "apache/paimon:ci_pending:12522-2026-12-31T07:39:40.235Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:39:40.235Z",
+      "kind": "ci_pending",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/checks",
+      "ref": "apache/paimon#12522"
+    },
+    {
+      "id": "apache/dubbo:ci_success:16952-2026-12-31T07:39:37.621Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:39:37.621Z",
+      "kind": "ci_success",
+      "title": "fix(common): compare the visible AtomicPositiveInteger value after wraparound",
+      "url": "https://github.com/apache/dubbo/pull/16952/checks",
+      "ref": "apache/dubbo#16952"
+    },
+    {
+      "id": "tikv/tikv:pr:20598",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T07:37:50Z",
+      "kind": "pr",
+      "title": "tidb_query_expr: use character boundaries for UTF-8 INSERT",
+      "url": "https://github.com/tikv/tikv/pull/20598",
+      "ref": "tikv/tikv#20598"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19060",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-31T07:36:50Z",
+      "kind": "issue",
+      "title": "[Bug] [Common] Hourly dependency windows can skip an hour at daylight saving transitions",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19060",
+      "ref": "apache/dolphinscheduler#19060"
+    },
+    {
+      "id": "apache/paimon:pr:12529",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:25:06Z",
+      "kind": "pr",
+      "title": "[python] Keep whole milliseconds in commit timeout and retry settings",
+      "url": "https://github.com/apache/paimon/pull/12529",
+      "ref": "apache/paimon#12529"
+    },
+    {
+      "id": "apache/paimon:push:126f6c8764bf6e619e2f7523c138a6981d9f6dc3",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:18:15Z",
+      "kind": "push",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/commits/126f6c8764bf6e619e2f7523c138a6981d9f6dc3",
+      "ref": "apache/paimon#12522",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:698f0f7c0186518084cd93826bf7ef77a0f8fdab",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:18:05Z",
+      "kind": "push",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516/commits/698f0f7c0186518084cd93826bf7ef77a0f8fdab",
+      "ref": "apache/paimon#12516",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:e897137fba757ba4975adc58eef747bcf7471a39",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T07:17:52Z",
+      "kind": "push",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/commits/e897137fba757ba4975adc58eef747bcf7471a39",
+      "ref": "apache/paimon#12514",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:pr:16956",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:10:27Z",
+      "kind": "pr",
+      "title": "fix(common): avoid overflow when checking for a next page",
+      "url": "https://github.com/apache/dubbo/pull/16956",
+      "ref": "apache/dubbo#16956"
+    },
+    {
+      "id": "apache/dubbo:comment:8247260847",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:10:19Z",
+      "kind": "comment",
+      "title": "fix(common): compare the visible AtomicPositiveInteger value after wraparound",
+      "url": "https://github.com/apache/dubbo/pull/16952#issuecomment-8247260847",
+      "ref": "apache/dubbo#16952",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/dubbo:pr:16955",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:10:13Z",
+      "kind": "pr",
+      "title": "fix(common): advance past the full separator in substringAfter and substringAfterLast",
+      "url": "https://github.com/apache/dubbo/pull/16955",
+      "ref": "apache/dubbo#16955"
+    },
+    {
+      "id": "apache/dubbo:issue:16954",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:09:14Z",
+      "kind": "issue",
+      "title": "[Bug] DefaultPage.hasNext returns true for an offset beyond the total size",
+      "url": "https://github.com/apache/dubbo/issues/16954",
+      "ref": "apache/dubbo#16954"
+    },
+    {
+      "id": "apache/dubbo:issue:16953",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T07:09:09Z",
+      "kind": "issue",
+      "title": "[Bug] StringUtils leaves an unpaired surrogate after a supplementary separator",
+      "url": "https://github.com/apache/dubbo/issues/16953",
+      "ref": "apache/dubbo#16953"
+    },
+    {
+      "id": "helm/helm:push:23043483a714bf3a24f86de7a867c33d601a43c9",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T07:02:06Z",
+      "kind": "push",
+      "title": "fix(engine): preserve whole milliseconds in fractional duration inputs",
+      "url": "https://github.com/helm/helm/pull/33228/commits/23043483a714bf3a24f86de7a867c33d601a43c9",
+      "ref": "helm/helm#33228",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "helm/helm:push:a071780631292aaf3532d46788aaf988afba1b1c",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T07:01:53Z",
+      "kind": "push",
+      "title": "fix(storage): synchronize memory namespace changes with release queries",
+      "url": "https://github.com/helm/helm/pull/33230/commits/a071780631292aaf3532d46788aaf988afba1b1c",
+      "ref": "helm/helm#33230",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/kafka:pr:24939",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-31T06:50:37Z",
+      "kind": "pr",
+      "title": "MINOR: Keep partially parsed Connect temporal literals as strings",
+      "url": "https://github.com/apache/kafka/pull/24939",
+      "ref": "apache/kafka#24939"
+    },
+    {
+      "id": "apache/kafka:pr:24938",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-31T06:50:24Z",
+      "kind": "pr",
+      "title": "MINOR: Reject map key collisions during Connect schema projection",
+      "url": "https://github.com/apache/kafka/pull/24938",
+      "ref": "apache/kafka#24938"
+    },
+    {
+      "id": "apache/dubbo:comment:8246679848",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T06:40:46Z",
+      "kind": "comment",
+      "title": "fix(common): distinguish absent keys from null values in mapEquals",
+      "url": "https://github.com/apache/dubbo/pull/16948#issuecomment-8246679848",
+      "ref": "apache/dubbo#16948",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/spark:pr:62044",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2026-12-31T06:34:50Z",
+      "kind": "pr",
+      "title": "[SPARK-63261][PS] Use string length for pandas-on-Spark all and any",
+      "url": "https://github.com/apache/spark/pull/62044",
+      "ref": "apache/spark#62044"
+    },
+    {
+      "id": "apache/paimon:closed:12517-2026-12-31T06:32:12Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T06:32:12Z",
+      "kind": "closed",
+      "title": "[python] Check for the Rust reader before creating the Variant projection catalog",
+      "url": "https://github.com/apache/paimon/pull/12517",
+      "ref": "apache/paimon#12517"
+    },
+    {
+      "id": "apache/paimon:comment:8246509508",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T06:32:05Z",
+      "kind": "comment",
+      "title": "[python] Check for the Rust reader before creating the Variant projection catalog",
+      "url": "https://github.com/apache/paimon/pull/12517#issuecomment-8246509508",
+      "ref": "apache/paimon#12517",
+      "actor": "JingsongLi"
+    },
     {
       "id": "apache/spark:pr:62042",
       "project": "spark",
