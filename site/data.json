@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T14:59:44.761Z",
+  "syncedAt": "2026-12-31T21:28:50.253Z",
   "warnings": [
     "budget"
   ],
@@ -1651,7 +1651,7 @@
         "deletions": 3,
         "files": 2,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "failure",
@@ -2010,7 +2010,7 @@
         "deletions": 26,
         "files": 8,
         "commits": 3,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "failure",
@@ -2313,11 +2313,11 @@
       "kind": "pr",
       "title": "[python] Preserve required vector elements in PyArrow schemas",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-31T03:20:24Z",
-      "updated": "2026-12-31T09:58:09Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T15:08:24Z",
+      "closed": "2026-12-31T15:08:23Z",
+      "mergedAt": "2026-12-31T15:08:23Z",
       "comments": 1,
       "related": [],
       "detail": {
@@ -7379,6 +7379,25 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/paimon:commit:ba5545b90f691e35339667a6f1f7a0058644a258",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T23:08:23.000+08:00",
+      "kind": "commit",
+      "title": "[python] Preserve required vector elements in PyArrow schemas (#12514)",
+      "url": "https://github.com/apache/paimon/commit/ba5545b90f691e35339667a6f1f7a0058644a258"
+    },
+    {
+      "id": "apache/paimon:merged:12514",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T15:08:23Z",
+      "kind": "merged",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514",
+      "ref": "apache/paimon#12514"
+    },
     {
       "id": "apache/paimon:ci_failure:12522-2026-12-31T14:57:29.184Z",
       "project": "paimon",
