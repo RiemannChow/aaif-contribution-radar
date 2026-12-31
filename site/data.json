@@ -366,9 +366,181 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T03:58:08.554Z",
-  "warnings": [],
+  "syncedAt": "2026-12-31T05:30:54.732Z",
+  "warnings": [
+    "agentscope:commits",
+    "apache:commits",
+    "independent:commits"
+  ],
   "items": [
+    {
+      "id": "oceanbase/oceanseek#13",
+      "repo": "oceanbase/oceanseek",
+      "number": 13,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Require consecutive samples for relaxed vector index upgrade checks",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T05:23:13Z",
+      "updated": "2026-12-31T05:23:13Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "38c88684b905a7f5f0a159f543b04e9246bf0598",
+        "additions": 78,
+        "deletions": 24,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16948",
+      "repo": "apache/dubbo",
+      "number": 16948,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): distinguish absent keys from null values in mapEquals",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T05:23:03Z",
+      "updated": "2026-12-31T05:24:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16946
+      ],
+      "detail": {
+        "sha": "8e1edbfeb4552ac3e1b57f8f5ece8511a1d2b03b",
+        "additions": 12,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16946",
+      "repo": "apache/dubbo",
+      "number": 16946,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] CollectionUtils.mapEquals treats a missing key as a mapping to null",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T04:48:51Z",
+      "updated": "2026-12-31T04:48:51Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "helm/helm#33231",
+      "repo": "helm/helm",
+      "number": 33231,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(strvals): respect escaped key delimiters in --set-literal",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T04:38:21Z",
+      "updated": "2026-12-31T04:38:26Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "a9b1d5e768805caf4e0c579bcc85449a72268c36",
+        "additions": 50,
+        "deletions": 0,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "tikv/tikv#20596",
+      "repo": "tikv/tikv",
+      "number": 20596,
+      "project": "tikv",
+      "kind": "issue",
+      "title": "tidb_query_expr: INSTR uses a lowercased byte offset in the original UTF-8 string",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T04:13:10Z",
+      "updated": "2026-12-31T04:13:20Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "tikv/tikv#20595",
+      "repo": "tikv/tikv",
+      "number": 20595,
+      "project": "tikv",
+      "kind": "issue",
+      "title": "tidb_query_expr: negative SUBSTRING_INDEX counts choose the wrong overlapping delimiter",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T04:12:10Z",
+      "updated": "2026-12-31T04:12:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "tikv/tikv#20594",
+      "repo": "tikv/tikv",
+      "number": 20594,
+      "project": "tikv",
+      "kind": "issue",
+      "title": "tidb_query_expr: INSERT splits UTF-8 characters when replacing a substring",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T04:11:08Z",
+      "updated": "2026-12-31T04:11:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
     {
       "id": "apache/paimon#12517",
       "repo": "apache/paimon",
@@ -393,13 +565,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 1,
-          "bad": 0,
-          "pending": 1,
+          "state": "failure",
+          "total": 6,
+          "bad": 2,
+          "pending": 0,
           "good": 0,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "CI result",
+            "Select tests and validate CI"
+          ]
         }
       }
     },
@@ -427,13 +602,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 1,
-          "bad": 0,
-          "pending": 1,
+          "state": "failure",
+          "total": 6,
+          "bad": 2,
+          "pending": 0,
           "good": 0,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "CI result",
+            "Select tests and validate CI"
+          ]
         }
       }
     },
@@ -487,13 +665,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 6,
-          "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "state": "failure",
+          "total": 45,
+          "bad": 21,
+          "pending": 1,
+          "good": 19,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Python / LeRobot 0.4.4 / Python 3.10 / TorchCodec 0.3.0",
+            "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
+            "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
+            "Python / Legacy Python / Python 3.6.15",
+            "Python / Native / Python 3.10 / shard 1",
+            "Python / Native / Python 3.10 / shard 2",
+            "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
+            "Python / Native / Python 3.11 / shard 1",
+            "Python / Native / Python 3.11 / shard 2"
+          ]
         }
       }
     },
@@ -5526,6 +5715,161 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/paimon:ci_failure:12514-2026-12-31T05:29:16.652Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T05:29:16.652Z",
+      "kind": "ci_failure",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514/checks",
+      "ref": "apache/paimon#12514"
+    },
+    {
+      "id": "apache/paimon:ci_failure:12516-2026-12-31T05:29:14.287Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T05:29:14.287Z",
+      "kind": "ci_failure",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516/checks",
+      "ref": "apache/paimon#12516"
+    },
+    {
+      "id": "apache/paimon:ci_failure:12517-2026-12-31T05:29:13.497Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T05:29:13.497Z",
+      "kind": "ci_failure",
+      "title": "[python] Check for the Rust reader before creating the Variant projection catalog",
+      "url": "https://github.com/apache/paimon/pull/12517/checks",
+      "ref": "apache/paimon#12517"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:13",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2026-12-31T05:23:13Z",
+      "kind": "pr",
+      "title": "Require consecutive samples for relaxed vector index upgrade checks",
+      "url": "https://github.com/oceanbase/oceanseek/pull/13",
+      "ref": "oceanbase/oceanseek#13"
+    },
+    {
+      "id": "apache/dubbo:pr:16948",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T05:23:03Z",
+      "kind": "pr",
+      "title": "fix(common): distinguish absent keys from null values in mapEquals",
+      "url": "https://github.com/apache/dubbo/pull/16948",
+      "ref": "apache/dubbo#16948"
+    },
+    {
+      "id": "apache/dubbo:update:25535527036",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T04:48:53Z",
+      "kind": "update",
+      "title": "[Bug] CollectionUtils.mapEquals treats a missing key as a mapping to null",
+      "url": "https://github.com/apache/dubbo/issues/16946",
+      "ref": "apache/dubbo#16946",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:update:25535527272",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T04:48:53Z",
+      "kind": "update",
+      "title": "[Bug] CollectionUtils.mapEquals treats a missing key as a mapping to null",
+      "url": "https://github.com/apache/dubbo/issues/16946",
+      "ref": "apache/dubbo#16946",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:issue:16946",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T04:48:51Z",
+      "kind": "issue",
+      "title": "[Bug] CollectionUtils.mapEquals treats a missing key as a mapping to null",
+      "url": "https://github.com/apache/dubbo/issues/16946",
+      "ref": "apache/dubbo#16946"
+    },
+    {
+      "id": "helm/helm:pr:33231",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T04:38:21Z",
+      "kind": "pr",
+      "title": "fix(strvals): respect escaped key delimiters in --set-literal",
+      "url": "https://github.com/helm/helm/pull/33231",
+      "ref": "helm/helm#33231"
+    },
+    {
+      "id": "tikv/tikv:update:25532980871",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T04:13:12Z",
+      "kind": "update",
+      "title": "tidb_query_expr: INSTR uses a lowercased byte offset in the original UTF-8 string",
+      "url": "https://github.com/tikv/tikv/issues/20596",
+      "ref": "tikv/tikv#20596",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "tikv/tikv:issue:20596",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T04:13:10Z",
+      "kind": "issue",
+      "title": "tidb_query_expr: INSTR uses a lowercased byte offset in the original UTF-8 string",
+      "url": "https://github.com/tikv/tikv/issues/20596",
+      "ref": "tikv/tikv#20596"
+    },
+    {
+      "id": "tikv/tikv:update:25532906987",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T04:12:11Z",
+      "kind": "update",
+      "title": "tidb_query_expr: negative SUBSTRING_INDEX counts choose the wrong overlapping delimiter",
+      "url": "https://github.com/tikv/tikv/issues/20595",
+      "ref": "tikv/tikv#20595",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "tikv/tikv:issue:20595",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T04:12:10Z",
+      "kind": "issue",
+      "title": "tidb_query_expr: negative SUBSTRING_INDEX counts choose the wrong overlapping delimiter",
+      "url": "https://github.com/tikv/tikv/issues/20595",
+      "ref": "tikv/tikv#20595"
+    },
+    {
+      "id": "tikv/tikv:update:25532831077",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T04:11:10Z",
+      "kind": "update",
+      "title": "tidb_query_expr: INSERT splits UTF-8 characters when replacing a substring",
+      "url": "https://github.com/tikv/tikv/issues/20594",
+      "ref": "tikv/tikv#20594",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "tikv/tikv:issue:20594",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2026-12-31T04:11:08Z",
+      "kind": "issue",
+      "title": "tidb_query_expr: INSERT splits UTF-8 characters when replacing a substring",
+      "url": "https://github.com/tikv/tikv/issues/20594",
+      "ref": "tikv/tikv#20594"
+    },
     {
       "id": "apache/dubbo:ci_success:16944-2026-12-31T03:56:28.091Z",
       "project": "dubbo",
