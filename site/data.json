@@ -366,9 +366,241 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T02:15:30.165Z",
+  "syncedAt": "2026-12-31T03:58:08.554Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/paimon#12517",
+      "repo": "apache/paimon",
+      "number": 12517,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Check for the Rust reader before creating the Variant projection catalog",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T03:55:08Z",
+      "updated": "2026-12-31T03:55:08Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "1816e3f9f8123e58a940637476ca748a1ef846d2",
+        "additions": 5,
+        "deletions": 6,
+        "files": 1,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12516",
+      "repo": "apache/paimon",
+      "number": 12516,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T03:54:48Z",
+      "updated": "2026-12-31T03:54:48Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "375aaf1e38f7acd98e524cd399f5cfe12c906a70",
+        "additions": 27,
+        "deletions": 15,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/kafka#24933",
+      "repo": "apache/kafka",
+      "number": 24933,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Honor replace.null.with.default on intermediate Connect field paths",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T03:20:24Z",
+      "updated": "2026-12-31T03:27:12Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "19fd6bd01be255cdbe829c5b083f784745692927",
+        "additions": 18,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/paimon#12514",
+      "repo": "apache/paimon",
+      "number": 12514,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T03:20:24Z",
+      "updated": "2026-12-31T03:20:24Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "714feb1d13a7862bfbec39a854d3f72669371efd",
+        "additions": 20,
+        "deletions": 10,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "helm/helm#33230",
+      "repo": "helm/helm",
+      "number": 33230,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(storage): synchronize memory namespace changes with release queries",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T03:20:24Z",
+      "updated": "2026-12-31T03:20:28Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "64619bc990c9443d8ea22fde481e2d9776cdc551",
+        "additions": 54,
+        "deletions": 4,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "helm/helm#33229",
+      "repo": "helm/helm",
+      "number": 33229,
+      "project": "helm",
+      "kind": "pr",
+      "title": "fix(storage): distinguish missing and empty labels in memory queries",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T02:52:38Z",
+      "updated": "2026-12-31T03:04:43Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "c359bf7bb9210e372c3d45cd9835e21660c7dbe6",
+        "additions": 54,
+        "deletions": 24,
+        "files": 4,
+        "commits": 2,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "openresponses/openresponses#106",
+      "repo": "openresponses/openresponses",
+      "number": 106,
+      "project": "responses",
+      "kind": "pr",
+      "title": "[openresponses] Keep inherited fields in reference tables for composed objects",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T02:52:38Z",
+      "updated": "2026-12-31T02:52:43Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "9373089112d2c9fad3c8a7b8cce71ebd5f0aace5",
+        "additions": 72,
+        "deletions": 7,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "authorization",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "Vercel"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/dolphinscheduler#19059",
       "repo": "apache/dolphinscheduler",
@@ -439,7 +671,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T01:30:29Z",
-      "updated": "2026-12-31T02:08:36Z",
+      "updated": "2026-12-31T02:34:55Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -455,11 +687,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 32,
           "bad": 0,
-          "pending": 5,
-          "good": 27,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -1049,11 +1281,11 @@
       "kind": "pr",
       "title": "fix(processing): wake waiting producers when a removal frees space for multiple offers",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-30T15:53:06Z",
-      "updated": "2026-12-30T15:53:06Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T03:06:16Z",
+      "closed": "2026-12-31T02:38:37Z",
+      "mergedAt": "2026-12-31T02:38:37Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1063,7 +1295,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 31,
@@ -1083,11 +1315,11 @@
       "kind": "pr",
       "title": "fix(processing): handle signed lower bounds in HumanReadableBytes",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-30T15:53:06Z",
-      "updated": "2026-12-30T15:53:06Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2026-12-31T02:47:32Z",
+      "closed": "2026-12-31T02:29:51Z",
+      "mergedAt": "2026-12-31T02:29:51Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1097,7 +1329,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 31,
@@ -4367,7 +4599,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -5294,6 +5526,146 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:ci_success:16944-2026-12-31T03:56:28.091Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T03:56:28.091Z",
+      "kind": "ci_success",
+      "title": "fix(common): parse negative epoch milliseconds in date arguments",
+      "url": "https://github.com/apache/dubbo/pull/16944/checks",
+      "ref": "apache/dubbo#16944"
+    },
+    {
+      "id": "apache/paimon:pr:12517",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T03:55:08Z",
+      "kind": "pr",
+      "title": "[python] Check for the Rust reader before creating the Variant projection catalog",
+      "url": "https://github.com/apache/paimon/pull/12517",
+      "ref": "apache/paimon#12517"
+    },
+    {
+      "id": "apache/paimon:pr:12516",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T03:54:48Z",
+      "kind": "pr",
+      "title": "[python] Preserve nested field descriptions in PyArrow schema conversion",
+      "url": "https://github.com/apache/paimon/pull/12516",
+      "ref": "apache/paimon#12516"
+    },
+    {
+      "id": "apache/kafka:pr:24933",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2026-12-31T03:20:24Z",
+      "kind": "pr",
+      "title": "MINOR: Honor replace.null.with.default on intermediate Connect field paths",
+      "url": "https://github.com/apache/kafka/pull/24933",
+      "ref": "apache/kafka#24933"
+    },
+    {
+      "id": "apache/paimon:pr:12514",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2026-12-31T03:20:24Z",
+      "kind": "pr",
+      "title": "[python] Preserve required vector elements in PyArrow schemas",
+      "url": "https://github.com/apache/paimon/pull/12514",
+      "ref": "apache/paimon#12514"
+    },
+    {
+      "id": "helm/helm:pr:33230",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T03:20:24Z",
+      "kind": "pr",
+      "title": "fix(storage): synchronize memory namespace changes with release queries",
+      "url": "https://github.com/helm/helm/pull/33230",
+      "ref": "helm/helm#33230"
+    },
+    {
+      "id": "helm/helm:pr:33229",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2026-12-31T02:52:38Z",
+      "kind": "pr",
+      "title": "fix(storage): distinguish missing and empty labels in memory queries",
+      "url": "https://github.com/helm/helm/pull/33229",
+      "ref": "helm/helm#33229"
+    },
+    {
+      "id": "openresponses/openresponses:pr:106",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2026-12-31T02:52:38Z",
+      "kind": "pr",
+      "title": "[openresponses] Keep inherited fields in reference tables for composed objects",
+      "url": "https://github.com/openresponses/openresponses/pull/106",
+      "ref": "openresponses/openresponses#106"
+    },
+    {
+      "id": "apache/druid:merged:21373",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T02:38:37Z",
+      "kind": "merged",
+      "title": "fix(processing): wake waiting producers when a removal frees space for multiple offers",
+      "url": "https://github.com/apache/druid/pull/21373",
+      "ref": "apache/druid#21373"
+    },
+    {
+      "id": "apache/druid:commit:1ad62e632b7e29b9245fe2073aef7da251aeb385",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T10:38:36.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): wake waiting producers when a removal frees space for multiple offers (#21373)",
+      "url": "https://github.com/apache/druid/commit/1ad62e632b7e29b9245fe2073aef7da251aeb385"
+    },
+    {
+      "id": "apache/druid:commit:67e1431785a154126e3fa3c01af23ca8f0015ff6",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T10:29:51.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): handle signed lower bounds in HumanReadableBytes (#21374)",
+      "url": "https://github.com/apache/druid/commit/67e1431785a154126e3fa3c01af23ca8f0015ff6"
+    },
+    {
+      "id": "apache/druid:merged:21374",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T02:29:51Z",
+      "kind": "merged",
+      "title": "fix(processing): handle signed lower bounds in HumanReadableBytes",
+      "url": "https://github.com/apache/druid/pull/21374",
+      "ref": "apache/druid#21374"
+    },
+    {
+      "id": "apache/druid:approved:6569305595",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T02:27:46Z",
+      "kind": "approved",
+      "title": "fix(processing): handle signed lower bounds in HumanReadableBytes",
+      "url": "https://github.com/apache/druid/pull/21374#pullrequestreview-6569305595",
+      "ref": "apache/druid#21374",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:approved:6569304982",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2026-12-31T02:27:41Z",
+      "kind": "approved",
+      "title": "fix(processing): wake waiting producers when a removal frees space for multiple offers",
+      "url": "https://github.com/apache/druid/pull/21373#pullrequestreview-6569304982",
+      "ref": "apache/druid#21373",
+      "actor": "FrankChen021"
+    },
     {
       "id": "apache/dolphinscheduler:pr:19059",
       "project": "dolphinscheduler",
