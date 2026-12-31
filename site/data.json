@@ -366,11 +366,275 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T11:24:43.334Z",
+  "syncedAt": "2026-12-31T12:16:14.309Z",
   "warnings": [
-    "budget"
+    "agentscope:commits",
+    "apache:commits",
+    "budget",
+    "cncf:commits",
+    "independent:commits"
   ],
   "items": [
+    {
+      "id": "apache/rocketmq#11825",
+      "repo": "apache/rocketmq",
+      "number": 11825,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11824] Honor one-sided time bounds in RocksDB message queries",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T12:09:50Z",
+      "updated": "2026-12-31T12:09:50Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11824
+      ],
+      "detail": {
+        "sha": "ee6c731d81f98c9b42ef215d60461867c4ac8529",
+        "additions": 118,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/rocketmq#11824",
+      "repo": "apache/rocketmq",
+      "number": 11824,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] RocksDB index lookups ignore a time bound when only one is supplied",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T12:08:10Z",
+      "updated": "2026-12-31T12:08:10Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/rocketmq#11823",
+      "repo": "apache/rocketmq",
+      "number": 11823,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11822] Include the final hourly partition in a 30-day RocksDB index lookup",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T12:01:32Z",
+      "updated": "2026-12-31T12:01:32Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11822
+      ],
+      "detail": {
+        "sha": "c42fcd935c8018a765240cfecdb831ac369c19c6",
+        "additions": 24,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/rocketmq#11822",
+      "repo": "apache/rocketmq",
+      "number": 11822,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] RocksDB key lookups can skip the last hour of a 30-day interval",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:59:52Z",
+      "updated": "2026-12-31T11:59:52Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/rocketmq#11821",
+      "repo": "apache/rocketmq",
+      "number": 11821,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11819] fix(common): keep client message IDs from the current millisecond in this month",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:50:51Z",
+      "updated": "2026-12-31T11:50:51Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11819
+      ],
+      "detail": {
+        "sha": "50790807bd4dd62e575acbf0129be98fe8dd593f",
+        "additions": 32,
+        "deletions": 5,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/rocketmq#11820",
+      "repo": "apache/rocketmq",
+      "number": 11820,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11818] fix(common): encode long retry and DLQ topics with the V2 layout",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:50:39Z",
+      "updated": "2026-12-31T11:50:39Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11818
+      ],
+      "detail": {
+        "sha": "2daad0f3c037848d693a50ee95cbf468286fa92c",
+        "additions": 53,
+        "deletions": 9,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/rocketmq#11819",
+      "repo": "apache/rocketmq",
+      "number": 11819,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] A newly generated client message ID can decode a month early in the same millisecond",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:46:21Z",
+      "updated": "2026-12-31T11:46:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/rocketmq#11818",
+      "repo": "apache/rocketmq",
+      "number": 11818,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] MessageDecoder.encode fails for a valid 128-byte retry topic",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:44:06Z",
+      "updated": "2026-12-31T11:44:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/pinot#20752",
+      "repo": "apache/pinot",
+      "number": 20752,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Translate complete Unicode characters in the TRANSLATE scalar",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:31:57Z",
+      "updated": "2026-12-31T11:31:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20748
+      ],
+      "detail": {
+        "sha": "4543a149cf0e4ea322e7b0e70a8a0a5bde733f95",
+        "additions": 20,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/pinot#20751",
+      "repo": "apache/pinot",
+      "number": 20751,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Clamp OVERLAY ranges in character positions before slicing",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:27:57Z",
+      "updated": "2026-12-31T11:27:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20747
+      ],
+      "detail": {
+        "sha": "c9a967ba2b7af0d38b582e8d4e2108f495c68c7b",
+        "additions": 22,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
+    {
+      "id": "apache/pinot#20750",
+      "repo": "apache/pinot",
+      "number": 20750,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Round-trip negative longs through hexDecimalToLong",
+      "own": true,
+      "state": "open",
+      "created": "2026-12-31T11:27:41Z",
+      "updated": "2026-12-31T11:27:41Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20746
+      ],
+      "detail": {
+        "sha": "bab7c3ecf15dd961b525127905822dbc05129910",
+        "additions": 20,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
     {
       "id": "apache/pinot#20748",
       "repo": "apache/pinot",
@@ -558,10 +822,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 13,
+          "total": 27,
           "bad": 0,
-          "pending": 7,
-          "good": 5,
+          "pending": 8,
+          "good": 19,
           "blocked": 0,
           "problems": []
         }
@@ -592,10 +856,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 13,
+          "total": 27,
           "bad": 0,
-          "pending": 5,
-          "good": 7,
+          "pending": 14,
+          "good": 13,
           "blocked": 0,
           "problems": []
         }
@@ -808,10 +1072,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 6,
+          "total": 43,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 31,
+          "good": 9,
           "blocked": 0,
           "problems": []
         }
@@ -891,7 +1155,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T09:04:16Z",
-      "updated": "2026-12-31T11:21:25Z",
+      "updated": "2026-12-31T11:26:34Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -899,19 +1163,19 @@
         16963
       ],
       "detail": {
-        "sha": "a1f509008d25db14c11161c9ab4d45a8cf65eaf3",
-        "additions": 58,
+        "sha": "768c4de09dcc10e38f4d42be428a188339dbfd30",
+        "additions": 66,
         "deletions": 0,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 30,
+          "total": 7,
           "bad": 0,
-          "pending": 3,
-          "good": 27,
+          "pending": 6,
+          "good": 1,
           "blocked": 0,
           "problems": []
         }
@@ -1033,7 +1297,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:36:54Z",
-      "updated": "2026-12-31T11:00:46Z",
+      "updated": "2026-12-31T11:28:47Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -1049,11 +1313,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 32,
           "bad": 0,
-          "pending": 2,
-          "good": 30,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -1153,11 +1417,12 @@
         "ci": {
           "state": "failure",
           "total": 45,
-          "bad": 17,
-          "pending": 1,
+          "bad": 18,
+          "pending": 0,
           "good": 23,
           "blocked": 0,
           "problems": [
+            "CI result",
             "Python / Native / Python 3.10 / shard 1",
             "Python / Native / Python 3.10 / shard 2",
             "Python / Native / Python 3.10 / shard 3",
@@ -1166,8 +1431,7 @@
             "Python / Native / Python 3.11 / shard 2",
             "Python / Native / Python 3.11 / shard 3",
             "Python / Native / Python 3.12 / shard 1",
-            "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3"
+            "Python / Native / Python 3.12 / shard 2"
           ]
         }
       }
@@ -1198,11 +1462,12 @@
         "ci": {
           "state": "failure",
           "total": 45,
-          "bad": 16,
-          "pending": 1,
+          "bad": 17,
+          "pending": 0,
           "good": 24,
           "blocked": 0,
           "problems": [
+            "CI result",
             "Python / Native / Python 3.10 / shard 1",
             "Python / Native / Python 3.10 / shard 2",
             "Python / Native / Python 3.10 / shard 3",
@@ -1211,8 +1476,7 @@
             "Python / Native / Python 3.11 / shard 3",
             "Python / Native / Python 3.12 / shard 1",
             "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3",
-            "Python / Native / Python 3.12 / shard 4"
+            "Python / Native / Python 3.12 / shard 3"
           ]
         }
       }
@@ -1745,8 +2009,8 @@
           "state": "pending",
           "total": 43,
           "bad": 0,
-          "pending": 36,
-          "good": 4,
+          "pending": 31,
+          "good": 9,
           "blocked": 0,
           "problems": []
         }
@@ -2048,10 +2312,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 6,
+          "total": 43,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 37,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -7086,6 +7350,137 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:ci_success:16962-2026-12-31T12:12:41.260Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T12:12:41.260Z",
+      "kind": "ci_success",
+      "title": "fix(triple): use a single sign for negative REST TimeZone offsets",
+      "url": "https://github.com/apache/dubbo/pull/16962/checks",
+      "ref": "apache/dubbo#16962"
+    },
+    {
+      "id": "apache/rocketmq:pr:11825",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T12:09:50Z",
+      "kind": "pr",
+      "title": "[ISSUE #11824] Honor one-sided time bounds in RocksDB message queries",
+      "url": "https://github.com/apache/rocketmq/pull/11825",
+      "ref": "apache/rocketmq#11825"
+    },
+    {
+      "id": "apache/rocketmq:issue:11824",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T12:08:10Z",
+      "kind": "issue",
+      "title": "[Bug] RocksDB index lookups ignore a time bound when only one is supplied",
+      "url": "https://github.com/apache/rocketmq/issues/11824",
+      "ref": "apache/rocketmq#11824"
+    },
+    {
+      "id": "apache/rocketmq:pr:11823",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T12:01:32Z",
+      "kind": "pr",
+      "title": "[ISSUE #11822] Include the final hourly partition in a 30-day RocksDB index lookup",
+      "url": "https://github.com/apache/rocketmq/pull/11823",
+      "ref": "apache/rocketmq#11823"
+    },
+    {
+      "id": "apache/rocketmq:issue:11822",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T11:59:52Z",
+      "kind": "issue",
+      "title": "[Bug] RocksDB key lookups can skip the last hour of a 30-day interval",
+      "url": "https://github.com/apache/rocketmq/issues/11822",
+      "ref": "apache/rocketmq#11822"
+    },
+    {
+      "id": "apache/rocketmq:pr:11821",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T11:50:51Z",
+      "kind": "pr",
+      "title": "[ISSUE #11819] fix(common): keep client message IDs from the current millisecond in this month",
+      "url": "https://github.com/apache/rocketmq/pull/11821",
+      "ref": "apache/rocketmq#11821"
+    },
+    {
+      "id": "apache/rocketmq:pr:11820",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T11:50:39Z",
+      "kind": "pr",
+      "title": "[ISSUE #11818] fix(common): encode long retry and DLQ topics with the V2 layout",
+      "url": "https://github.com/apache/rocketmq/pull/11820",
+      "ref": "apache/rocketmq#11820"
+    },
+    {
+      "id": "apache/rocketmq:issue:11819",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T11:46:21Z",
+      "kind": "issue",
+      "title": "[Bug] A newly generated client message ID can decode a month early in the same millisecond",
+      "url": "https://github.com/apache/rocketmq/issues/11819",
+      "ref": "apache/rocketmq#11819"
+    },
+    {
+      "id": "apache/rocketmq:issue:11818",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2026-12-31T11:44:06Z",
+      "kind": "issue",
+      "title": "[Bug] MessageDecoder.encode fails for a valid 128-byte retry topic",
+      "url": "https://github.com/apache/rocketmq/issues/11818",
+      "ref": "apache/rocketmq#11818"
+    },
+    {
+      "id": "apache/pinot:pr:20752",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-31T11:31:57Z",
+      "kind": "pr",
+      "title": "Translate complete Unicode characters in the TRANSLATE scalar",
+      "url": "https://github.com/apache/pinot/pull/20752",
+      "ref": "apache/pinot#20752"
+    },
+    {
+      "id": "apache/pinot:pr:20751",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-31T11:27:57Z",
+      "kind": "pr",
+      "title": "Clamp OVERLAY ranges in character positions before slicing",
+      "url": "https://github.com/apache/pinot/pull/20751",
+      "ref": "apache/pinot#20751"
+    },
+    {
+      "id": "apache/pinot:pr:20750",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2026-12-31T11:27:41Z",
+      "kind": "pr",
+      "title": "Round-trip negative longs through hexDecimalToLong",
+      "url": "https://github.com/apache/pinot/pull/20750",
+      "ref": "apache/pinot#20750"
+    },
+    {
+      "id": "apache/dubbo:push:768c4de09dcc10e38f4d42be428a188339dbfd30",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2026-12-31T11:26:34Z",
+      "kind": "push",
+      "title": "fix(triple): preserve large integer values in REST decimal conversions",
+      "url": "https://github.com/apache/dubbo/pull/16964/commits/768c4de09dcc10e38f4d42be428a188339dbfd30",
+      "ref": "apache/dubbo#16964",
+      "actor": "RiemannChow"
+    },
     {
       "id": "apache/paimon:ci_failure:12532-2026-12-31T11:22:18.997Z",
       "project": "paimon",
