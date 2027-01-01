@@ -366,9 +366,173 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T13:14:53.255Z",
+  "syncedAt": "2027-01-01T14:19:07.865Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/paimon#12575",
+      "repo": "apache/paimon",
+      "number": 12575,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Preserve input values when importing CSV and JSON into Paimon tables",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T14:12:04Z",
+      "updated": "2027-01-01T14:12:04Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        12569
+      ],
+      "detail": {
+        "sha": "964e6a6823633a4a134646e5134b668dabce3d4c",
+        "additions": 109,
+        "deletions": 35,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 1,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20761",
+      "repo": "apache/pinot",
+      "number": 20761,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Trim whole Unicode code points in SQL TRIM",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T13:41:12Z",
+      "updated": "2027-01-01T13:41:12Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20760
+      ],
+      "detail": {
+        "sha": "aafb8cc5c05e5b7d15a0bccd482fa6f28f51a625",
+        "additions": 19,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20760",
+      "repo": "apache/pinot",
+      "number": 20760,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "SQL TRIM can remove half of a different supplementary character",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T13:30:51Z",
+      "updated": "2027-01-01T13:30:51Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/druid#21403",
+      "repo": "apache/druid",
+      "number": 21403,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): check input order before condensing overlapping intervals",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T13:15:46Z",
+      "updated": "2027-01-01T13:15:46Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "aeb2c643a109aabd4644350cd2aeec309a70e727",
+        "additions": 32,
+        "deletions": 12,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 31,
+          "bad": 0,
+          "pending": 0,
+          "good": 30,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21402",
+      "repo": "apache/druid",
+      "number": 21402,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): stop dropping elements when the iterator is exhausted",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T13:15:39Z",
+      "updated": "2027-01-01T13:15:39Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "f8e46d7c8f000865a3a63b3a7d84ef1348005017",
+        "additions": 36,
+        "deletions": 9,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 31,
+          "bad": 0,
+          "pending": 0,
+          "good": 30,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/pinot#20759",
       "repo": "apache/pinot",
@@ -438,10 +602,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 3,
+          "total": 8,
           "bad": 0,
           "pending": 2,
-          "good": 1,
+          "good": 6,
           "blocked": 0,
           "problems": []
         }
@@ -472,10 +636,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 3,
+          "total": 8,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 1,
+          "good": 7,
           "blocked": 0,
           "problems": []
         }
@@ -523,13 +687,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 22,
-          "bad": 0,
-          "pending": 3,
-          "good": 17,
+          "state": "failure",
+          "total": 23,
+          "bad": 2,
+          "pending": 0,
+          "good": 19,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "CI result",
+            "Java / Flink 1 / Common"
+          ]
         }
       }
     },
@@ -577,7 +744,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:57:03Z",
-      "updated": "2027-01-01T12:56:07Z",
+      "updated": "2027-01-01T13:53:55Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -594,10 +761,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 24,
+          "total": 26,
           "bad": 0,
-          "pending": 12,
-          "good": 12,
+          "pending": 1,
+          "good": 25,
           "blocked": 0,
           "problems": []
         }
@@ -646,11 +813,10 @@
           "state": "approval",
           "total": 5,
           "bad": 0,
-          "pending": 1,
+          "pending": 2,
           "good": 0,
-          "blocked": 4,
+          "blocked": 3,
           "problems": [
-            "GitHub Actions",
             "GitHub Actions",
             "GitHub Actions",
             "GitHub Actions"
@@ -6105,7 +6271,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T02:36:50Z",
-      "updated": "2026-12-28T03:13:49Z",
+      "updated": "2027-01-01T14:13:13Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -6120,12 +6286,13 @@
         "review": "approved",
         "ci": {
           "state": "failure",
-          "total": 22,
+          "total": 23,
           "bad": 1,
           "pending": 0,
           "good": 20,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "PR Linter"
           ]
         }
@@ -6855,7 +7022,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -7530,7 +7697,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "approval",
@@ -8500,6 +8667,88 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/paimon:ci_failure:12574-2027-01-01T14:16:30.130Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T14:16:30.130Z",
+      "kind": "ci_failure",
+      "title": "[core] Keep rowkind.field on its column across renames",
+      "url": "https://github.com/apache/paimon/pull/12574/checks",
+      "ref": "apache/paimon#12574"
+    },
+    {
+      "id": "apache/kafka:comment:5116968837",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-01T14:12:44Z",
+      "kind": "comment",
+      "title": "MINOR: Report a missing input format in TimestampConverter",
+      "url": "https://github.com/apache/kafka/pull/24840#discussion_r5116968837",
+      "ref": "apache/kafka#24840",
+      "actor": "chia7712"
+    },
+    {
+      "id": "apache/kafka:review:6583833881",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-01T14:12:44Z",
+      "kind": "review",
+      "title": "MINOR: Report a missing input format in TimestampConverter",
+      "url": "https://github.com/apache/kafka/pull/24840#pullrequestreview-6583833881",
+      "ref": "apache/kafka#24840",
+      "actor": "chia7712"
+    },
+    {
+      "id": "apache/paimon:pr:12575",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T14:12:04Z",
+      "kind": "pr",
+      "title": "[python] Preserve input values when importing CSV and JSON into Paimon tables",
+      "url": "https://github.com/apache/paimon/pull/12575",
+      "ref": "apache/paimon#12575"
+    },
+    {
+      "id": "apache/pinot:pr:20761",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T13:41:12Z",
+      "kind": "pr",
+      "title": "[bugfix] Trim whole Unicode code points in SQL TRIM",
+      "url": "https://github.com/apache/pinot/pull/20761",
+      "ref": "apache/pinot#20761"
+    },
+    {
+      "id": "apache/pinot:issue:20760",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T13:30:51Z",
+      "kind": "issue",
+      "title": "SQL TRIM can remove half of a different supplementary character",
+      "url": "https://github.com/apache/pinot/issues/20760",
+      "ref": "apache/pinot#20760"
+    },
+    {
+      "id": "apache/druid:pr:21403",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T13:15:46Z",
+      "kind": "pr",
+      "title": "fix(processing): check input order before condensing overlapping intervals",
+      "url": "https://github.com/apache/druid/pull/21403",
+      "ref": "apache/druid#21403"
+    },
+    {
+      "id": "apache/druid:pr:21402",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T13:15:39Z",
+      "kind": "pr",
+      "title": "fix(processing): stop dropping elements when the iterator is exhausted",
+      "url": "https://github.com/apache/druid/pull/21402",
+      "ref": "apache/druid#21402"
+    },
     {
       "id": "apache/druid:ci_cancelled:21400-2027-01-01T13:12:01.707Z",
       "project": "druid",
