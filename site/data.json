@@ -366,11 +366,108 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T15:22:46.070Z",
+  "syncedAt": "2027-01-01T16:20:27.715Z",
   "warnings": [
     "budget"
   ],
   "items": [
+    {
+      "id": "apache/hudi#21533",
+      "repo": "apache/hudi",
+      "number": 21533,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(io): validate seeks before moving the byte buffer cursor",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T16:07:35Z",
+      "updated": "2027-01-01T16:16:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [],
+      "detail": {
+        "sha": "180b94c2c7a34edb769d89bdcad1e3f3e78df464",
+        "additions": 26,
+        "deletions": 10,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 4,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20763",
+      "repo": "apache/pinot",
+      "number": 20763,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Preserve decimal text precision in scalar casts to INT and BIGINT",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T15:26:30Z",
+      "updated": "2027-01-01T15:26:30Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20762
+      ],
+      "detail": {
+        "sha": "b663af9a41cdfd25e2e0fa397a830de6e08a4032",
+        "additions": 32,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20762",
+      "repo": "apache/pinot",
+      "number": 20762,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "Scalar CAST rounds decimal strings across integer boundaries before truncating them",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T15:20:44Z",
+      "updated": "2027-01-01T15:20:44Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/druid#21404",
       "repo": "apache/druid",
@@ -395,11 +492,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
+          "state": "success",
+          "total": 31,
           "bad": 0,
-          "pending": 12,
-          "good": 14,
+          "pending": 0,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -738,8 +835,8 @@
           "state": "failure",
           "total": 8,
           "bad": 1,
-          "pending": 1,
-          "good": 6,
+          "pending": 0,
+          "good": 7,
           "blocked": 0,
           "problems": [
             "collect"
@@ -8806,6 +8903,57 @@
   ],
   "events": [
     {
+      "id": "apache/druid:ci_success:21404-2027-01-01T16:17:37.577Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T16:17:37.577Z",
+      "kind": "ci_success",
+      "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails",
+      "url": "https://github.com/apache/druid/pull/21404/checks",
+      "ref": "apache/druid#21404"
+    },
+    {
+      "id": "apache/hudi:comment:8285301777",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T16:16:17Z",
+      "kind": "comment",
+      "title": "fix(io): validate seeks before moving the byte buffer cursor",
+      "url": "https://github.com/apache/hudi/pull/21533#issuecomment-8285301777",
+      "ref": "apache/hudi#21533",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:pr:21533",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T16:07:35Z",
+      "kind": "pr",
+      "title": "fix(io): validate seeks before moving the byte buffer cursor",
+      "url": "https://github.com/apache/hudi/pull/21533",
+      "ref": "apache/hudi#21533"
+    },
+    {
+      "id": "apache/pinot:pr:20763",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T15:26:30Z",
+      "kind": "pr",
+      "title": "[bugfix] Preserve decimal text precision in scalar casts to INT and BIGINT",
+      "url": "https://github.com/apache/pinot/pull/20763",
+      "ref": "apache/pinot#20763"
+    },
+    {
+      "id": "apache/pinot:issue:20762",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T15:20:44Z",
+      "kind": "issue",
+      "title": "Scalar CAST rounds decimal strings across integer boundaries before truncating them",
+      "url": "https://github.com/apache/pinot/issues/20762",
+      "ref": "apache/pinot#20762"
+    },
+    {
       "id": "oceanbase/oceanbase:ci_failure:2590-2027-01-01T15:19:40.879Z",
       "project": "oceanbase",
       "repo": "oceanbase/oceanbase",
@@ -15725,11 +15873,11 @@
     "daily": false,
     "rows": [
       {
-        "id": "agentscope-ai/agentscope-java#3926",
+        "id": "oceanbase/pyseekdb#287",
         "history": false
       },
       {
-        "id": "agentscope-ai/agentscope-java#3927",
+        "id": "apache/pulsar#27547",
         "history": false
       }
     ]
