@@ -366,9 +366,47 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T23:05:50.020Z",
+  "syncedAt": "2027-01-01T23:29:08.978Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/hudi#21543",
+      "repo": "apache/hudi",
+      "number": 21543,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(flink): retain pending writer metadata across repeated restarts",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T23:16:26Z",
+      "updated": "2027-01-01T23:26:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        21364
+      ],
+      "detail": {
+        "sha": "b8ca7433afc2bfdb0dba7744279463b2acb064f6",
+        "additions": 200,
+        "deletions": 43,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/hudi#21542",
       "repo": "apache/hudi",
@@ -9889,6 +9927,27 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/hudi:comment:8293536226",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T23:26:17Z",
+      "kind": "comment",
+      "title": "fix(flink): retain pending writer metadata across repeated restarts",
+      "url": "https://github.com/apache/hudi/pull/21543#issuecomment-8293536226",
+      "ref": "apache/hudi#21543",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:pr:21543",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T23:16:26Z",
+      "kind": "pr",
+      "title": "fix(flink): retain pending writer metadata across repeated restarts",
+      "url": "https://github.com/apache/hudi/pull/21543",
+      "ref": "apache/hudi#21543"
+    },
     {
       "id": "apache/hudi:pr:21542",
       "project": "hudi",
