@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T23:29:08.978Z",
+  "syncedAt": "2027-01-01T23:56:28.771Z",
   "warnings": [],
   "items": [
     {
@@ -766,8 +766,8 @@
           "state": "failure",
           "total": 8,
           "bad": 2,
-          "pending": 1,
-          "good": 5,
+          "pending": 0,
+          "good": 6,
           "blocked": 0,
           "problems": [
             "collect",
