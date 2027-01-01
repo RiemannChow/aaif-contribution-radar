@@ -366,10 +366,8 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T22:07:58.569Z",
-  "warnings": [
-    "budget"
-  ],
+  "syncedAt": "2027-01-01T22:37:31.986Z",
+  "warnings": [],
   "items": [
     {
       "id": "apache/paimon#12584",
@@ -395,11 +393,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 43,
+          "state": "success",
+          "total": 45,
           "bad": 0,
-          "pending": 28,
-          "good": 12,
+          "pending": 0,
+          "good": 42,
           "blocked": 0,
           "problems": []
         }
@@ -429,11 +427,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
+          "state": "success",
+          "total": 31,
           "bad": 0,
-          "pending": 14,
-          "good": 12,
+          "pending": 0,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -690,12 +688,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 7,
-          "bad": 1,
-          "pending": 4,
-          "good": 2,
+          "total": 8,
+          "bad": 2,
+          "pending": 1,
+          "good": 5,
           "blocked": 0,
           "problems": [
+            "collect",
             "mysqltest-slice-3"
           ]
         }
@@ -980,10 +979,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T18:57:42Z",
-      "updated": "2027-01-01T20:58:20Z",
+      "updated": "2027-01-01T22:31:42Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 2,
       "related": [],
       "detail": {
         "sha": "4b2da9f5151f904ad0402ed772866cdbe6528fd6",
@@ -995,10 +994,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 4,
+          "total": 5,
           "bad": 0,
-          "pending": 1,
-          "good": 1,
+          "pending": 0,
+          "good": 3,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -6889,10 +6888,10 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 30,
+          "total": 37,
           "bad": 7,
           "pending": 1,
-          "good": 22,
+          "good": 29,
           "blocked": 0,
           "problems": [
             "EasyCLA",
@@ -6931,10 +6930,10 @@
         "review": "approved",
         "ci": {
           "state": "failure",
-          "total": 30,
+          "total": 37,
           "bad": 1,
-          "pending": 0,
-          "good": 29,
+          "pending": 1,
+          "good": 35,
           "blocked": 0,
           "problems": [
             "EasyCLA"
@@ -9852,6 +9851,37 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_success:21412-2027-01-01T22:37:21.310Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T22:37:21.310Z",
+      "kind": "ci_success",
+      "title": "perf(processing): size the UTF-8 chop buffer for short string values",
+      "url": "https://github.com/apache/druid/pull/21412/checks",
+      "ref": "apache/druid#21412"
+    },
+    {
+      "id": "apache/paimon:ci_success:12584-2027-01-01T22:37:21.310Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T22:37:21.310Z",
+      "kind": "ci_success",
+      "title": "[python] Follow catalog pages in table list-partitions",
+      "url": "https://github.com/apache/paimon/pull/12584/checks",
+      "ref": "apache/paimon#12584"
+    },
+    {
+      "id": "apache/hudi:comment:8292521793",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T22:30:58Z",
+      "kind": "comment",
+      "title": "fix(io): read the full ByteBuffer view in getDataInputStream",
+      "url": "https://github.com/apache/hudi/pull/21535#issuecomment-8292521793",
+      "ref": "apache/hudi#21535",
+      "actor": "codecov-commenter"
+    },
     {
       "id": "oceanbase/oceanbase:ci_failure:2591-2027-01-01T22:05:37.374Z",
       "project": "oceanbase",
@@ -17446,118 +17476,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "deferred": {
-    "daily": false,
-    "rows": [
-      {
-        "id": "apache/doris#72516",
-        "history": false
-      },
-      {
-        "id": "apache/kafka#24839",
-        "history": false
-      },
-      {
-        "id": "helm/helm#33175",
-        "history": false
-      },
-      {
-        "id": "argoproj/argo-workflows#18265",
-        "history": false
-      },
-      {
-        "id": "etcd-io/etcd#23202",
-        "history": false
-      },
-      {
-        "id": "prometheus/prometheus#21018",
-        "history": false
-      },
-      {
-        "id": "cert-manager/cert-manager#9832",
-        "history": false
-      },
-      {
-        "id": "openresponses/openresponses#103",
-        "history": false
-      },
-      {
-        "id": "openenv/openenv#1944",
-        "history": false
-      },
-      {
-        "id": "aaif-goose/vscode-goose#89",
-        "history": false
-      },
-      {
-        "id": "modelcontextprotocol/registry#2054",
-        "history": false
-      },
-      {
-        "id": "modelcontextprotocol/registry#2055",
-        "history": false
-      },
-      {
-        "id": "aaif-goose/vscode-goose#88",
-        "history": false
-      },
-      {
-        "id": "aaif-goose/vscode-goose#87",
-        "history": false
-      },
-      {
-        "id": "opensandbox-group/opensandbox#4104",
-        "history": false
-      },
-      {
-        "id": "modelcontextprotocol/registry#2052",
-        "history": false
-      },
-      {
-        "id": "modelcontextprotocol/registry#2051",
-        "history": false
-      },
-      {
-        "id": "opensandbox-group/opensandbox#4105",
-        "history": false
-      },
-      {
-        "id": "theagentrouter/agent-router#3350",
-        "history": false
-      },
-      {
-        "id": "openresponses/openresponses#101",
-        "history": false
-      },
-      {
-        "id": "theagentrouter/agent-router#3349",
-        "history": false
-      },
-      {
-        "id": "a2aproject/a2a#2706",
-        "history": false
-      },
-      {
-        "id": "openenv/openenv#1926",
-        "history": false
-      },
-      {
-        "id": "openenv/openenv#1923",
-        "history": false
-      },
-      {
-        "id": "a2aproject/a2a#2702",
-        "history": false
-      },
-      {
-        "id": "agentscope-ai/agentscope-java#3926",
-        "history": false
-      },
-      {
-        "id": "agentscope-ai/agentscope-java#3927",
-        "history": false
-      }
-    ]
-  },
   "refreshed": "2027-01-01T11:10:20.089Z"
 }
