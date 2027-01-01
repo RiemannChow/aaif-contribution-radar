@@ -366,11 +366,188 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T19:06:44.717Z",
+  "syncedAt": "2027-01-01T20:28:45.478Z",
   "warnings": [
-    "budget"
+    "agentscope:commits",
+    "apache:commits",
+    "budget",
+    "cncf:commits",
+    "independent:commits"
   ],
   "items": [
+    {
+      "id": "apache/dubbo#16983",
+      "repo": "apache/dubbo",
+      "number": 16983,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] IOUtils.writeLines returns normally when the output stream rejects every byte",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:23:13Z",
+      "updated": "2027-01-01T20:23:13Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/rocketmq#11833",
+      "repo": "apache/rocketmq",
+      "number": 11833,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11832] Reject incomplete queue targets in resetOffsetByTime",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:13:47Z",
+      "updated": "2027-01-01T20:13:47Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11832
+      ],
+      "detail": {
+        "sha": "0adea8f18719e2544be4d0716dcb5745cc095d3e",
+        "additions": 71,
+        "deletions": 13,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/rocketmq#11832",
+      "repo": "apache/rocketmq",
+      "number": 11832,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] resetOffsetByTime can reset all queues when a queue target is incomplete",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:07:55Z",
+      "updated": "2027-01-01T20:07:55Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/kafka#24973",
+      "repo": "apache/kafka",
+      "number": 24973,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Hash Connect schema array defaults by content",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T19:53:47Z",
+      "updated": "2027-01-01T19:58:56Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "c24196e1455642b4df5064af294a2673f1506a79",
+        "additions": 16,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20767",
+      "repo": "apache/pinot",
+      "number": 20767,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Count complete delimiters in substringIndex",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T19:36:59Z",
+      "updated": "2027-01-01T19:36:59Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20766
+      ],
+      "detail": {
+        "sha": "23a8b088174f8e994d33a48992f7ded92e457132",
+        "additions": 30,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20766",
+      "repo": "apache/pinot",
+      "number": 20766,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "substringIndex counts overlapping copies of the same delimiter",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T19:20:36Z",
+      "updated": "2027-01-01T19:20:36Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/hudi#21535",
       "repo": "apache/hudi",
@@ -381,10 +558,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T18:57:42Z",
-      "updated": "2027-01-01T18:57:42Z",
+      "updated": "2027-01-01T19:08:59Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "4b2da9f5151f904ad0402ed772866cdbe6528fd6",
@@ -396,13 +573,12 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 3,
+          "total": 4,
           "bad": 0,
-          "pending": 0,
+          "pending": 2,
           "good": 0,
-          "blocked": 3,
+          "blocked": 2,
           "problems": [
-            "GitHub Actions",
             "GitHub Actions",
             "GitHub Actions"
           ]
@@ -433,11 +609,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
+          "state": "success",
+          "total": 31,
           "bad": 0,
-          "pending": 18,
-          "good": 8,
+          "pending": 0,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -551,10 +727,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T18:01:20Z",
-      "updated": "2027-01-01T18:12:33Z",
+      "updated": "2027-01-01T20:06:42Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "e8045f5f8a9361d5ff5f0351cc223f7eb28439bd",
@@ -568,8 +744,8 @@
           "state": "approval",
           "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 1,
+          "good": 1,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -1307,7 +1483,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T12:20:54Z",
-      "updated": "2027-01-01T12:20:54Z",
+      "updated": "2027-01-01T19:43:26Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -1315,24 +1491,21 @@
         12427
       ],
       "detail": {
-        "sha": "87efacc72093de77e2215d63d6db5a2a00a1ae89",
-        "additions": 35,
-        "deletions": 0,
+        "sha": "a95bf843432b9fed503032489deafc40a0f246e4",
+        "additions": 78,
+        "deletions": 1,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
-          "total": 23,
-          "bad": 2,
-          "pending": 0,
-          "good": 19,
+          "state": "pending",
+          "total": 22,
+          "bad": 0,
+          "pending": 8,
+          "good": 12,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Java / Flink 1 / Common"
-          ]
+          "problems": []
         }
       }
     },
@@ -6625,7 +6798,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T14:27:36Z",
-      "updated": "2026-12-28T11:02:07Z",
+      "updated": "2027-01-01T19:31:36Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -6633,21 +6806,28 @@
         19016
       ],
       "detail": {
-        "sha": "e65a5e518d2572de3bda4f2e6baa56a0a7f7b855",
-        "additions": 9,
-        "deletions": 3,
+        "sha": "367ad9f932a1e1a120de4db82a4cc281473771f0",
+        "additions": 37,
+        "deletions": 6,
         "files": 2,
-        "commits": 2,
+        "commits": 4,
         "conflict": false,
         "review": "changes",
         "ci": {
           "state": "approval",
-          "total": 116,
+          "total": 11,
           "bad": 0,
           "pending": 0,
-          "good": 114,
-          "blocked": 1,
+          "good": 3,
+          "blocked": 8,
           "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
             "GitHub Actions"
           ]
         }
@@ -9250,6 +9430,130 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_success:21409-2027-01-01T20:26:23.715Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T20:26:23.715Z",
+      "kind": "ci_success",
+      "title": "fix(processing): wake waiting producers before a queue drain blocks for more data",
+      "url": "https://github.com/apache/druid/pull/21409/checks",
+      "ref": "apache/druid#21409"
+    },
+    {
+      "id": "apache/paimon:ci_pending:12574-2027-01-01T20:25:59.414Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T20:25:59.414Z",
+      "kind": "ci_pending",
+      "title": "[core] Keep rowkind.field on its column across renames",
+      "url": "https://github.com/apache/paimon/pull/12574/checks",
+      "ref": "apache/paimon#12574"
+    },
+    {
+      "id": "apache/dubbo:issue:16983",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T20:23:13Z",
+      "kind": "issue",
+      "title": "[Bug] IOUtils.writeLines returns normally when the output stream rejects every byte",
+      "url": "https://github.com/apache/dubbo/issues/16983",
+      "ref": "apache/dubbo#16983"
+    },
+    {
+      "id": "apache/rocketmq:pr:11833",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2027-01-01T20:13:47Z",
+      "kind": "pr",
+      "title": "[ISSUE #11832] Reject incomplete queue targets in resetOffsetByTime",
+      "url": "https://github.com/apache/rocketmq/pull/11833",
+      "ref": "apache/rocketmq#11833"
+    },
+    {
+      "id": "apache/rocketmq:issue:11832",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2027-01-01T20:07:55Z",
+      "kind": "issue",
+      "title": "[Bug] resetOffsetByTime can reset all queues when a queue target is incomplete",
+      "url": "https://github.com/apache/rocketmq/issues/11832",
+      "ref": "apache/rocketmq#11832"
+    },
+    {
+      "id": "apache/hudi:comment:8289811209",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T20:06:41Z",
+      "kind": "comment",
+      "title": "fix(flink): preserve offsets for Kafka topics containing kafka_cluster",
+      "url": "https://github.com/apache/hudi/pull/21534#issuecomment-8289811209",
+      "ref": "apache/hudi#21534",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/kafka:pr:24973",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-01T19:53:47Z",
+      "kind": "pr",
+      "title": "MINOR: Hash Connect schema array defaults by content",
+      "url": "https://github.com/apache/kafka/pull/24973",
+      "ref": "apache/kafka#24973"
+    },
+    {
+      "id": "apache/paimon:push:a95bf843432b9fed503032489deafc40a0f246e4",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T19:43:26Z",
+      "kind": "push",
+      "title": "[core] Keep rowkind.field on its column across renames",
+      "url": "https://github.com/apache/paimon/pull/12574/commits/a95bf843432b9fed503032489deafc40a0f246e4",
+      "ref": "apache/paimon#12574",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pinot:pr:20767",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T19:36:59Z",
+      "kind": "pr",
+      "title": "[bugfix] Count complete delimiters in substringIndex",
+      "url": "https://github.com/apache/pinot/pull/20767",
+      "ref": "apache/pinot#20767"
+    },
+    {
+      "id": "apache/dolphinscheduler:push:367ad9f932a1e1a120de4db82a4cc281473771f0",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T19:31:36Z",
+      "kind": "push",
+      "title": "[Fix-19016][Common] Preserve milliseconds when converting time zones",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19019/commits/367ad9f932a1e1a120de4db82a4cc281473771f0",
+      "ref": "apache/dolphinscheduler#19019",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pinot:issue:20766",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T19:20:36Z",
+      "kind": "issue",
+      "title": "substringIndex counts overlapping copies of the same delimiter",
+      "url": "https://github.com/apache/pinot/issues/20766",
+      "ref": "apache/pinot#20766"
+    },
+    {
+      "id": "apache/hudi:comment:8288711911",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T19:08:58Z",
+      "kind": "comment",
+      "title": "fix(io): read the full ByteBuffer view in getDataInputStream",
+      "url": "https://github.com/apache/hudi/pull/21535#issuecomment-8288711911",
+      "ref": "apache/hudi#21535",
+      "actor": "hudi-bot"
+    },
     {
       "id": "apache/druid:ci_failure:21408-2027-01-01T19:03:56.891Z",
       "project": "druid",
@@ -13374,6 +13678,17 @@
       "actor": "SbloodyS"
     },
     {
+      "id": "apache/dolphinscheduler:review:6527938992",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2026-12-28T08:43:29Z",
+      "kind": "review",
+      "title": "[Fix-19016][Common] Preserve milliseconds when converting time zones",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19019#pullrequestreview-6527938992",
+      "ref": "apache/dolphinscheduler#19019",
+      "actor": "SbloodyS"
+    },
+    {
       "id": "coredns/coredns:commit:a1f774e99126853dae490eaebe856f61b68303bb",
       "project": "coredns",
       "repo": "coredns/coredns",
@@ -16510,75 +16825,71 @@
     "daily": false,
     "rows": [
       {
-        "id": "openresponses/openresponses#100",
+        "id": "modelcontextprotocol/registry#2054",
         "history": false
       },
       {
-        "id": "agentskills/agentskills#735",
+        "id": "modelcontextprotocol/registry#2055",
         "history": false
       },
       {
-        "id": "theagentrouter/agent-router#3348",
+        "id": "aaif-goose/vscode-goose#88",
         "history": false
       },
       {
-        "id": "openresponses/openresponses#99",
+        "id": "aaif-goose/vscode-goose#87",
         "history": false
       },
       {
-        "id": "agentskills/agentskills#734",
+        "id": "opensandbox-group/opensandbox#4104",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#823",
+        "id": "modelcontextprotocol/registry#2052",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#827",
+        "id": "modelcontextprotocol/registry#2051",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#826",
+        "id": "opensandbox-group/opensandbox#4105",
         "history": false
       },
       {
-        "id": "openenv/openenv#1938",
+        "id": "theagentrouter/agent-router#3350",
         "history": false
       },
       {
-        "id": "openenv/openenv#1935",
+        "id": "openresponses/openresponses#101",
         "history": false
       },
       {
-        "id": "openenv/openenv#1934",
+        "id": "theagentrouter/agent-router#3349",
         "history": false
       },
       {
-        "id": "agentsmd/agents.md#276",
+        "id": "a2aproject/a2a#2706",
         "history": false
       },
       {
-        "id": "agentsmd/agents.md#274",
+        "id": "openenv/openenv#1926",
         "history": false
       },
       {
-        "id": "openenv/openenv#1928",
+        "id": "openenv/openenv#1923",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#822",
+        "id": "a2aproject/a2a#2702",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#821",
+        "id": "agentscope-ai/agentscope-java#3926",
         "history": false
       },
       {
-        "id": "oceanbase/pyseekdb#287",
-        "history": false
-      },
-      {
-        "id": "apache/pulsar#27547",
+        "id": "agentscope-ai/agentscope-java#3927",
         "history": false
       }
     ]
