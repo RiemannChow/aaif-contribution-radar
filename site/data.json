@@ -366,15 +366,212 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T20:28:45.478Z",
+  "syncedAt": "2027-01-01T21:07:05.857Z",
   "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "budget",
-    "cncf:commits",
-    "independent:commits"
+    "budget"
   ],
   "items": [
+    {
+      "id": "apache/druid#21410",
+      "repo": "apache/druid",
+      "number": 21410,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): respect UTF-8 byte limits in the on-heap stringAny aggregator",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:01:06Z",
+      "updated": "2027-01-01T21:01:35Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "fac174c107723bad87eb49d7b917f6d94b3945fb",
+        "additions": 20,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 13,
+          "bad": 0,
+          "pending": 6,
+          "good": 6,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanseek#25",
+      "repo": "oceanbase/oceanseek",
+      "number": 25,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Validate upgrade modules before starting pre or post actions",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:50:15Z",
+      "updated": "2027-01-01T20:50:15Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "8ab607fe22d676fe0cccfb25033711d3774cda2a",
+        "additions": 107,
+        "deletions": 108,
+        "files": 6,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2591",
+      "repo": "oceanbase/oceanbase",
+      "number": 2591,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Reject upgrade modules that cannot run in the selected phase",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:49:19Z",
+      "updated": "2027-01-01T20:49:19Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "19441fcb8fe0420ee254006a0f7c34a155eff1d6",
+        "additions": 107,
+        "deletions": 108,
+        "files": 6,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20769",
+      "repo": "apache/pinot",
+      "number": 20769,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Keep supplementary characters intact in prefixes and suffixes",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:48:09Z",
+      "updated": "2027-01-01T20:48:09Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20768
+      ],
+      "detail": {
+        "sha": "500a951cec02cf16662c4347d4b3687aa23baff0",
+        "additions": 47,
+        "deletions": 34,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20768",
+      "repo": "apache/pinot",
+      "number": 20768,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "prefixes and suffixes can emit unpaired surrogates for valid Unicode input",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:36:12Z",
+      "updated": "2027-01-01T20:36:12Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/dubbo#16984",
+      "repo": "apache/dubbo",
+      "number": 16984,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): propagate output failures from IOUtils.writeLines",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T20:26:38Z",
+      "updated": "2027-01-01T21:02:05Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [
+        16983
+      ],
+      "detail": {
+        "sha": "7e4ea74400e3ebf9f069dcde86386be41a8fa368",
+        "additions": 36,
+        "deletions": 5,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 32,
+          "bad": 0,
+          "pending": 5,
+          "good": 27,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/dubbo#16983",
       "repo": "apache/dubbo",
@@ -558,7 +755,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T18:57:42Z",
-      "updated": "2027-01-01T19:08:59Z",
+      "updated": "2027-01-01T20:58:20Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -575,8 +772,8 @@
           "state": "approval",
           "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 1,
+          "good": 1,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -1499,11 +1696,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 22,
+          "state": "success",
+          "total": 23,
           "bad": 0,
-          "pending": 8,
-          "good": 12,
+          "pending": 0,
+          "good": 21,
           "blocked": 0,
           "problems": []
         }
@@ -9431,6 +9628,98 @@
   ],
   "events": [
     {
+      "id": "apache/paimon:ci_success:12574-2027-01-01T21:04:08.260Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T21:04:08.260Z",
+      "kind": "ci_success",
+      "title": "[core] Keep rowkind.field on its column across renames",
+      "url": "https://github.com/apache/paimon/pull/12574/checks",
+      "ref": "apache/paimon#12574"
+    },
+    {
+      "id": "apache/druid:pr:21410",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T21:01:06Z",
+      "kind": "pr",
+      "title": "fix(processing): respect UTF-8 byte limits in the on-heap stringAny aggregator",
+      "url": "https://github.com/apache/druid/pull/21410",
+      "ref": "apache/druid#21410"
+    },
+    {
+      "id": "apache/hudi:comment:8290785559",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T20:58:20Z",
+      "kind": "comment",
+      "title": "fix(io): read the full ByteBuffer view in getDataInputStream",
+      "url": "https://github.com/apache/hudi/pull/21535#issuecomment-8290785559",
+      "ref": "apache/hudi#21535",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/dubbo:comment:8290713957",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T20:54:27Z",
+      "kind": "comment",
+      "title": "fix(common): propagate output failures from IOUtils.writeLines",
+      "url": "https://github.com/apache/dubbo/pull/16984#issuecomment-8290713957",
+      "ref": "apache/dubbo#16984",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:25",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T20:50:15Z",
+      "kind": "pr",
+      "title": "Validate upgrade modules before starting pre or post actions",
+      "url": "https://github.com/oceanbase/oceanseek/pull/25",
+      "ref": "oceanbase/oceanseek#25"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2591",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-01T20:49:19Z",
+      "kind": "pr",
+      "title": "Reject upgrade modules that cannot run in the selected phase",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2591",
+      "ref": "oceanbase/oceanbase#2591"
+    },
+    {
+      "id": "apache/pinot:pr:20769",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T20:48:09Z",
+      "kind": "pr",
+      "title": "[bugfix] Keep supplementary characters intact in prefixes and suffixes",
+      "url": "https://github.com/apache/pinot/pull/20769",
+      "ref": "apache/pinot#20769"
+    },
+    {
+      "id": "apache/pinot:issue:20768",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T20:36:12Z",
+      "kind": "issue",
+      "title": "prefixes and suffixes can emit unpaired surrogates for valid Unicode input",
+      "url": "https://github.com/apache/pinot/issues/20768",
+      "ref": "apache/pinot#20768"
+    },
+    {
+      "id": "apache/dubbo:pr:16984",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T20:26:38Z",
+      "kind": "pr",
+      "title": "fix(common): propagate output failures from IOUtils.writeLines",
+      "url": "https://github.com/apache/dubbo/pull/16984",
+      "ref": "apache/dubbo#16984"
+    },
+    {
       "id": "apache/druid:ci_success:21409-2027-01-01T20:26:23.715Z",
       "project": "druid",
       "repo": "apache/druid",
@@ -16825,71 +17114,87 @@
     "daily": false,
     "rows": [
       {
-        "id": "modelcontextprotocol/registry#2054",
+        "id": "openresponses/openresponses#102",
         "history": false
       },
       {
-        "id": "modelcontextprotocol/registry#2055",
+        "id": "theagentrouter/agent-router#3357",
         "history": false
       },
       {
-        "id": "aaif-goose/vscode-goose#88",
+        "id": "openenv/openenv#1915",
         "history": false
       },
       {
-        "id": "aaif-goose/vscode-goose#87",
+        "id": "openresponses/openresponses#100",
         "history": false
       },
       {
-        "id": "opensandbox-group/opensandbox#4104",
+        "id": "agentskills/agentskills#735",
         "history": false
       },
       {
-        "id": "modelcontextprotocol/registry#2052",
+        "id": "theagentrouter/agent-router#3348",
         "history": false
       },
       {
-        "id": "modelcontextprotocol/registry#2051",
+        "id": "openresponses/openresponses#99",
         "history": false
       },
       {
-        "id": "opensandbox-group/opensandbox#4105",
+        "id": "agentskills/agentskills#734",
         "history": false
       },
       {
-        "id": "theagentrouter/agent-router#3350",
+        "id": "a2aproject/a2a-samples#823",
         "history": false
       },
       {
-        "id": "openresponses/openresponses#101",
+        "id": "a2aproject/a2a-samples#827",
         "history": false
       },
       {
-        "id": "theagentrouter/agent-router#3349",
+        "id": "a2aproject/a2a-samples#826",
         "history": false
       },
       {
-        "id": "a2aproject/a2a#2706",
+        "id": "openenv/openenv#1938",
         "history": false
       },
       {
-        "id": "openenv/openenv#1926",
+        "id": "openenv/openenv#1935",
         "history": false
       },
       {
-        "id": "openenv/openenv#1923",
+        "id": "openenv/openenv#1934",
         "history": false
       },
       {
-        "id": "a2aproject/a2a#2702",
+        "id": "agentsmd/agents.md#276",
         "history": false
       },
       {
-        "id": "agentscope-ai/agentscope-java#3926",
+        "id": "agentsmd/agents.md#274",
         "history": false
       },
       {
-        "id": "agentscope-ai/agentscope-java#3927",
+        "id": "openenv/openenv#1928",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a-samples#822",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a-samples#821",
+        "history": false
+      },
+      {
+        "id": "oceanbase/pyseekdb#287",
+        "history": false
+      },
+      {
+        "id": "apache/pulsar#27547",
         "history": false
       }
     ]
