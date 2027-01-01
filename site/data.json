@@ -366,9 +366,47 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T22:37:31.986Z",
+  "syncedAt": "2027-01-01T23:05:50.020Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/hudi#21542",
+      "repo": "apache/hudi",
+      "number": 21542,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T22:49:57Z",
+      "updated": "2027-01-01T22:59:50Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        21396
+      ],
+      "detail": {
+        "sha": "4a92a01562fbf472e1d05450b5d8afef31612701",
+        "additions": 127,
+        "deletions": 19,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/paimon#12584",
       "repo": "apache/paimon",
@@ -8346,7 +8384,7 @@
         "deletions": 12,
         "files": 4,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -9851,6 +9889,16 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/hudi:pr:21542",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T22:49:57Z",
+      "kind": "pr",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "url": "https://github.com/apache/hudi/pull/21542",
+      "ref": "apache/hudi#21542"
+    },
     {
       "id": "apache/druid:ci_success:21412-2027-01-01T22:37:21.310Z",
       "project": "druid",
