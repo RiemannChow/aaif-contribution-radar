@@ -366,11 +366,234 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T21:07:05.857Z",
+  "syncedAt": "2027-01-01T22:07:58.569Z",
   "warnings": [
     "budget"
   ],
   "items": [
+    {
+      "id": "apache/paimon#12584",
+      "repo": "apache/paimon",
+      "number": 12584,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Follow catalog pages in table list-partitions",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:52:00Z",
+      "updated": "2027-01-01T21:52:00Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "0188ce46abf4a7f629452d69ab8fd40fc323b8c8",
+        "additions": 54,
+        "deletions": 12,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 43,
+          "bad": 0,
+          "pending": 28,
+          "good": 12,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21412",
+      "repo": "apache/druid",
+      "number": 21412,
+      "project": "druid",
+      "kind": "pr",
+      "title": "perf(processing): size the UTF-8 chop buffer for short string values",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:43:55Z",
+      "updated": "2027-01-01T21:43:55Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "290737f50e32c349c7170d21f9ef29ee12652935",
+        "additions": 6,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 27,
+          "bad": 0,
+          "pending": 14,
+          "good": 12,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/rocketmq#11836",
+      "repo": "apache/rocketmq",
+      "number": 11836,
+      "project": "rocketmq",
+      "kind": "pr",
+      "title": "[ISSUE #11835] Reject invalid formatted timestamps in resetOffsetByTime",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:38:39Z",
+      "updated": "2027-01-01T21:38:39Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        11835
+      ],
+      "detail": {
+        "sha": "0353bf748f2be9f0f87babb353d8355e266e8160",
+        "additions": 29,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/rocketmq#11835",
+      "repo": "apache/rocketmq",
+      "number": 11835,
+      "project": "rocketmq",
+      "kind": "issue",
+      "title": "[Bug] resetOffsetByTime sends a reset for invalid calendar dates and trailing text",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:31:42Z",
+      "updated": "2027-01-01T21:31:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/dolphinscheduler#19081",
+      "repo": "apache/dolphinscheduler",
+      "number": 19081,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19080][Task-API] Keep distinct timestamp values during a daylight saving overlap",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:22:44Z",
+      "updated": "2027-01-01T21:30:02Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19080
+      ],
+      "detail": {
+        "sha": "849a8a467960e51ea769895ac1db840babd0fd75",
+        "additions": 46,
+        "deletions": 11,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 11,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19080",
+      "repo": "apache/dolphinscheduler",
+      "number": 19080,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] Timestamp placeholders collapse two distinct hours during the fall DST change",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:15:07Z",
+      "updated": "2027-01-01T21:15:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/druid#21411",
+      "repo": "apache/druid",
+      "number": 21411,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): avoid spurious replacement characters in string first and last",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T21:05:40Z",
+      "updated": "2027-01-01T21:05:40Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "931481b31946a16be0947938c0e8a0a6d794d85f",
+        "additions": 22,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "success",
+          "total": 31,
+          "bad": 0,
+          "pending": 0,
+          "good": 30,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/druid#21410",
       "repo": "apache/druid",
@@ -395,11 +618,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 13,
+          "state": "success",
+          "total": 31,
           "bad": 0,
-          "pending": 6,
-          "good": 6,
+          "pending": 0,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -466,13 +689,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 3,
-          "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "state": "failure",
+          "total": 7,
+          "bad": 1,
+          "pending": 4,
+          "good": 2,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "mysqltest-slice-3"
+          ]
         }
       }
     },
@@ -546,7 +771,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T20:26:38Z",
-      "updated": "2027-01-01T21:02:05Z",
+      "updated": "2027-01-01T21:30:01Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -562,11 +787,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 32,
           "bad": 0,
-          "pending": 5,
-          "good": 27,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -924,10 +1149,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T18:01:20Z",
-      "updated": "2027-01-01T20:06:42Z",
+      "updated": "2027-01-01T21:32:28Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 2,
       "related": [],
       "detail": {
         "sha": "e8045f5f8a9361d5ff5f0351cc223f7eb28439bd",
@@ -939,10 +1164,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 4,
+          "total": 5,
           "bad": 0,
-          "pending": 1,
-          "good": 1,
+          "pending": 0,
+          "good": 3,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -9628,6 +9853,117 @@
   ],
   "events": [
     {
+      "id": "oceanbase/oceanbase:ci_failure:2591-2027-01-01T22:05:37.374Z",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-01T22:05:37.374Z",
+      "kind": "ci_failure",
+      "title": "Reject upgrade modules that cannot run in the selected phase",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2591/checks",
+      "ref": "oceanbase/oceanbase#2591"
+    },
+    {
+      "id": "apache/druid:ci_success:21410-2027-01-01T22:05:34.342Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T22:05:34.342Z",
+      "kind": "ci_success",
+      "title": "fix(processing): respect UTF-8 byte limits in the on-heap stringAny aggregator",
+      "url": "https://github.com/apache/druid/pull/21410/checks",
+      "ref": "apache/druid#21410"
+    },
+    {
+      "id": "apache/dubbo:ci_success:16984-2027-01-01T22:05:09.948Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T22:05:09.948Z",
+      "kind": "ci_success",
+      "title": "fix(common): propagate output failures from IOUtils.writeLines",
+      "url": "https://github.com/apache/dubbo/pull/16984/checks",
+      "ref": "apache/dubbo#16984"
+    },
+    {
+      "id": "apache/paimon:pr:12584",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T21:52:00Z",
+      "kind": "pr",
+      "title": "[python] Follow catalog pages in table list-partitions",
+      "url": "https://github.com/apache/paimon/pull/12584",
+      "ref": "apache/paimon#12584"
+    },
+    {
+      "id": "apache/druid:pr:21412",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T21:43:55Z",
+      "kind": "pr",
+      "title": "perf(processing): size the UTF-8 chop buffer for short string values",
+      "url": "https://github.com/apache/druid/pull/21412",
+      "ref": "apache/druid#21412"
+    },
+    {
+      "id": "apache/rocketmq:pr:11836",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2027-01-01T21:38:39Z",
+      "kind": "pr",
+      "title": "[ISSUE #11835] Reject invalid formatted timestamps in resetOffsetByTime",
+      "url": "https://github.com/apache/rocketmq/pull/11836",
+      "ref": "apache/rocketmq#11836"
+    },
+    {
+      "id": "apache/hudi:comment:8291415504",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T21:31:43Z",
+      "kind": "comment",
+      "title": "fix(flink): preserve offsets for Kafka topics containing kafka_cluster",
+      "url": "https://github.com/apache/hudi/pull/21534#issuecomment-8291415504",
+      "ref": "apache/hudi#21534",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/rocketmq:issue:11835",
+      "project": "rocketmq",
+      "repo": "apache/rocketmq",
+      "at": "2027-01-01T21:31:42Z",
+      "kind": "issue",
+      "title": "[Bug] resetOffsetByTime sends a reset for invalid calendar dates and trailing text",
+      "url": "https://github.com/apache/rocketmq/issues/11835",
+      "ref": "apache/rocketmq#11835"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19081",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T21:22:44Z",
+      "kind": "pr",
+      "title": "[Fix-19080][Task-API] Keep distinct timestamp values during a daylight saving overlap",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19081",
+      "ref": "apache/dolphinscheduler#19081"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19080",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T21:15:07Z",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] Timestamp placeholders collapse two distinct hours during the fall DST change",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19080",
+      "ref": "apache/dolphinscheduler#19080"
+    },
+    {
+      "id": "apache/druid:pr:21411",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T21:05:40Z",
+      "kind": "pr",
+      "title": "fix(processing): avoid spurious replacement characters in string first and last",
+      "url": "https://github.com/apache/druid/pull/21411",
+      "ref": "apache/druid#21411"
+    },
+    {
       "id": "apache/paimon:ci_success:12574-2027-01-01T21:04:08.260Z",
       "project": "paimon",
       "repo": "apache/paimon",
@@ -17114,87 +17450,111 @@
     "daily": false,
     "rows": [
       {
-        "id": "openresponses/openresponses#102",
+        "id": "apache/doris#72516",
         "history": false
       },
       {
-        "id": "theagentrouter/agent-router#3357",
+        "id": "apache/kafka#24839",
         "history": false
       },
       {
-        "id": "openenv/openenv#1915",
+        "id": "helm/helm#33175",
         "history": false
       },
       {
-        "id": "openresponses/openresponses#100",
+        "id": "argoproj/argo-workflows#18265",
         "history": false
       },
       {
-        "id": "agentskills/agentskills#735",
+        "id": "etcd-io/etcd#23202",
         "history": false
       },
       {
-        "id": "theagentrouter/agent-router#3348",
+        "id": "prometheus/prometheus#21018",
         "history": false
       },
       {
-        "id": "openresponses/openresponses#99",
+        "id": "cert-manager/cert-manager#9832",
         "history": false
       },
       {
-        "id": "agentskills/agentskills#734",
+        "id": "openresponses/openresponses#103",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#823",
+        "id": "openenv/openenv#1944",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#827",
+        "id": "aaif-goose/vscode-goose#89",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#826",
+        "id": "modelcontextprotocol/registry#2054",
         "history": false
       },
       {
-        "id": "openenv/openenv#1938",
+        "id": "modelcontextprotocol/registry#2055",
         "history": false
       },
       {
-        "id": "openenv/openenv#1935",
+        "id": "aaif-goose/vscode-goose#88",
         "history": false
       },
       {
-        "id": "openenv/openenv#1934",
+        "id": "aaif-goose/vscode-goose#87",
         "history": false
       },
       {
-        "id": "agentsmd/agents.md#276",
+        "id": "opensandbox-group/opensandbox#4104",
         "history": false
       },
       {
-        "id": "agentsmd/agents.md#274",
+        "id": "modelcontextprotocol/registry#2052",
         "history": false
       },
       {
-        "id": "openenv/openenv#1928",
+        "id": "modelcontextprotocol/registry#2051",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#822",
+        "id": "opensandbox-group/opensandbox#4105",
         "history": false
       },
       {
-        "id": "a2aproject/a2a-samples#821",
+        "id": "theagentrouter/agent-router#3350",
         "history": false
       },
       {
-        "id": "oceanbase/pyseekdb#287",
+        "id": "openresponses/openresponses#101",
         "history": false
       },
       {
-        "id": "apache/pulsar#27547",
+        "id": "theagentrouter/agent-router#3349",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a#2706",
+        "history": false
+      },
+      {
+        "id": "openenv/openenv#1926",
+        "history": false
+      },
+      {
+        "id": "openenv/openenv#1923",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a#2702",
+        "history": false
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3926",
+        "history": false
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3927",
         "history": false
       }
     ]
