@@ -366,9 +366,13 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T10:12:57.611Z",
+  "syncedAt": "2027-01-01T10:29:01.855Z",
   "warnings": [
-    "budget"
+    "agentscope:commits",
+    "apache:commits",
+    "budget",
+    "cncf:commits",
+    "independent:commits"
   ],
   "items": [
     {
@@ -381,13 +385,13 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:08:33Z",
-      "updated": "2027-01-01T10:08:34Z",
+      "updated": "2027-01-01T10:09:56Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "9702eccd08dca9fc13d7f84b6a2f8e677b544988",
+        "sha": "fda433cb3d128cc5ccfdef96c472f9d5f380185a",
         "additions": 46,
         "deletions": 2,
         "files": 2,
@@ -395,14 +399,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "action",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
-          "good": 0,
+          "good": 1,
           "blocked": 1,
           "problems": [
-            "DCO"
+            "GitHub Actions"
           ]
         }
       }
@@ -417,13 +421,13 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:08:26Z",
-      "updated": "2027-01-01T10:08:27Z",
+      "updated": "2027-01-01T10:09:56Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "0d754c45cba7e8d6514d44a3216c7831969e34a2",
+        "sha": "a8d13535a7e495324ed707a6998301df1c6a1a3a",
         "additions": 42,
         "deletions": 1,
         "files": 2,
@@ -431,14 +435,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "action",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
-          "good": 0,
+          "good": 1,
           "blocked": 1,
           "problems": [
-            "DCO"
+            "GitHub Actions"
           ]
         }
       }
@@ -453,13 +457,13 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:08:16Z",
-      "updated": "2027-01-01T10:08:17Z",
+      "updated": "2027-01-01T10:09:56Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "0c606ba7cd41fb7e93c81180917b0dc821e0f219",
+        "sha": "045445da4202de9e23f825a5243620ec46860b6d",
         "additions": 38,
         "deletions": 3,
         "files": 2,
@@ -467,14 +471,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "action",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
-          "good": 0,
+          "good": 1,
           "blocked": 1,
           "problems": [
-            "DCO"
+            "GitHub Actions"
           ]
         }
       }
@@ -506,8 +510,8 @@
           "state": "failure",
           "total": 27,
           "bad": 3,
-          "pending": 16,
-          "good": 7,
+          "pending": 6,
+          "good": 17,
           "blocked": 0,
           "problems": [
             "Analyze (java)",
@@ -542,7 +546,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -586,7 +606,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -630,7 +666,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -658,7 +710,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -718,7 +786,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -746,7 +830,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -774,7 +874,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -852,12 +968,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -890,12 +1007,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -928,12 +1046,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -966,8 +1085,8 @@
           "state": "pending",
           "total": 28,
           "bad": 0,
-          "pending": 18,
-          "good": 8,
+          "pending": 6,
+          "good": 20,
           "blocked": 0,
           "problems": []
         }
@@ -1000,8 +1119,8 @@
           "state": "pending",
           "total": 28,
           "bad": 0,
-          "pending": 17,
-          "good": 9,
+          "pending": 5,
+          "good": 22,
           "blocked": 0,
           "problems": []
         }
@@ -1031,13 +1150,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -1065,13 +1189,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -1098,7 +1227,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -1127,13 +1267,22 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 11,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -1177,13 +1326,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -1261,12 +1411,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -1295,7 +1446,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -1376,13 +1538,22 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 11,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -1429,12 +1600,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -1660,13 +1832,22 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 11,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -1712,13 +1893,22 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 11,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -1749,12 +1939,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -1948,7 +2139,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -1974,7 +2176,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -2125,13 +2338,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2204,13 +2422,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2290,13 +2511,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2448,7 +2674,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -2520,13 +2757,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2554,13 +2796,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2588,13 +2835,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -2624,13 +2872,22 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 11,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2657,7 +2914,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -2803,7 +3071,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -2830,13 +3109,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2899,7 +3183,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -2926,13 +3221,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -2960,13 +3260,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -2996,13 +3297,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3030,13 +3334,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3065,7 +3372,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -3093,7 +3416,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -3188,13 +3527,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3222,13 +3564,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 3,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3365,7 +3710,19 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -3393,7 +3750,19 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -3489,13 +3858,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3594,13 +3966,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3803,13 +4178,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 4,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3837,13 +4216,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 4,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -3874,12 +4257,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -3912,12 +4296,13 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 6,
+          "total": 7,
           "bad": 1,
           "pending": 1,
           "good": 4,
-          "blocked": 0,
+          "blocked": 1,
           "problems": [
+            "GitHub Actions",
             "check-issue-triage-complete"
           ]
         }
@@ -4072,7 +4457,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -4331,13 +4732,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 2,
+          "state": "approval",
+          "total": 13,
           "bad": 0,
           "pending": 0,
           "good": 2,
-          "blocked": 0,
-          "problems": []
+          "blocked": 11,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -4985,13 +5397,17 @@
         "review": null,
         "ci": {
           "state": "action",
-          "total": 4,
+          "total": 8,
           "bad": 0,
           "pending": 0,
           "good": 3,
-          "blocked": 1,
+          "blocked": 5,
           "problems": [
-            "Build"
+            "Build",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
           ]
         }
       }
@@ -5090,13 +5506,15 @@
         "conflict": false,
         "review": "changes",
         "ci": {
-          "state": "success",
-          "total": 115,
+          "state": "approval",
+          "total": 116,
           "bad": 0,
           "pending": 0,
           "good": 114,
-          "blocked": 0,
-          "problems": []
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7525,6 +7943,339 @@
     }
   ],
   "events": [
+    {
+      "id": "opensandbox-group/opensandbox:ci_approval:4191-2027-01-01T10:28:46.636Z",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2027-01-01T10:28:46.636Z",
+      "kind": "ci_approval",
+      "title": "perf(sdk-go): avoid rescanning fragmented SSE lines",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4191/checks",
+      "ref": "opensandbox-group/opensandbox#4191"
+    },
+    {
+      "id": "apache/dolphinscheduler:ci_approval:19019-2027-01-01T10:28:33.192Z",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T10:28:33.192Z",
+      "kind": "ci_approval",
+      "title": "[Fix-19016][Common] Preserve milliseconds when converting time zones",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19019/checks",
+      "ref": "apache/dolphinscheduler#19019"
+    },
+    {
+      "id": "envoyproxy/go-control-plane:ci_approval:1639-2027-01-01T10:28:16.962Z",
+      "project": "envoy",
+      "repo": "envoyproxy/go-control-plane",
+      "at": "2027-01-01T10:28:16.962Z",
+      "kind": "ci_approval",
+      "title": "cache: respond to pending initial delta watches on empty snapshots",
+      "url": "https://github.com/envoyproxy/go-control-plane/pull/1639/checks",
+      "ref": "envoyproxy/go-control-plane#1639"
+    },
+    {
+      "id": "envoyproxy/go-control-plane:ci_approval:1640-2027-01-01T10:28:15.200Z",
+      "project": "envoy",
+      "repo": "envoyproxy/go-control-plane",
+      "at": "2027-01-01T10:28:15.200Z",
+      "kind": "ci_approval",
+      "title": "cache: honor explicit wildcard names in REST cluster and listener fetches",
+      "url": "https://github.com/envoyproxy/go-control-plane/pull/1640/checks",
+      "ref": "envoyproxy/go-control-plane#1640"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:9-2027-01-01T10:28:08.975Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T10:28:08.975Z",
+      "kind": "ci_approval",
+      "title": "Stop SRS imports after rollback and report skipped imports",
+      "url": "https://github.com/oceanbase/oceanseek/pull/9/checks",
+      "ref": "oceanbase/oceanseek#9"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:10-2027-01-01T10:28:05.578Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T10:28:05.578Z",
+      "kind": "ci_approval",
+      "title": "Generate the OBCDC compatibility list independently of YAML order",
+      "url": "https://github.com/oceanbase/oceanseek/pull/10/checks",
+      "ref": "oceanbase/oceanseek#10"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:11-2027-01-01T10:27:46.052Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T10:27:46.052Z",
+      "kind": "ci_approval",
+      "title": "Use tenant compatibility for compaction and CS encoding upgrade checks",
+      "url": "https://github.com/oceanbase/oceanseek/pull/11/checks",
+      "ref": "oceanbase/oceanseek#11"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:12-2027-01-01T10:27:44.376Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T10:27:44.376Z",
+      "kind": "ci_approval",
+      "title": "Fail incomplete upgrade steps when the timeout ends between polls",
+      "url": "https://github.com/oceanbase/oceanseek/pull/12/checks",
+      "ref": "oceanbase/oceanseek#12"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:105-2027-01-01T10:27:42.715Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T10:27:42.715Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Publish dated OpenAPI releases without overwriting a concurrent writer",
+      "url": "https://github.com/openresponses/openresponses/pull/105/checks",
+      "ref": "openresponses/openresponses#105"
+    },
+    {
+      "id": "helm/helm:ci_approval:33227-2027-01-01T10:27:40.895Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:27:40.895Z",
+      "kind": "ci_approval",
+      "title": "fix(chart): retain import-values when processing a chart again",
+      "url": "https://github.com/helm/helm/pull/33227/checks",
+      "ref": "helm/helm#33227"
+    },
+    {
+      "id": "apache/dolphinscheduler:ci_approval:19059-2027-01-01T10:27:31.598Z",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T10:27:31.598Z",
+      "kind": "ci_approval",
+      "title": "[Fix-18048][Common] Compute business dates in the workflow time zone",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19059/checks",
+      "ref": "apache/dolphinscheduler#19059"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:106-2027-01-01T10:27:26.653Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T10:27:26.653Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Keep inherited fields in reference tables for composed objects",
+      "url": "https://github.com/openresponses/openresponses/pull/106/checks",
+      "ref": "openresponses/openresponses#106"
+    },
+    {
+      "id": "helm/helm:ci_approval:33229-2027-01-01T10:27:24.830Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:27:24.830Z",
+      "kind": "ci_approval",
+      "title": "fix(storage): distinguish missing and empty labels in memory queries",
+      "url": "https://github.com/helm/helm/pull/33229/checks",
+      "ref": "helm/helm#33229"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:13-2027-01-01T10:27:20.079Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T10:27:20.079Z",
+      "kind": "ci_approval",
+      "title": "Require consecutive samples for relaxed vector index upgrade checks",
+      "url": "https://github.com/oceanbase/oceanseek/pull/13/checks",
+      "ref": "oceanbase/oceanseek#13"
+    },
+    {
+      "id": "helm/helm:ci_approval:33233-2027-01-01T10:27:18.371Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:27:18.371Z",
+      "kind": "ci_approval",
+      "title": "fix(template): return errors when writing rendered manifests",
+      "url": "https://github.com/helm/helm/pull/33233/checks",
+      "ref": "helm/helm#33233"
+    },
+    {
+      "id": "helm/helm:ci_approval:33230-2027-01-01T10:27:11.193Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:27:11.193Z",
+      "kind": "ci_approval",
+      "title": "fix(storage): synchronize memory namespace changes with release queries",
+      "url": "https://github.com/helm/helm/pull/33230/checks",
+      "ref": "helm/helm#33230"
+    },
+    {
+      "id": "helm/helm:ci_approval:33228-2027-01-01T10:27:09.112Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:27:09.112Z",
+      "kind": "ci_approval",
+      "title": "fix(engine): preserve whole milliseconds in fractional duration inputs",
+      "url": "https://github.com/helm/helm/pull/33228/checks",
+      "ref": "helm/helm#33228"
+    },
+    {
+      "id": "apache/dolphinscheduler:ci_approval:19061-2027-01-01T10:26:57.429Z",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T10:26:57.429Z",
+      "kind": "ci_approval",
+      "title": "[Fix-19060][Common] Preserve repeated hours in dependency windows",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19061/checks",
+      "ref": "apache/dolphinscheduler#19061"
+    },
+    {
+      "id": "apache/dolphinscheduler:ci_approval:19063-2027-01-01T10:26:55.552Z",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T10:26:55.552Z",
+      "kind": "ci_approval",
+      "title": "[Fix-19062][Task-API] Use the last day of the month for thisMonthEnd dependencies",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19063/checks",
+      "ref": "apache/dolphinscheduler#19063"
+    },
+    {
+      "id": "apache/dolphinscheduler:ci_approval:19065-2027-01-01T10:26:36.894Z",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T10:26:36.894Z",
+      "kind": "ci_approval",
+      "title": "[Fix-19064][Task-API] Preserve boolean and null elements in SQL LIST parameters",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19065/checks",
+      "ref": "apache/dolphinscheduler#19065"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:107-2027-01-01T10:26:30.946Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T10:26:30.946Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Resolve schema references by local JSON Pointer in the API reference",
+      "url": "https://github.com/openresponses/openresponses/pull/107/checks",
+      "ref": "openresponses/openresponses#107"
+    },
+    {
+      "id": "apache/dolphinscheduler:ci_approval:19067-2027-01-01T10:26:26.386Z",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T10:26:26.386Z",
+      "kind": "ci_approval",
+      "title": "[Fix-19066][Task-API] Keep literal path separators in formatted time placeholders",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19067/checks",
+      "ref": "apache/dolphinscheduler#19067"
+    },
+    {
+      "id": "helm/helm:ci_approval:33234-2027-01-01T10:26:24.492Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:26:24.492Z",
+      "kind": "ci_approval",
+      "title": "fix(downloader): append .prov to the chart path before the query",
+      "url": "https://github.com/helm/helm/pull/33234/checks",
+      "ref": "helm/helm#33234"
+    },
+    {
+      "id": "apache/hudi:ci_approval:21520-2027-01-01T10:26:22.483Z",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T10:26:22.483Z",
+      "kind": "ci_approval",
+      "title": "fix(common): close remaining concatenated iterators after a close failure",
+      "url": "https://github.com/apache/hudi/pull/21520/checks",
+      "ref": "apache/hudi#21520"
+    },
+    {
+      "id": "apache/hudi:ci_approval:21521-2027-01-01T10:26:20.722Z",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T10:26:20.722Z",
+      "kind": "ci_approval",
+      "title": "fix(common): preserve null elements during filtering and sorted deduplication",
+      "url": "https://github.com/apache/hudi/pull/21521/checks",
+      "ref": "apache/hudi#21521"
+    },
+    {
+      "id": "helm/helm:ci_approval:33235-2027-01-01T10:26:18.631Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:26:18.631Z",
+      "kind": "ci_approval",
+      "title": "fix(downloader): split OCI dependency tags after the registry address",
+      "url": "https://github.com/helm/helm/pull/33235/checks",
+      "ref": "helm/helm#33235"
+    },
+    {
+      "id": "helm/helm:ci_approval:33231-2027-01-01T10:25:46.547Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T10:25:46.547Z",
+      "kind": "ci_approval",
+      "title": "fix(strvals): respect escaped key delimiters in --set-literal",
+      "url": "https://github.com/helm/helm/pull/33231/checks",
+      "ref": "helm/helm#33231"
+    },
+    {
+      "id": "agentgateway/agentgateway:ci_approval:5223-2027-01-01T10:25:37.737Z",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:25:37.737Z",
+      "kind": "ci_approval",
+      "title": "Apply provider exclusion checks before fetching Bedrock models",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5223/checks",
+      "ref": "agentgateway/agentgateway#5223"
+    },
+    {
+      "id": "agentgateway/agentgateway:ci_approval:5225-2027-01-01T10:25:35.915Z",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:25:35.915Z",
+      "kind": "ci_approval",
+      "title": "Clear estimated per-minute pricing when token rates are available",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5225/checks",
+      "ref": "agentgateway/agentgateway#5225"
+    },
+    {
+      "id": "agentgateway/agentgateway:ci_approval:5226-2027-01-01T10:25:34.039Z",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:25:34.039Z",
+      "kind": "ci_approval",
+      "title": "Preserve seconds when displaying analytics bucket timestamps",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5226/checks",
+      "ref": "agentgateway/agentgateway#5226"
+    },
+    {
+      "id": "agentgateway/agentgateway:push:045445da4202de9e23f825a5243620ec46860b6d",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:09:56Z",
+      "kind": "push",
+      "title": "Apply provider exclusion checks before fetching Bedrock models",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5223/commits/045445da4202de9e23f825a5243620ec46860b6d",
+      "ref": "agentgateway/agentgateway#5223",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentgateway/agentgateway:push:a8d13535a7e495324ed707a6998301df1c6a1a3a",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:09:56Z",
+      "kind": "push",
+      "title": "Clear estimated per-minute pricing when token rates are available",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5225/commits/a8d13535a7e495324ed707a6998301df1c6a1a3a",
+      "ref": "agentgateway/agentgateway#5225",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentgateway/agentgateway:push:fda433cb3d128cc5ccfdef96c472f9d5f380185a",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:09:56Z",
+      "kind": "push",
+      "title": "Preserve seconds when displaying analytics bucket timestamps",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5226/commits/fda433cb3d128cc5ccfdef96c472f9d5f380185a",
+      "ref": "agentgateway/agentgateway#5226",
+      "actor": "RiemannChow"
+    },
     {
       "id": "agentgateway/agentgateway:pr:5226",
       "project": "gateway",
@@ -13260,5 +14011,306 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
+  "deferred": {
+    "daily": true,
+    "rows": [
+      {
+        "id": "helm/helm#33195",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#8",
+        "history": true
+      },
+      {
+        "id": "apache/rocketmq#11779",
+        "history": true
+      },
+      {
+        "id": "backstage/backstage#37891",
+        "history": true
+      },
+      {
+        "id": "apache/hudi#21462",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21322",
+        "history": true
+      },
+      {
+        "id": "apache/pinot#20703",
+        "history": true
+      },
+      {
+        "id": "apache/dubbo#16881",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33187",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21320",
+        "history": true
+      },
+      {
+        "id": "apache/rocketmq#11778",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2543",
+        "history": true
+      },
+      {
+        "id": "goharbor/harbor#24635",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2542",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#7",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5104",
+        "history": true
+      },
+      {
+        "id": "apache/doris#72605",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21315",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21313",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21314",
+        "history": true
+      },
+      {
+        "id": "apache/doris#72516",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24839",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33175",
+        "history": true
+      },
+      {
+        "id": "argoproj/argo-workflows#18265",
+        "history": true
+      },
+      {
+        "id": "etcd-io/etcd#23202",
+        "history": true
+      },
+      {
+        "id": "prometheus/prometheus#21018",
+        "history": true
+      },
+      {
+        "id": "cert-manager/cert-manager#9832",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4103",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4120",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#103",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1944",
+        "history": true
+      },
+      {
+        "id": "aaif-goose/vscode-goose#89",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#102",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3357",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1915",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2054",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2055",
+        "history": true
+      },
+      {
+        "id": "aaif-goose/vscode-goose#88",
+        "history": true
+      },
+      {
+        "id": "aaif-goose/vscode-goose#87",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4104",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2052",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2051",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4105",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3350",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#101",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3349",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#100",
+        "history": true
+      },
+      {
+        "id": "agentskills/agentskills#735",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3348",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#99",
+        "history": true
+      },
+      {
+        "id": "agentskills/agentskills#734",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#823",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-js#909",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#827",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#826",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1938",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1935",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1934",
+        "history": true
+      },
+      {
+        "id": "agentsmd/agents.md#276",
+        "history": true
+      },
+      {
+        "id": "agentsmd/agents.md#274",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1928",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#822",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#821",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a#2706",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1926",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1923",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a#2702",
+        "history": true
+      },
+      {
+        "id": "oceanbase/pyseekdb#287",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#4078",
+        "history": true
+      },
+      {
+        "id": "apache/pulsar#27324",
+        "history": true
+      },
+      {
+        "id": "apache/pulsar#27547",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3926",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3927",
+        "history": true
+      },
+      {
+        "id": "oceanbase/seekdb#2382",
+        "history": true
+      }
+    ]
+  },
   "refreshed": "2026-12-30T11:25:00.911Z"
 }
