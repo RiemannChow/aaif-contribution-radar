@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2026-12-31T21:28:50.253Z",
+  "syncedAt": "2027-01-01T02:16:09.544Z",
   "warnings": [
     "budget"
   ],
@@ -1651,7 +1651,7 @@
         "deletions": 3,
         "files": 2,
         "commits": 1,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "failure",
@@ -2010,7 +2010,7 @@
         "deletions": 26,
         "files": 8,
         "commits": 3,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "failure",
