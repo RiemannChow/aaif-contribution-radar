@@ -41,6 +41,8 @@ PR 列表默认按 GitHub 的最近更新时间排序，旧 PR 有进展时也�
 
 如果 GitHub Actions 仍在等待维护者批准且尚未创建测试任务，看板会显示「工作流待批准」。即使 DCO 等独立检查已通过，这条 PR 仍在「需跟进」列表里。后台单轮请求额度用完时会保存待查清单，下次先处理新增和有变化的记录，再按顺序补查。
 
+后台通过 GitHub GraphQL 每批核对最多 10 条近期未改动的开放 PR，刷新检查结果和合并冲突。提交、状态或更新时间发生变化时，或查询结果不完整时，改用 REST 逐条核对。两种接口的[请求额度分别计算](https://docs.github.com/en/graphql/overview/rate-limits-and-query-limits-for-the-graphql-api)。浏览器手动刷新继续使用公开 REST 接口。
+
 工作流使用仓库自带的临时 GITHUB_TOKEN。采集任务仅需写入本仓库内容，发布任务使用 Pages 和 OIDC 权限。Pages 来源为 GitHub Actions，仅发布 site 目录。查询按组织和仓库分批执行，CNCF、Apache 各拆为两批。同一批里的记录仍按项目分别统计。单批查询失败会保留原有记录，并在同步详情中提示。作者查询全部失败时保留上一次快照。
 
 ## 本地开发

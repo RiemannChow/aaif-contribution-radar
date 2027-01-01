@@ -1,5 +1,6 @@
 import { readFile, writeFile, rename } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { batchActive } from './active.mjs';
 import {
   config, scopes, classify, itemKey, itemUrl, updatePull, checkState, reviewState,
   fromPublicEvent, fromCommit, interaction, snapshot, publicRepo, event
@@ -80,7 +81,16 @@ export async function search(type, query, get=request, scope=scopes[0].query, st
   return rows;
 }
 
-export async function collect(old, get=request, remaining=()=>budget) {
+function observeCI(row,prior,ci,extra) {
+  row.detail.ci=ci;
+  const prev=prior?.detail?.ci;
+  if (prev && 'blocked' in prev && ci && prev.state!==ci.state) {
+    const at=new Date().toISOString();
+    extra.push(event('ci_'+ci.state,row.repo,at,row.number+'-'+at,row.title,itemUrl(row)+'/checks',row.id));
+  }
+}
+
+export async function collect(old, get=request, remaining=()=>budget, batch=get===request ? batchActive : null) {
   const previous=new Map(old.items.map(r=>[r.id,r]));
   const rows=new Map(structuredClone(previous));
   const extra=[...old.events];
@@ -148,11 +158,22 @@ export async function collect(old, get=request, remaining=()=>budget) {
     candidates.push({row,prior,history,priority,order:pending?.index ?? 0});
   }
   candidates.sort((a,b)=>a.priority-b.priority || a.order-b.order || Date.parse(b.row.updated)-Date.parse(a.row.updated));
+  const unchanged=candidates.filter(({row,history})=>!history && row.own && row.kind==='pr' && row.detail?.sha);
+  const current=await batch?.(unchanged.map(({row})=>row));
+  if (batch===batchActive && unchanged.length)
+    console.log('Batched checks for '+current.size+' of '+unchanged.length+' unchanged PRs');
+  const queue=candidates.filter(({row,prior})=>{
+    const result=current?.get(row.id);
+    if (!result) return true;
+    row.detail.conflict=result.conflict;
+    observeCI(row,prior,result.ci,extra);
+    return false;
+  });
   let deferred;
-  for (const [index,{row,prior,history:changed}] of candidates.entries()) {
+  for (const [index,{row,prior,history:changed}] of queue.entries()) {
     if (remaining()<8) {
       warnings.add('budget');
-      const rest=candidates.slice(index).map(({row,history})=>({id:row.id,history}));
+      const rest=queue.slice(index).map(({row,history})=>({id:row.id,history}));
       deferred={daily:daily && rest.some(r=>r.history),rows:rest};
       break;
     }
@@ -196,16 +217,8 @@ export async function collect(old, get=request, remaining=()=>budget) {
       const head=root+'/commits/'+pr.head.sha;
       const checks=await attempt('checks',()=>pages(head+'/check-runs','check_runs',10,get));
       const suites=await attempt('checks',()=>pages(head+'/check-suites','check_suites',10,get));
-      const status=await attempt('status',()=>get(head+'/status'));
-      if(checks && status && suites) {
-        const ci=checkState(checks,status.statuses || [],suites);
-        row.detail.ci=ci;
-        const prev=prior?.detail?.ci;
-        if(prev && 'blocked' in prev && ci && prev.state!==ci.state) {
-          const at=new Date().toISOString();
-          extra.push(event('ci_'+ci.state,row.repo,at,row.number+'-'+at,row.title,itemUrl(row)+'/checks',row.id));
-        }
-      }
+      const statuses=await attempt('status',()=>pages(head+'/status','statuses',10,get));
+      if(checks && statuses && suites) observeCI(row,prior,checkState(checks,statuses,suites),extra);
     }
   }
   const result=snapshot([...rows.values()],extra,new Date().toISOString(),[...warnings]);

@@ -192,7 +192,7 @@ test('multiple searches never double-count a PR and optional outages preserve hi
     if(path.includes('/reviews'))return [];
     if(path.includes('check-runs'))return {check_runs:[{conclusion:'success'}]};
     if(path.includes('check-suites'))return {check_suites:[]};
-    if(path.endsWith('/status'))return {statuses:[]};
+    if(path.includes('/status?'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
   const data=await collect(initial,mock);
@@ -241,7 +241,7 @@ test('only actual CI state transitions add events, even if the PR update date is
     if(path.endsWith('/pulls/7'))return pull;
     if(path.includes('check-runs'))return {check_runs:[{conclusion:'success'}]};
     if(path.includes('check-suites'))return {check_suites:[]};
-    if(path.endsWith('/status'))return {statuses:[]};
+    if(path.includes('/status?'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
   const result=await collect(data,mock);
@@ -274,7 +274,7 @@ test('draft transitions use the timeline even when the search index is stale',as
     if(path.includes('/reviews'))return [];
     if(path.includes('check-runs'))return {check_runs:[]};
     if(path.includes('check-suites'))return {check_suites:[]};
-    if(path.endsWith('/status'))return {statuses:[]};
+    if(path.includes('/status?'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
   const result=await collect(data,mock);
@@ -335,7 +335,7 @@ test('a run can move from approval to testing without changing the PR timestamp'
       ? [{name:'Test',check_suite:{id:42},status:'in_progress',app:suite.app}]
       : [{name:'DCO',conclusion:'success'}]};
     if(path.includes('/check-suites'))return {check_suites:approved?[]:[suite]};
-    if(path.endsWith('/status'))return {statuses:[]};
+    if(path.includes('/status?'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
   const first=await collect(initial,mock);
@@ -363,7 +363,7 @@ test('a limited daily pass continues with older PRs, and rotates CI-only checks'
     }
     if(path.includes('check-runs'))return {check_runs:[]};
     if(path.includes('check-suites'))return {check_suites:[]};
-    if(path.endsWith('/status'))return {statuses:[]};
+    if(path.includes('/status?'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
   let data=snapshot(items.map(r=>classify(r)),[],t);
