@@ -366,9 +366,143 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T14:19:07.865Z",
-  "warnings": [],
+  "syncedAt": "2027-01-01T15:22:46.070Z",
+  "warnings": [
+    "budget"
+  ],
   "items": [
+    {
+      "id": "apache/druid#21404",
+      "repo": "apache/druid",
+      "number": 21404,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T14:49:55Z",
+      "updated": "2027-01-01T14:49:55Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "3492f65d307cc29cb221adc71ccc5263494b5bdc",
+        "additions": 31,
+        "deletions": 5,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 27,
+          "bad": 0,
+          "pending": 12,
+          "good": 14,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19077",
+      "repo": "apache/dolphinscheduler",
+      "number": 19077,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19076][Task-API] Read mixed setValue markers in log order",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T14:38:30Z",
+      "updated": "2027-01-01T14:39:46Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19076
+      ],
+      "detail": {
+        "sha": "2880e7f0173ce46365f341cab40aedd377dcd9e6",
+        "additions": 19,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 11,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19076",
+      "repo": "apache/dolphinscheduler",
+      "number": 19076,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] Task log parsing skips output parameters when a hash marker precedes a dollar marker",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T14:37:05Z",
+      "updated": "2027-01-01T14:37:35Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/kafka#24969",
+      "repo": "apache/kafka",
+      "number": 24969,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Reject duplicate output fields when Flatten processes a schemaless map",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T14:25:33Z",
+      "updated": "2027-01-01T14:25:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "efa76f714bcbf795bd2b88dd3bbe97b4f4130847",
+        "additions": 44,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/paimon#12575",
       "repo": "apache/paimon",
@@ -395,11 +529,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 6,
+          "state": "success",
+          "total": 45,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 42,
           "blocked": 0,
           "problems": []
         }
@@ -507,11 +641,11 @@
       "kind": "pr",
       "title": "fix(processing): stop dropping elements when the iterator is exhausted",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2027-01-01T13:15:39Z",
-      "updated": "2027-01-01T13:15:39Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-01T14:44:45Z",
+      "closed": "2027-01-01T14:43:58Z",
+      "mergedAt": "2027-01-01T14:43:58Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -521,7 +655,7 @@
         "files": 3,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 31,
@@ -601,13 +735,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "failure",
           "total": 8,
-          "bad": 0,
-          "pending": 2,
+          "bad": 1,
+          "pending": 1,
           "good": 6,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "collect"
+          ]
         }
       }
     },
@@ -760,13 +896,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 26,
-          "bad": 0,
-          "pending": 1,
-          "good": 25,
+          "state": "failure",
+          "total": 30,
+          "bad": 1,
+          "pending": 0,
+          "good": 26,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Samples Test Result on ubuntu-22.04 (JobId: Java: 21)"
+          ]
         }
       }
     },
@@ -796,7 +934,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:53Z",
-      "updated": "2027-01-01T13:09:56Z",
+      "updated": "2027-01-01T15:00:48Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -811,10 +949,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 5,
+          "total": 6,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 0,
+          "good": 3,
           "blocked": 3,
           "problems": [
             "GitHub Actions",
@@ -7022,7 +7160,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -7697,7 +7835,7 @@
         "deletions": 2,
         "files": 3,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "approval",
@@ -8667,6 +8805,117 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/oceanbase:ci_failure:2590-2027-01-01T15:19:40.879Z",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-01T15:19:40.879Z",
+      "kind": "ci_failure",
+      "title": "Require consecutive samples for relaxed HNSW upgrade checks",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2590/checks",
+      "ref": "oceanbase/oceanbase#2590"
+    },
+    {
+      "id": "apache/dubbo:ci_failure:16977-2027-01-01T15:19:36.270Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T15:19:36.270Z",
+      "kind": "ci_failure",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "url": "https://github.com/apache/dubbo/pull/16977/checks",
+      "ref": "apache/dubbo#16977"
+    },
+    {
+      "id": "apache/paimon:ci_success:12575-2027-01-01T15:19:35.202Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T15:19:35.202Z",
+      "kind": "ci_success",
+      "title": "[python] Preserve input values when importing CSV and JSON into Paimon tables",
+      "url": "https://github.com/apache/paimon/pull/12575/checks",
+      "ref": "apache/paimon#12575"
+    },
+    {
+      "id": "apache/hudi:comment:8283782178",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T15:00:48Z",
+      "kind": "comment",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "url": "https://github.com/apache/hudi/pull/21532#issuecomment-8283782178",
+      "ref": "apache/hudi#21532",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/druid:pr:21404",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T14:49:55Z",
+      "kind": "pr",
+      "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails",
+      "url": "https://github.com/apache/druid/pull/21404",
+      "ref": "apache/druid#21404"
+    },
+    {
+      "id": "apache/druid:merged:21402",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T14:43:58Z",
+      "kind": "merged",
+      "title": "fix(processing): stop dropping elements when the iterator is exhausted",
+      "url": "https://github.com/apache/druid/pull/21402",
+      "ref": "apache/druid#21402"
+    },
+    {
+      "id": "apache/druid:commit:2d29b3804d35d9744cf6c0cf26bced43de5f33c7",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T22:43:57.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): stop dropping elements when the iterator is exhausted (#21402)",
+      "url": "https://github.com/apache/druid/commit/2d29b3804d35d9744cf6c0cf26bced43de5f33c7"
+    },
+    {
+      "id": "apache/druid:approved:6584013938",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T14:43:49Z",
+      "kind": "approved",
+      "title": "fix(processing): stop dropping elements when the iterator is exhausted",
+      "url": "https://github.com/apache/druid/pull/21402#pullrequestreview-6584013938",
+      "ref": "apache/druid#21402",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19077",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T14:38:30Z",
+      "kind": "pr",
+      "title": "[Fix-19076][Task-API] Read mixed setValue markers in log order",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19077",
+      "ref": "apache/dolphinscheduler#19077"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19076",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T14:37:05Z",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] Task log parsing skips output parameters when a hash marker precedes a dollar marker",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19076",
+      "ref": "apache/dolphinscheduler#19076"
+    },
+    {
+      "id": "apache/kafka:pr:24969",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-01T14:25:33Z",
+      "kind": "pr",
+      "title": "MINOR: Reject duplicate output fields when Flatten processes a schemaless map",
+      "url": "https://github.com/apache/kafka/pull/24969",
+      "ref": "apache/kafka#24969"
+    },
     {
       "id": "apache/paimon:ci_failure:12574-2027-01-01T14:16:30.130Z",
       "project": "paimon",
@@ -15472,5 +15721,18 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
+  "deferred": {
+    "daily": false,
+    "rows": [
+      {
+        "id": "agentscope-ai/agentscope-java#3926",
+        "history": false
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3927",
+        "history": false
+      }
+    ]
+  },
   "refreshed": "2027-01-01T11:10:20.089Z"
 }
