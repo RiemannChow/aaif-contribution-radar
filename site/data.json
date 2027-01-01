@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T02:16:09.544Z",
+  "syncedAt": "2027-01-01T09:54:32.127Z",
   "warnings": [
     "budget"
   ],
@@ -803,25 +803,25 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T10:54:03Z",
-      "updated": "2026-12-31T13:51:31Z",
+      "updated": "2027-01-01T09:48:34Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "4dae6fa9d144a43b3e446c89b270afa39f0e10e3",
-        "additions": 16,
+        "sha": "0f34282ed375452a2946109e41db2f3e48f5f35d",
+        "additions": 18,
         "deletions": 2,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 32,
+          "state": "pending",
+          "total": 11,
           "bad": 0,
-          "pending": 0,
-          "good": 31,
+          "pending": 10,
+          "good": 0,
           "blocked": 0,
           "problems": []
         }
@@ -837,25 +837,25 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T10:53:52Z",
-      "updated": "2026-12-31T13:54:01Z",
+      "updated": "2027-01-01T09:48:32Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
       "related": [],
       "detail": {
-        "sha": "143eec0eb01f699e8f866abb6c6881a435ee99f7",
-        "additions": 11,
+        "sha": "f8f86bef3e5f3a55643cfc00b2535f3a9ede36e5",
+        "additions": 16,
         "deletions": 1,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 32,
+          "state": "pending",
+          "total": 11,
           "bad": 0,
-          "pending": 0,
-          "good": 31,
+          "pending": 9,
+          "good": 1,
           "blocked": 0,
           "problems": []
         }
@@ -1651,7 +1651,7 @@
         "deletions": 3,
         "files": 2,
         "commits": 1,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "failure",
@@ -2010,7 +2010,7 @@
         "deletions": 26,
         "files": 8,
         "commits": 3,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "failure",
@@ -2130,7 +2130,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T04:38:21Z",
-      "updated": "2026-12-31T04:38:26Z",
+      "updated": "2027-01-01T06:15:21Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -7379,6 +7379,69 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_pending:21382-2027-01-01T09:51:31.323Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T09:51:31.323Z",
+      "kind": "ci_pending",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382/checks",
+      "ref": "apache/druid#21382"
+    },
+    {
+      "id": "apache/druid:ci_pending:21383-2027-01-01T09:51:29.505Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T09:51:29.505Z",
+      "kind": "ci_pending",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383/checks",
+      "ref": "apache/druid#21383"
+    },
+    {
+      "id": "apache/druid:push:0f34282ed375452a2946109e41db2f3e48f5f35d",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T09:48:34Z",
+      "kind": "push",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383/commits/0f34282ed375452a2946109e41db2f3e48f5f35d",
+      "ref": "apache/druid#21383",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:push:f8f86bef3e5f3a55643cfc00b2535f3a9ede36e5",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T09:48:32Z",
+      "kind": "push",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382/commits/f8f86bef3e5f3a55643cfc00b2535f3a9ede36e5",
+      "ref": "apache/druid#21382",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "agentgateway/agentgateway:fork:25661661427",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T09:33:43Z",
+      "kind": "fork",
+      "title": "agentgateway/agentgateway",
+      "url": "https://github.com/agentgateway/agentgateway",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "helm/helm:review:6581505402",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T06:15:21Z",
+      "kind": "review",
+      "title": "fix(strvals): respect escaped key delimiters in --set-literal",
+      "url": "https://github.com/helm/helm/pull/33231#pullrequestreview-6581505402",
+      "ref": "helm/helm#33231",
+      "actor": "Sun-Wukhan"
+    },
     {
       "id": "apache/paimon:commit:ba5545b90f691e35339667a6f1f7a0058644a258",
       "project": "paimon",
