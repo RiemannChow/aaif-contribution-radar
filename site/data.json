@@ -366,15 +366,171 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T10:29:01.855Z",
+  "syncedAt": "2027-01-01T11:10:20.089Z",
   "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "budget",
-    "cncf:commits",
-    "independent:commits"
+    "budget"
   ],
   "items": [
+    {
+      "id": "apache/druid#21401",
+      "repo": "apache/druid",
+      "number": 21401,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): reject misaligned calendar weeks when matching projections",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T11:07:04Z",
+      "updated": "2027-01-01T11:07:04Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "1f145340f28a1430a7ff913303e0eca69e07c1f2",
+        "additions": 49,
+        "deletions": 6,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 12,
+          "bad": 0,
+          "pending": 8,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16977",
+      "repo": "apache/dubbo",
+      "number": 16977,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:57:03Z",
+      "updated": "2027-01-01T10:58:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [
+        16976
+      ],
+      "detail": {
+        "sha": "da004838918ad150f53d37e581ef62baba056a2e",
+        "additions": 29,
+        "deletions": 5,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 24,
+          "bad": 0,
+          "pending": 17,
+          "good": 7,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/dubbo#16976",
+      "repo": "apache/dubbo",
+      "number": 16976,
+      "project": "dubbo",
+      "kind": "issue",
+      "title": "[Bug] DateUtils.parse rejects ISO times with negative offsets or certain fractional precisions",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:55:55Z",
+      "updated": "2027-01-01T10:55:55Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
+    {
+      "id": "apache/hudi#21532",
+      "repo": "apache/hudi",
+      "number": 21532,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:42:53Z",
+      "updated": "2027-01-01T10:53:24Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "604d362ccf32515e9d072ff9d7a82a29fa7fda13",
+        "additions": 18,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 4,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/hudi#21531",
+      "repo": "apache/hudi",
+      "number": 21531,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(common): preserve the zone when formatting Unix timestamps",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:42:48Z",
+      "updated": "2027-01-01T10:53:21Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "a2ceee5bfe77dc2afa488b3c76152923ec0d6797",
+        "additions": 11,
+        "deletions": 4,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 4,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "agentgateway/agentgateway#5226",
       "repo": "agentgateway/agentgateway",
@@ -508,15 +664,16 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 27,
-          "bad": 3,
-          "pending": 6,
-          "good": 17,
+          "total": 31,
+          "bad": 4,
+          "pending": 0,
+          "good": 25,
           "blocked": 0,
           "problems": [
             "Analyze (java)",
             "ci / static-checks-maven / static-checks-maven",
-            "ci / strict-compilation / strict-compilation"
+            "ci / strict-compilation / strict-compilation",
+            "quality-gate"
           ]
         }
       }
@@ -1066,11 +1223,11 @@
       "kind": "pr",
       "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-31T10:54:03Z",
-      "updated": "2027-01-01T09:48:34Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-01T10:46:03Z",
+      "closed": "2027-01-01T10:45:44Z",
+      "mergedAt": "2027-01-01T10:45:44Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1080,7 +1237,7 @@
         "files": 2,
         "commits": 2,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "pending",
           "total": 28,
@@ -1100,11 +1257,11 @@
       "kind": "pr",
       "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2026-12-31T10:53:52Z",
-      "updated": "2027-01-01T09:48:32Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-01T10:46:32Z",
+      "closed": "2027-01-01T10:46:11Z",
+      "mergedAt": "2027-01-01T10:46:11Z",
       "comments": 1,
       "related": [],
       "detail": {
@@ -1114,7 +1271,7 @@
         "files": 2,
         "commits": 2,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "pending",
           "total": 28,
@@ -4550,13 +4707,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -4584,13 +4746,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -4619,7 +4784,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -4832,7 +5013,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -4925,13 +5122,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -4960,7 +5162,23 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -5004,13 +5222,15 @@
         "review": null,
         "ci": {
           "state": "action",
-          "total": 2,
+          "total": 4,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 1,
+          "blocked": 3,
           "problems": [
-            "CI (fork)"
+            "CI (fork)",
+            "GitHub Actions",
+            "GitHub Actions"
           ]
         }
       }
@@ -5111,13 +5331,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 4,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -5344,13 +5568,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -5541,7 +5768,24 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 8,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -5672,7 +5916,24 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 8,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -5768,7 +6029,18 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -5931,13 +6203,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 35,
+          "state": "approval",
+          "total": 36,
           "bad": 0,
           "pending": 0,
           "good": 30,
-          "blocked": 0,
-          "problems": []
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -5967,13 +6241,16 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6085,13 +6362,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6189,13 +6471,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -6227,13 +6510,19 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 6,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 5,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6262,7 +6551,17 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -6289,13 +6588,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -6327,13 +6627,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 7,
+          "state": "approval",
+          "total": 10,
           "bad": 0,
           "pending": 0,
           "good": 4,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6392,7 +6696,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": true,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "success",
@@ -6428,7 +6732,17 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -6454,7 +6768,17 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "approval",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
       }
     },
     {
@@ -6549,13 +6873,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 7,
+          "state": "approval",
+          "total": 10,
           "bad": 0,
           "pending": 0,
           "good": 4,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6583,13 +6911,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -6619,13 +6948,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 7,
+          "state": "approval",
+          "total": 10,
           "bad": 0,
           "pending": 0,
           "good": 4,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6653,13 +6986,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -6723,13 +7057,17 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 7,
+          "state": "approval",
+          "total": 10,
           "bad": 0,
           "pending": 0,
           "good": 4,
-          "blocked": 0,
-          "problems": []
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6757,13 +7095,14 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "authorization",
-          "total": 1,
+          "state": "approval",
+          "total": 2,
           "bad": 0,
           "pending": 0,
           "good": 0,
-          "blocked": 1,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "Vercel"
           ]
         }
@@ -6903,13 +7242,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -6985,13 +7329,24 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 2,
+          "state": "approval",
+          "total": 13,
           "bad": 0,
           "pending": 0,
           "good": 2,
-          "blocked": 0,
-          "problems": []
+          "blocked": 11,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7019,13 +7374,24 @@
         "conflict": true,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 2,
+          "state": "approval",
+          "total": 13,
           "bad": 0,
           "pending": 0,
           "good": 2,
-          "blocked": 0,
-          "problems": []
+          "blocked": 11,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7089,13 +7455,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7125,13 +7496,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7337,13 +7713,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7557,13 +7938,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7609,13 +7995,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7699,13 +8090,18 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 1,
+          "state": "approval",
+          "total": 5,
           "bad": 0,
           "pending": 0,
           "good": 1,
-          "blocked": 0,
-          "problems": []
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7805,13 +8201,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 2,
+          "state": "approval",
+          "total": 3,
           "bad": 0,
           "pending": 0,
           "good": 2,
-          "blocked": 0,
-          "problems": []
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
         }
       }
     },
@@ -7943,6 +8341,396 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/pyseekdb:ci_approval:287-2027-01-01T11:09:15.988Z",
+      "project": "seekdb",
+      "repo": "oceanbase/pyseekdb",
+      "at": "2027-01-01T11:09:15.988Z",
+      "kind": "ci_approval",
+      "title": "feat: make the fulltext index optional and allow adding it later",
+      "url": "https://github.com/oceanbase/pyseekdb/pull/287/checks",
+      "ref": "oceanbase/pyseekdb#287"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1923-2027-01-01T11:09:12.035Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:09:12.035Z",
+      "kind": "ci_approval",
+      "title": "fix(maze_env): apply the revisit penalty on the first return to start",
+      "url": "https://github.com/openenv/OpenEnv/pull/1923/checks",
+      "ref": "openenv/openenv#1923"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1926-2027-01-01T11:09:10.658Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:09:10.658Z",
+      "kind": "ci_approval",
+      "title": "fix(rubrics): reject invalid weights and checkpoint discounts",
+      "url": "https://github.com/openenv/OpenEnv/pull/1926/checks",
+      "ref": "openenv/openenv#1926"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1928-2027-01-01T11:09:04.624Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:09:04.624Z",
+      "kind": "ci_approval",
+      "title": "fix(client): append the WebSocket route before the URL query",
+      "url": "https://github.com/openenv/OpenEnv/pull/1928/checks",
+      "ref": "openenv/openenv#1928"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1934-2027-01-01T11:09:00.098Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:09:00.098Z",
+      "kind": "ci_approval",
+      "title": "fix(harness): require finite positive startup and session timeouts",
+      "url": "https://github.com/openenv/OpenEnv/pull/1934/checks",
+      "ref": "openenv/openenv#1934"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1935-2027-01-01T11:08:58.803Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:08:58.803Z",
+      "kind": "ci_approval",
+      "title": "fix(harness): finish cleanup after a denied process group probe",
+      "url": "https://github.com/openenv/OpenEnv/pull/1935/checks",
+      "ref": "openenv/openenv#1935"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1938-2027-01-01T11:08:57.623Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:08:57.623Z",
+      "kind": "ci_approval",
+      "title": "fix(containers): bound Docker health checks by the remaining wait time",
+      "url": "https://github.com/openenv/OpenEnv/pull/1938/checks",
+      "ref": "openenv/openenv#1938"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:99-2027-01-01T11:08:48.784Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T11:08:48.784Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Reject boolean and numeric changes to dated OpenAPI releases",
+      "url": "https://github.com/openresponses/openresponses/pull/99/checks",
+      "ref": "openresponses/openresponses#99"
+    },
+    {
+      "id": "theagentrouter/agent-router:ci_approval:3348-2027-01-01T11:08:47.243Z",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2027-01-01T11:08:47.243Z",
+      "kind": "ci_approval",
+      "title": "fix(translator): apply Vertex Predict titles after task overrides",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3348/checks",
+      "ref": "theagentrouter/agent-router#3348"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:100-2027-01-01T11:08:43.677Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T11:08:43.677Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Keep documentation links in llms.txt when a page fetch fails",
+      "url": "https://github.com/openresponses/openresponses/pull/100/checks",
+      "ref": "openresponses/openresponses#100"
+    },
+    {
+      "id": "theagentrouter/agent-router:ci_approval:3349-2027-01-01T11:08:42.087Z",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2027-01-01T11:08:42.087Z",
+      "kind": "ci_approval",
+      "title": "fix(translator): match the Bedrock embedding error media type exactly",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3349/checks",
+      "ref": "theagentrouter/agent-router#3349"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:101-2027-01-01T11:08:40.126Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T11:08:40.126Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Reject invalid compliance CLI arguments before running tests",
+      "url": "https://github.com/openresponses/openresponses/pull/101/checks",
+      "ref": "openresponses/openresponses#101"
+    },
+    {
+      "id": "theagentrouter/agent-router:ci_approval:3350-2027-01-01T11:08:38.536Z",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2027-01-01T11:08:38.536Z",
+      "kind": "ci_approval",
+      "title": "test: use loopback URLs for local HTTP fixtures",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3350/checks",
+      "ref": "theagentrouter/agent-router#3350"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:ci_approval:4105-2027-01-01T11:08:36.506Z",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2027-01-01T11:08:36.506Z",
+      "kind": "ci_approval",
+      "title": "fix(cli): read multiline metrics events in sandbox watch",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4105/checks",
+      "ref": "opensandbox-group/opensandbox#4105"
+    },
+    {
+      "id": "opensandbox-group/opensandbox:ci_approval:4104-2027-01-01T11:08:31.577Z",
+      "project": "sandbox",
+      "repo": "opensandbox-group/OpenSandbox",
+      "at": "2027-01-01T11:08:31.577Z",
+      "kind": "ci_approval",
+      "title": "fix(cli): preserve escape sequences in redirected raw text",
+      "url": "https://github.com/opensandbox-group/OpenSandbox/pull/4104/checks",
+      "ref": "opensandbox-group/opensandbox#4104"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1915-2027-01-01T11:08:24.586Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:08:24.586Z",
+      "kind": "ci_approval",
+      "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
+      "url": "https://github.com/openenv/OpenEnv/pull/1915/checks",
+      "ref": "openenv/openenv#1915"
+    },
+    {
+      "id": "theagentrouter/agent-router:ci_approval:3357-2027-01-01T11:08:22.957Z",
+      "project": "router",
+      "repo": "theagentrouter/agent-router",
+      "at": "2027-01-01T11:08:22.957Z",
+      "kind": "ci_approval",
+      "title": "fix(translator): preserve Mistral context truncation in Messages and Responses",
+      "url": "https://github.com/theagentrouter/agent-router/pull/3357/checks",
+      "ref": "theagentrouter/agent-router#3357"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:102-2027-01-01T11:08:20.816Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T11:08:20.816Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Preserve HTTP error bodies when streaming cannot start",
+      "url": "https://github.com/openresponses/openresponses/pull/102/checks",
+      "ref": "openresponses/openresponses#102"
+    },
+    {
+      "id": "openenv/openenv:ci_approval:1944-2027-01-01T11:08:17.265Z",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-01T11:08:17.265Z",
+      "kind": "ci_approval",
+      "title": "fix(envs): use environment build contexts in five Docker workflows",
+      "url": "https://github.com/openenv/OpenEnv/pull/1944/checks",
+      "ref": "openenv/openenv#1944"
+    },
+    {
+      "id": "openresponses/openresponses:ci_approval:103-2027-01-01T11:08:15.433Z",
+      "project": "responses",
+      "repo": "openresponses/openresponses",
+      "at": "2027-01-01T11:08:15.433Z",
+      "kind": "ci_approval",
+      "title": "[openresponses] Report SSE event names that disagree with the payload type",
+      "url": "https://github.com/openresponses/openresponses/pull/103/checks",
+      "ref": "openresponses/openresponses#103"
+    },
+    {
+      "id": "etcd-io/etcd:ci_approval:23202-2027-01-01T11:08:07.785Z",
+      "project": "etcd",
+      "repo": "etcd-io/etcd",
+      "at": "2027-01-01T11:08:07.785Z",
+      "kind": "ci_approval",
+      "title": "etcdctl: reject positional arguments to defrag",
+      "url": "https://github.com/etcd-io/etcd/pull/23202/checks",
+      "ref": "etcd-io/etcd#23202"
+    },
+    {
+      "id": "helm/helm:ci_approval:33175-2027-01-01T11:08:03.455Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T11:08:03.455Z",
+      "kind": "ci_approval",
+      "title": "fix(strvals): pass trailing empty paths to the --set-file reader",
+      "url": "https://github.com/helm/helm/pull/33175/checks",
+      "ref": "helm/helm#33175"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:7-2027-01-01T11:07:54.087Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T11:07:54.087Z",
+      "kind": "ci_approval",
+      "title": "Fix time zone importer exit status on errors and row count mismatches",
+      "url": "https://github.com/oceanbase/oceanseek/pull/7/checks",
+      "ref": "oceanbase/oceanseek#7"
+    },
+    {
+      "id": "goharbor/harbor:ci_approval:24635-2027-01-01T11:07:51.321Z",
+      "project": "harbor",
+      "repo": "goharbor/harbor",
+      "at": "2027-01-01T11:07:51.321Z",
+      "kind": "ci_approval",
+      "title": "fix(retry): stop waiting for backoff when the timeout expires",
+      "url": "https://github.com/goharbor/harbor/pull/24635/checks",
+      "ref": "goharbor/harbor#24635"
+    },
+    {
+      "id": "helm/helm:ci_approval:33187-2027-01-01T11:07:45.986Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T11:07:45.986Z",
+      "kind": "ci_approval",
+      "title": "perf(strvals): avoid copying remaining input for each JSON value",
+      "url": "https://github.com/helm/helm/pull/33187/checks",
+      "ref": "helm/helm#33187"
+    },
+    {
+      "id": "backstage/backstage:ci_approval:37891-2027-01-01T11:07:39.809Z",
+      "project": "backstage",
+      "repo": "backstage/backstage",
+      "at": "2027-01-01T11:07:39.809Z",
+      "kind": "ci_approval",
+      "title": "fix(integration): preserve GitLab subgroups named blob in file URLs",
+      "url": "https://github.com/backstage/backstage/pull/37891/checks",
+      "ref": "backstage/backstage#37891"
+    },
+    {
+      "id": "oceanbase/oceanseek:ci_approval:8-2027-01-01T11:07:36.016Z",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-01T11:07:36.016Z",
+      "kind": "ci_approval",
+      "title": "Stop upgrade health checks from passing on partial polling intervals",
+      "url": "https://github.com/oceanbase/oceanseek/pull/8/checks",
+      "ref": "oceanbase/oceanseek#8"
+    },
+    {
+      "id": "helm/helm:ci_approval:33195-2027-01-01T11:07:34.501Z",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-01T11:07:34.501Z",
+      "kind": "ci_approval",
+      "title": "Avoid building a rune slice for valid --set-literal values",
+      "url": "https://github.com/helm/helm/pull/33195/checks",
+      "ref": "helm/helm#33195"
+    },
+    {
+      "id": "apache/druid:pr:21401",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T11:07:04Z",
+      "kind": "pr",
+      "title": "fix(processing): reject misaligned calendar weeks when matching projections",
+      "url": "https://github.com/apache/druid/pull/21401",
+      "ref": "apache/druid#21401"
+    },
+    {
+      "id": "apache/dubbo:pr:16977",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T10:57:03Z",
+      "kind": "pr",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "url": "https://github.com/apache/dubbo/pull/16977",
+      "ref": "apache/dubbo#16977"
+    },
+    {
+      "id": "apache/dubbo:issue:16976",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T10:55:55Z",
+      "kind": "issue",
+      "title": "[Bug] DateUtils.parse rejects ISO times with negative offsets or certain fractional precisions",
+      "url": "https://github.com/apache/dubbo/issues/16976",
+      "ref": "apache/dubbo#16976"
+    },
+    {
+      "id": "apache/druid:merged:21382",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T10:46:11Z",
+      "kind": "merged",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382",
+      "ref": "apache/druid#21382"
+    },
+    {
+      "id": "apache/druid:commit:75964249567c85210f98774483e76522cee5b530",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T18:46:10.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps (#21382)",
+      "url": "https://github.com/apache/druid/commit/75964249567c85210f98774483e76522cee5b530"
+    },
+    {
+      "id": "apache/druid:commit:479de3a1d1e1fd825804122c812bde066cf8ece1",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T18:45:44.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps (#21383)",
+      "url": "https://github.com/apache/druid/commit/479de3a1d1e1fd825804122c812bde066cf8ece1"
+    },
+    {
+      "id": "apache/druid:merged:21383",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T10:45:44Z",
+      "kind": "merged",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383",
+      "ref": "apache/druid#21383"
+    },
+    {
+      "id": "apache/hudi:pr:21532",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T10:42:53Z",
+      "kind": "pr",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "url": "https://github.com/apache/hudi/pull/21532",
+      "ref": "apache/hudi#21532"
+    },
+    {
+      "id": "apache/hudi:pr:21531",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T10:42:48Z",
+      "kind": "pr",
+      "title": "fix(common): preserve the zone when formatting Unix timestamps",
+      "url": "https://github.com/apache/hudi/pull/21531",
+      "ref": "apache/hudi#21531"
+    },
+    {
+      "id": "apache/druid:approved:6582753527",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T10:39:08Z",
+      "kind": "approved",
+      "title": "fix(processing): floor pre-epoch microsecond and nanosecond timestamps",
+      "url": "https://github.com/apache/druid/pull/21383#pullrequestreview-6582753527",
+      "ref": "apache/druid#21383",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:approved:6582753279",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T10:39:06Z",
+      "kind": "approved",
+      "title": "fix(processing): detect quoted epoch milliseconds in auto timestamps",
+      "url": "https://github.com/apache/druid/pull/21382#pullrequestreview-6582753279",
+      "ref": "apache/druid#21382",
+      "actor": "FrankChen021"
+    },
     {
       "id": "opensandbox-group/opensandbox:ci_approval:4191-2027-01-01T10:28:46.636Z",
       "project": "sandbox",
@@ -12735,7 +13523,7 @@
       "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
       "url": "https://github.com/openenv/OpenEnv/pull/1915#discussion_r5040608328",
       "ref": "openenv/openenv#1915",
-      "actor": "Gavin-Meng"
+      "actor": "0xKattyEye"
     },
     {
       "id": "openenv/openenv:comment:5040608341",
@@ -12746,7 +13534,7 @@
       "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
       "url": "https://github.com/openenv/OpenEnv/pull/1915#discussion_r5040608341",
       "ref": "openenv/openenv#1915",
-      "actor": "Gavin-Meng"
+      "actor": "0xKattyEye"
     },
     {
       "id": "openenv/openenv:review:6489308483",
@@ -12757,7 +13545,7 @@
       "title": "fix(finqa_env): preserve percent signs inside LaTeX text",
       "url": "https://github.com/openenv/OpenEnv/pull/1915#pullrequestreview-6489308483",
       "ref": "openenv/openenv#1915",
-      "actor": "Gavin-Meng"
+      "actor": "0xKattyEye"
     },
     {
       "id": "modelcontextprotocol/registry:pr:2055",
@@ -14012,305 +14800,173 @@
     }
   ],
   "deferred": {
-    "daily": true,
+    "daily": false,
     "rows": [
       {
-        "id": "helm/helm#33195",
-        "history": true
+        "id": "apache/dolphinscheduler#19059",
+        "history": false
       },
       {
-        "id": "oceanbase/oceanseek#8",
-        "history": true
+        "id": "apache/kafka#24932",
+        "history": false
       },
       {
-        "id": "apache/rocketmq#11779",
-        "history": true
+        "id": "apache/kafka#24931",
+        "history": false
       },
       {
-        "id": "backstage/backstage#37891",
-        "history": true
+        "id": "kubernetes/kubernetes#145557",
+        "history": false
       },
       {
-        "id": "apache/hudi#21462",
-        "history": true
+        "id": "apache/kafka#24930",
+        "history": false
       },
       {
-        "id": "apache/druid#21322",
-        "history": true
+        "id": "helm/helm#33227",
+        "history": false
       },
       {
-        "id": "apache/pinot#20703",
-        "history": true
+        "id": "openresponses/openresponses#105",
+        "history": false
       },
       {
-        "id": "apache/dubbo#16881",
-        "history": true
+        "id": "oceanbase/oceanseek#12",
+        "history": false
       },
       {
-        "id": "helm/helm#33187",
-        "history": true
+        "id": "oceanbase/oceanseek#11",
+        "history": false
       },
       {
-        "id": "apache/druid#21320",
-        "history": true
+        "id": "apache/pinot#20742",
+        "history": false
       },
       {
-        "id": "apache/rocketmq#11778",
-        "history": true
+        "id": "apache/pinot#20743",
+        "history": false
       },
       {
-        "id": "oceanbase/oceanbase#2543",
-        "history": true
+        "id": "oceanbase/oceanbase#2582",
+        "history": false
       },
       {
-        "id": "goharbor/harbor#24635",
-        "history": true
+        "id": "oceanbase/oceanbase#2581",
+        "history": false
       },
       {
-        "id": "oceanbase/oceanbase#2542",
-        "history": true
+        "id": "oceanbase/seekdb#2933",
+        "history": false
       },
       {
-        "id": "oceanbase/oceanseek#7",
-        "history": true
+        "id": "oceanbase/seekdb#2932",
+        "history": false
       },
       {
-        "id": "agentscope-ai/agentscope#5104",
-        "history": true
+        "id": "agentscope-ai/agentscope#5336",
+        "history": false
       },
       {
-        "id": "apache/doris#72605",
-        "history": true
+        "id": "agentscope-ai/agentscope#5335",
+        "history": false
       },
       {
-        "id": "apache/druid#21315",
-        "history": true
+        "id": "oceanbase/oceanbase#2574",
+        "history": false
       },
       {
-        "id": "apache/druid#21313",
-        "history": true
+        "id": "oceanbase/oceanseek#10",
+        "history": false
       },
       {
-        "id": "apache/druid#21314",
-        "history": true
+        "id": "oceanbase/oceanbase#2573",
+        "history": false
       },
       {
-        "id": "apache/doris#72516",
-        "history": true
+        "id": "oceanbase/oceanseek#9",
+        "history": false
       },
       {
-        "id": "apache/kafka#24839",
-        "history": true
+        "id": "apache/hadoop#9237",
+        "history": false
       },
       {
-        "id": "helm/helm#33175",
-        "history": true
+        "id": "apache/hadoop#9238",
+        "history": false
       },
       {
-        "id": "argoproj/argo-workflows#18265",
-        "history": true
+        "id": "envoyproxy/go-control-plane#1640",
+        "history": false
       },
       {
-        "id": "etcd-io/etcd#23202",
-        "history": true
+        "id": "envoyproxy/go-control-plane#1639",
+        "history": false
       },
       {
-        "id": "prometheus/prometheus#21018",
-        "history": true
+        "id": "apache/spark#61939",
+        "history": false
       },
       {
-        "id": "cert-manager/cert-manager#9832",
-        "history": true
+        "id": "tikv/tikv#20572",
+        "history": false
       },
       {
-        "id": "opensandbox-group/opensandbox#4103",
-        "history": true
+        "id": "tikv/tikv#20571",
+        "history": false
       },
       {
-        "id": "opensandbox-group/opensandbox#4120",
-        "history": true
+        "id": "apache/spark#61936",
+        "history": false
       },
       {
-        "id": "openresponses/openresponses#103",
-        "history": true
+        "id": "istio/istio#63607",
+        "history": false
       },
       {
-        "id": "openenv/openenv#1944",
-        "history": true
+        "id": "apache/dolphinscheduler#19019",
+        "history": false
       },
       {
-        "id": "aaif-goose/vscode-goose#89",
-        "history": true
+        "id": "istio/istio#63608",
+        "history": false
       },
       {
-        "id": "openresponses/openresponses#102",
-        "history": true
+        "id": "apache/kafka#24840",
+        "history": false
       },
       {
-        "id": "theagentrouter/agent-router#3357",
-        "history": true
+        "id": "apache/kafka#24838",
+        "history": false
       },
       {
-        "id": "openenv/openenv#1915",
-        "history": true
+        "id": "opensandbox-group/opensandbox#4191",
+        "history": false
       },
       {
-        "id": "modelcontextprotocol/registry#2054",
-        "history": true
+        "id": "apache/iceberg#19710",
+        "history": false
       },
       {
-        "id": "modelcontextprotocol/registry#2055",
-        "history": true
+        "id": "apache/iceberg#19711",
+        "history": false
       },
       {
-        "id": "aaif-goose/vscode-goose#88",
-        "history": true
+        "id": "apache/seatunnel#14306",
+        "history": false
       },
       {
-        "id": "aaif-goose/vscode-goose#87",
-        "history": true
+        "id": "apache/dubbo#16887",
+        "history": false
       },
       {
-        "id": "opensandbox-group/opensandbox#4104",
-        "history": true
+        "id": "apache/dubbo#16885",
+        "history": false
       },
       {
-        "id": "modelcontextprotocol/registry#2052",
-        "history": true
-      },
-      {
-        "id": "modelcontextprotocol/registry#2051",
-        "history": true
-      },
-      {
-        "id": "opensandbox-group/opensandbox#4105",
-        "history": true
-      },
-      {
-        "id": "theagentrouter/agent-router#3350",
-        "history": true
-      },
-      {
-        "id": "openresponses/openresponses#101",
-        "history": true
-      },
-      {
-        "id": "theagentrouter/agent-router#3349",
-        "history": true
-      },
-      {
-        "id": "openresponses/openresponses#100",
-        "history": true
-      },
-      {
-        "id": "agentskills/agentskills#735",
-        "history": true
-      },
-      {
-        "id": "theagentrouter/agent-router#3348",
-        "history": true
-      },
-      {
-        "id": "openresponses/openresponses#99",
-        "history": true
-      },
-      {
-        "id": "agentskills/agentskills#734",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a-samples#823",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a-js#909",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a-samples#827",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a-samples#826",
-        "history": true
-      },
-      {
-        "id": "openenv/openenv#1938",
-        "history": true
-      },
-      {
-        "id": "openenv/openenv#1935",
-        "history": true
-      },
-      {
-        "id": "openenv/openenv#1934",
-        "history": true
-      },
-      {
-        "id": "agentsmd/agents.md#276",
-        "history": true
-      },
-      {
-        "id": "agentsmd/agents.md#274",
-        "history": true
-      },
-      {
-        "id": "openenv/openenv#1928",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a-samples#822",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a-samples#821",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a#2706",
-        "history": true
-      },
-      {
-        "id": "openenv/openenv#1926",
-        "history": true
-      },
-      {
-        "id": "openenv/openenv#1923",
-        "history": true
-      },
-      {
-        "id": "a2aproject/a2a#2702",
-        "history": true
-      },
-      {
-        "id": "oceanbase/pyseekdb#287",
-        "history": true
-      },
-      {
-        "id": "agentscope-ai/agentscope-java#4078",
-        "history": true
-      },
-      {
-        "id": "apache/pulsar#27324",
-        "history": true
-      },
-      {
-        "id": "apache/pulsar#27547",
-        "history": true
-      },
-      {
-        "id": "agentscope-ai/agentscope-java#3926",
-        "history": true
-      },
-      {
-        "id": "agentscope-ai/agentscope-java#3927",
-        "history": true
-      },
-      {
-        "id": "oceanbase/seekdb#2382",
-        "history": true
+        "id": "apache/pinot#20708",
+        "history": false
       }
     ]
   },
-  "refreshed": "2026-12-30T11:25:00.911Z"
+  "refreshed": "2027-01-01T11:10:20.089Z"
 }
