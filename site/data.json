@@ -366,11 +366,157 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T09:54:32.127Z",
+  "syncedAt": "2027-01-01T10:12:57.611Z",
   "warnings": [
     "budget"
   ],
   "items": [
+    {
+      "id": "agentgateway/agentgateway#5226",
+      "repo": "agentgateway/agentgateway",
+      "number": 5226,
+      "project": "gateway",
+      "kind": "pr",
+      "title": "Preserve seconds when displaying analytics bucket timestamps",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:08:33Z",
+      "updated": "2027-01-01T10:08:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "9702eccd08dca9fc13d7f84b6a2f8e677b544988",
+        "additions": 46,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "action",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "DCO"
+          ]
+        }
+      }
+    },
+    {
+      "id": "agentgateway/agentgateway#5225",
+      "repo": "agentgateway/agentgateway",
+      "number": 5225,
+      "project": "gateway",
+      "kind": "pr",
+      "title": "Clear estimated per-minute pricing when token rates are available",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:08:26Z",
+      "updated": "2027-01-01T10:08:27Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "0d754c45cba7e8d6514d44a3216c7831969e34a2",
+        "additions": 42,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "action",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "DCO"
+          ]
+        }
+      }
+    },
+    {
+      "id": "agentgateway/agentgateway#5223",
+      "repo": "agentgateway/agentgateway",
+      "number": 5223,
+      "project": "gateway",
+      "kind": "pr",
+      "title": "Apply provider exclusion checks before fetching Bedrock models",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T10:08:16Z",
+      "updated": "2027-01-01T10:08:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "0c606ba7cd41fb7e93c81180917b0dc821e0f219",
+        "additions": 38,
+        "deletions": 3,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "action",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "DCO"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21400",
+      "repo": "apache/druid",
+      "number": 21400,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): keep fixed-length buckets aligned across the Unix epoch",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T09:54:08Z",
+      "updated": "2027-01-01T09:54:08Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4dc1ae04b41a8f75f71ea63db43adaf2c01ebc7b",
+        "additions": 57,
+        "deletions": 15,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "failure",
+          "total": 27,
+          "bad": 3,
+          "pending": 16,
+          "good": 7,
+          "blocked": 0,
+          "problems": [
+            "Analyze (java)",
+            "ci / static-checks-maven / static-checks-maven",
+            "ci / strict-compilation / strict-compilation"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/rocketmq#11825",
       "repo": "apache/rocketmq",
@@ -818,10 +964,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 11,
+          "total": 28,
           "bad": 0,
-          "pending": 10,
-          "good": 0,
+          "pending": 18,
+          "good": 8,
           "blocked": 0,
           "problems": []
         }
@@ -852,10 +998,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 11,
+          "total": 28,
           "bad": 0,
-          "pending": 9,
-          "good": 1,
+          "pending": 17,
+          "good": 9,
           "blocked": 0,
           "problems": []
         }
@@ -3043,10 +3189,10 @@
         "review": null,
         "ci": {
           "state": "success",
-          "total": 2,
+          "total": 3,
           "bad": 0,
           "pending": 0,
-          "good": 2,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -3077,10 +3223,10 @@
         "review": null,
         "ci": {
           "state": "success",
-          "total": 2,
+          "total": 3,
           "bad": 0,
           "pending": 0,
-          "good": 2,
+          "good": 3,
           "blocked": 0,
           "problems": []
         }
@@ -7379,6 +7525,46 @@
     }
   ],
   "events": [
+    {
+      "id": "agentgateway/agentgateway:pr:5226",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:08:33Z",
+      "kind": "pr",
+      "title": "Preserve seconds when displaying analytics bucket timestamps",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5226",
+      "ref": "agentgateway/agentgateway#5226"
+    },
+    {
+      "id": "agentgateway/agentgateway:pr:5225",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:08:26Z",
+      "kind": "pr",
+      "title": "Clear estimated per-minute pricing when token rates are available",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5225",
+      "ref": "agentgateway/agentgateway#5225"
+    },
+    {
+      "id": "agentgateway/agentgateway:pr:5223",
+      "project": "gateway",
+      "repo": "agentgateway/agentgateway",
+      "at": "2027-01-01T10:08:16Z",
+      "kind": "pr",
+      "title": "Apply provider exclusion checks before fetching Bedrock models",
+      "url": "https://github.com/agentgateway/agentgateway/pull/5223",
+      "ref": "agentgateway/agentgateway#5223"
+    },
+    {
+      "id": "apache/druid:pr:21400",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T09:54:08Z",
+      "kind": "pr",
+      "title": "fix(processing): keep fixed-length buckets aligned across the Unix epoch",
+      "url": "https://github.com/apache/druid/pull/21400",
+      "ref": "apache/druid#21400"
+    },
     {
       "id": "apache/druid:ci_pending:21382-2027-01-01T09:51:31.323Z",
       "project": "druid",
