@@ -366,9 +366,137 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T12:30:30.328Z",
+  "syncedAt": "2027-01-01T13:14:53.255Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/pinot#20759",
+      "repo": "apache/pinot",
+      "number": 20759,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[bugfix] Keep widthBucket results in range for finite bounds",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T12:47:42Z",
+      "updated": "2027-01-01T12:47:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20758
+      ],
+      "detail": {
+        "sha": "0aa995a292f7cb1b6db7f76de0cc2fcab875dac5",
+        "additions": 29,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2590",
+      "repo": "oceanbase/oceanbase",
+      "number": 2590,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Require consecutive samples for relaxed HNSW upgrade checks",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T12:47:11Z",
+      "updated": "2027-01-01T12:47:11Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "73f9cad3e8d0789e260bf69e1b48709f7ef2d8de",
+        "additions": 78,
+        "deletions": 24,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2589",
+      "repo": "oceanbase/oceanbase",
+      "number": 2589,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Stop post-upgrade checks when a partial polling interval expires",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T12:47:05Z",
+      "updated": "2027-01-01T12:47:05Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "ce399b82168ae54e49a7e11ea2d67c92d9b2c2be",
+        "additions": 161,
+        "deletions": 84,
+        "files": 6,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20758",
+      "repo": "apache/pinot",
+      "number": 20758,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "widthBucket sends in-range values to the overflow bucket or the first bucket",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T12:30:35Z",
+      "updated": "2027-01-01T12:30:35Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/paimon#12574",
       "repo": "apache/paimon",
@@ -398,8 +526,8 @@
           "state": "pending",
           "total": 22,
           "bad": 0,
-          "pending": 16,
-          "good": 4,
+          "pending": 3,
+          "good": 17,
           "blocked": 0,
           "problems": []
         }
@@ -449,7 +577,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:57:03Z",
-      "updated": "2027-01-01T11:56:31Z",
+      "updated": "2027-01-01T12:56:07Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -457,19 +585,19 @@
         16976
       ],
       "detail": {
-        "sha": "da004838918ad150f53d37e581ef62baba056a2e",
-        "additions": 29,
+        "sha": "018adf7163877329ff01caed5aedfcb1f53428d3",
+        "additions": 31,
         "deletions": 5,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 32,
+          "state": "pending",
+          "total": 24,
           "bad": 0,
-          "pending": 0,
-          "good": 32,
+          "pending": 12,
+          "good": 12,
           "blocked": 0,
           "problems": []
         }
@@ -501,27 +629,29 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:53Z",
-      "updated": "2027-01-01T12:23:39Z",
+      "updated": "2027-01-01T13:09:56Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
       "related": [],
       "detail": {
-        "sha": "604d362ccf32515e9d072ff9d7a82a29fa7fda13",
+        "sha": "f2d61e5f8be7142b078016856bdcaaeab41db5c5",
         "additions": 18,
         "deletions": 0,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
           "state": "approval",
           "total": 5,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
-          "blocked": 2,
+          "pending": 1,
+          "good": 0,
+          "blocked": 4,
           "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
             "GitHub Actions",
             "GitHub Actions"
           ]
@@ -538,10 +668,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:48Z",
-      "updated": "2027-01-01T12:02:35Z",
+      "updated": "2027-01-01T12:44:45Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "a2ceee5bfe77dc2afa488b3c76152923ec0d6797",
@@ -555,8 +685,8 @@
           "state": "approval",
           "total": 5,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -697,11 +827,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 29,
+          "state": "cancelled",
+          "total": 33,
           "bad": 0,
-          "pending": 15,
-          "good": 12,
+          "pending": 0,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -8370,6 +8500,110 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_cancelled:21400-2027-01-01T13:12:01.707Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T13:12:01.707Z",
+      "kind": "ci_cancelled",
+      "title": "fix(processing): keep fixed-length buckets aligned across the Unix epoch",
+      "url": "https://github.com/apache/druid/pull/21400/checks",
+      "ref": "apache/druid#21400"
+    },
+    {
+      "id": "apache/dubbo:ci_pending:16977-2027-01-01T13:11:52.736Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T13:11:52.736Z",
+      "kind": "ci_pending",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "url": "https://github.com/apache/dubbo/pull/16977/checks",
+      "ref": "apache/dubbo#16977"
+    },
+    {
+      "id": "apache/hudi:comment:8281714526",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T13:09:56Z",
+      "kind": "comment",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "url": "https://github.com/apache/hudi/pull/21532#issuecomment-8281714526",
+      "ref": "apache/hudi#21532",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:push:f2d61e5f8be7142b078016856bdcaaeab41db5c5",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T13:09:56Z",
+      "kind": "push",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "url": "https://github.com/apache/hudi/pull/21532/commits/f2d61e5f8be7142b078016856bdcaaeab41db5c5",
+      "ref": "apache/hudi#21532",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:push:018adf7163877329ff01caed5aedfcb1f53428d3",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T12:56:07Z",
+      "kind": "push",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "url": "https://github.com/apache/dubbo/pull/16977/commits/018adf7163877329ff01caed5aedfcb1f53428d3",
+      "ref": "apache/dubbo#16977",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pinot:pr:20759",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T12:47:42Z",
+      "kind": "pr",
+      "title": "[bugfix] Keep widthBucket results in range for finite bounds",
+      "url": "https://github.com/apache/pinot/pull/20759",
+      "ref": "apache/pinot#20759"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2590",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-01T12:47:11Z",
+      "kind": "pr",
+      "title": "Require consecutive samples for relaxed HNSW upgrade checks",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2590",
+      "ref": "oceanbase/oceanbase#2590"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2589",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-01T12:47:05Z",
+      "kind": "pr",
+      "title": "Stop post-upgrade checks when a partial polling interval expires",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2589",
+      "ref": "oceanbase/oceanbase#2589"
+    },
+    {
+      "id": "apache/hudi:comment:8281277924",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T12:44:45Z",
+      "kind": "comment",
+      "title": "fix(common): preserve the zone when formatting Unix timestamps",
+      "url": "https://github.com/apache/hudi/pull/21531#issuecomment-8281277924",
+      "ref": "apache/hudi#21531",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/pinot:issue:20758",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T12:30:35Z",
+      "kind": "issue",
+      "title": "widthBucket sends in-range values to the overflow bucket or the first bucket",
+      "url": "https://github.com/apache/pinot/issues/20758",
+      "ref": "apache/pinot#20758"
+    },
     {
       "id": "apache/dubbo:ci_success:16977-2027-01-01T12:27:26.319Z",
       "project": "dubbo",
