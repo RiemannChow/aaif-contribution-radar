@@ -366,15 +366,278 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T17:22:36.965Z",
+  "syncedAt": "2027-01-01T19:06:44.717Z",
   "warnings": [
-    "agentscope:commits",
-    "apache:commits",
-    "budget",
-    "cncf:commits",
-    "independent:commits"
+    "budget"
   ],
   "items": [
+    {
+      "id": "apache/hudi#21535",
+      "repo": "apache/hudi",
+      "number": 21535,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(io): read the full ByteBuffer view in getDataInputStream",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T18:57:42Z",
+      "updated": "2027-01-01T18:57:42Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "4b2da9f5151f904ad0402ed772866cdbe6528fd6",
+        "additions": 29,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 3,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/druid#21409",
+      "repo": "apache/druid",
+      "number": 21409,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): wake waiting producers before a queue drain blocks for more data",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T18:46:46Z",
+      "updated": "2027-01-01T18:46:46Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "1b8541d7b754b44b95bd9ad74b2e3b6d31fa4ec3",
+        "additions": 50,
+        "deletions": 16,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 27,
+          "bad": 0,
+          "pending": 18,
+          "good": 8,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/kafka#24972",
+      "repo": "apache/kafka",
+      "number": 24972,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Mask JDBC temporal values in Connect without sharing mutable dates",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T18:39:23Z",
+      "updated": "2027-01-01T18:41:47Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "7449a45bbc74e49100282af891b0793f21d49b62",
+        "additions": 32,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19079",
+      "repo": "apache/dolphinscheduler",
+      "number": 19079,
+      "project": "dolphinscheduler",
+      "kind": "pr",
+      "title": "[Fix-19078][Task-API] Use the request timezone for year_week placeholders",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T18:18:58Z",
+      "updated": "2027-01-01T18:27:47Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        19078
+      ],
+      "detail": {
+        "sha": "8cb4590f42912f4d4c44212019d107e05e5ab2ba",
+        "additions": 21,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 11,
+          "bad": 0,
+          "pending": 0,
+          "good": 3,
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/dolphinscheduler#19078",
+      "repo": "apache/dolphinscheduler",
+      "number": 19078,
+      "project": "dolphinscheduler",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] year_week uses the server timezone instead of the request timezone",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T18:13:18Z",
+      "updated": "2027-01-01T18:13:46Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": []
+    },
+    {
+      "id": "apache/hudi#21534",
+      "repo": "apache/hudi",
+      "number": 21534,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(flink): preserve offsets for Kafka topics containing kafka_cluster",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T18:01:20Z",
+      "updated": "2027-01-01T18:12:33Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "e8045f5f8a9361d5ff5f0351cc223f7eb28439bd",
+        "additions": 30,
+        "deletions": 50,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 4,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20765",
+      "repo": "apache/pinot",
+      "number": 20765,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "[Controller UI] Stop treating Minion task state errors as task IDs",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T17:24:59Z",
+      "updated": "2027-01-01T17:24:59Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20764
+      ],
+      "detail": {
+        "sha": "0feced5c874855123cd36bd748276403b10e6051",
+        "additions": 51,
+        "deletions": 50,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20764",
+      "repo": "apache/pinot",
+      "number": 20764,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "Controller UI turns Minion task state errors into task rows and debug requests",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T17:23:29Z",
+      "updated": "2027-01-01T17:23:29Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/rocketmq#11831",
       "repo": "apache/rocketmq",
@@ -445,27 +708,30 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T16:43:41Z",
-      "updated": "2027-01-01T16:43:41Z",
+      "updated": "2027-01-01T17:35:41Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "2ea37e9eb48a543091758215289ca5593bce7ca4",
-        "additions": 45,
-        "deletions": 26,
-        "files": 2,
-        "commits": 1,
+        "sha": "ea4013f67f7ff3d8429367af971feb2d056241a0",
+        "additions": 46,
+        "deletions": 30,
+        "files": 3,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
-          "bad": 0,
-          "pending": 8,
-          "good": 19,
+          "state": "failure",
+          "total": 32,
+          "bad": 2,
+          "pending": 0,
+          "good": 28,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "ci / unit-tests-jdk25-[C*] / unit-tests-jdk25-[C*]",
+            "quality-gate"
+          ]
         }
       }
     },
@@ -518,7 +784,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T16:07:35Z",
-      "updated": "2027-01-01T17:11:40Z",
+      "updated": "2027-01-01T18:17:42Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -535,8 +801,8 @@
           "state": "approval",
           "total": 5,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -1206,7 +1472,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:48Z",
-      "updated": "2027-01-01T12:44:45Z",
+      "updated": "2027-01-01T18:32:13Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -2203,38 +2469,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T09:25:43Z",
-      "updated": "2026-12-31T09:25:43Z",
+      "updated": "2027-01-01T17:52:22Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "d47e9d443d80726fbb79a8ea4a852e3d9ed0422b",
+        "sha": "5c9a8855af8abcf6513f3c2701f2b756d81a0d06",
         "additions": 20,
         "deletions": 1,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
+          "state": "success",
           "total": 45,
-          "bad": 15,
+          "bad": 0,
           "pending": 0,
-          "good": 26,
+          "good": 42,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 2",
-            "Python / Native / Python 3.11 / shard 3",
-            "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3",
-            "Python / Native / Python 3.12 / shard 4"
-          ]
+          "problems": []
         }
       }
     },
@@ -2580,38 +2835,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:12:02Z",
-      "updated": "2026-12-31T08:12:02Z",
+      "updated": "2027-01-01T17:56:11Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "5480710a9674b12416b70a930cba3bb97b808916",
+        "sha": "4297175906d5a21ef48609e8021b8fa6c7a58202",
         "additions": 35,
         "deletions": 6,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
+          "state": "success",
           "total": 45,
-          "bad": 18,
+          "bad": 0,
           "pending": 0,
-          "good": 23,
+          "good": 42,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Python / Native / Python 3.10 / shard 1",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 2",
-            "Python / Native / Python 3.11 / shard 3",
-            "Python / Native / Python 3.12 / shard 1",
-            "Python / Native / Python 3.12 / shard 2"
-          ]
+          "problems": []
         }
       }
     },
@@ -2625,38 +2869,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T08:08:47Z",
-      "updated": "2026-12-31T08:08:47Z",
+      "updated": "2027-01-01T17:52:22Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "c930ef8ba8c54fceec37dbbcd5ca72713b578c8b",
+        "sha": "d1cb13052751a0d47dd5378b139109ac2e2f762c",
         "additions": 32,
         "deletions": 3,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
+          "state": "success",
           "total": 45,
-          "bad": 17,
+          "bad": 0,
           "pending": 0,
-          "good": 24,
+          "good": 42,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Python / Native / Python 3.10 / shard 1",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 3",
-            "Python / Native / Python 3.12 / shard 1",
-            "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3"
-          ]
+          "problems": []
         }
       }
     },
@@ -2831,38 +3064,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T07:25:06Z",
-      "updated": "2027-01-01T11:49:46Z",
+      "updated": "2027-01-01T17:43:42Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "785a126b270051225eb6c76fb2428891f717e046",
+        "sha": "8c3f805c454c0d9c1d9c88e5c4b4d2a906faa200",
         "additions": 20,
         "deletions": 3,
         "files": 2,
-        "commits": 2,
+        "commits": 3,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
+          "state": "success",
           "total": 45,
-          "bad": 21,
+          "bad": 0,
           "pending": 0,
-          "good": 20,
+          "good": 42,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
-            "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
-            "Python / Legacy Python / Python 3.6.15",
-            "Python / Native / Python 3.10 / shard 1",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 2"
-          ]
+          "problems": []
         }
       }
     },
@@ -3217,38 +3439,27 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T05:35:42Z",
-      "updated": "2027-01-01T11:49:48Z",
+      "updated": "2027-01-01T17:43:42Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
       "related": [],
       "detail": {
-        "sha": "4ba27076f3612e6527deeeb04e99c341571581ee",
+        "sha": "94e9a7de0708e0a3e4a84e4092f0a6f094e53f1b",
         "additions": 83,
         "deletions": 27,
         "files": 9,
-        "commits": 4,
+        "commits": 5,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
+          "state": "success",
           "total": 45,
-          "bad": 21,
+          "bad": 0,
           "pending": 0,
-          "good": 20,
+          "good": 42,
           "blocked": 0,
-          "problems": [
-            "CI result",
-            "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
-            "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
-            "Python / Legacy Python / Python 3.6.15",
-            "Python / Native / Python 3.10 / shard 1",
-            "Python / Native / Python 3.10 / shard 2",
-            "Python / Native / Python 3.10 / shard 3",
-            "Python / Native / Python 3.10 / shard 4",
-            "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 2"
-          ]
+          "problems": []
         }
       }
     },
@@ -7394,7 +7605,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -9039,6 +9250,223 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_failure:21408-2027-01-01T19:03:56.891Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T19:03:56.891Z",
+      "kind": "ci_failure",
+      "title": "fix(processing): keep sequence limits local to the limited input",
+      "url": "https://github.com/apache/druid/pull/21408/checks",
+      "ref": "apache/druid#21408"
+    },
+    {
+      "id": "apache/paimon:ci_success:12522-2027-01-01T19:03:55.098Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T19:03:55.098Z",
+      "kind": "ci_success",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/checks",
+      "ref": "apache/paimon#12522"
+    },
+    {
+      "id": "apache/paimon:ci_success:12529-2027-01-01T19:03:53.009Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T19:03:53.009Z",
+      "kind": "ci_success",
+      "title": "[python] Keep whole milliseconds in commit timeout and retry settings",
+      "url": "https://github.com/apache/paimon/pull/12529/checks",
+      "ref": "apache/paimon#12529"
+    },
+    {
+      "id": "apache/paimon:ci_success:12532-2027-01-01T19:03:51.329Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T19:03:51.329Z",
+      "kind": "ci_success",
+      "title": "[python] Serialize dates, times, decimals and binary values in SQL CLI JSON",
+      "url": "https://github.com/apache/paimon/pull/12532/checks",
+      "ref": "apache/paimon#12532"
+    },
+    {
+      "id": "apache/paimon:ci_success:12540-2027-01-01T19:03:49.761Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T19:03:49.761Z",
+      "kind": "ci_success",
+      "title": "[python] Keep exact decimal bounds when pruning Mosaic row groups",
+      "url": "https://github.com/apache/paimon/pull/12540/checks",
+      "ref": "apache/paimon#12540"
+    },
+    {
+      "id": "apache/paimon:ci_success:12533-2027-01-01T19:03:48.128Z",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T19:03:48.128Z",
+      "kind": "ci_success",
+      "title": "[python] Preserve nullable BIGINTs in full-text search JSON",
+      "url": "https://github.com/apache/paimon/pull/12533/checks",
+      "ref": "apache/paimon#12533"
+    },
+    {
+      "id": "apache/hudi:pr:21535",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T18:57:42Z",
+      "kind": "pr",
+      "title": "fix(io): read the full ByteBuffer view in getDataInputStream",
+      "url": "https://github.com/apache/hudi/pull/21535",
+      "ref": "apache/hudi#21535"
+    },
+    {
+      "id": "apache/druid:pr:21409",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T18:46:46Z",
+      "kind": "pr",
+      "title": "fix(processing): wake waiting producers before a queue drain blocks for more data",
+      "url": "https://github.com/apache/druid/pull/21409",
+      "ref": "apache/druid#21409"
+    },
+    {
+      "id": "apache/kafka:pr:24972",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-01T18:39:23Z",
+      "kind": "pr",
+      "title": "MINOR: Mask JDBC temporal values in Connect without sharing mutable dates",
+      "url": "https://github.com/apache/kafka/pull/24972",
+      "ref": "apache/kafka#24972"
+    },
+    {
+      "id": "apache/dolphinscheduler:pr:19079",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T18:18:58Z",
+      "kind": "pr",
+      "title": "[Fix-19078][Task-API] Use the request timezone for year_week placeholders",
+      "url": "https://github.com/apache/dolphinscheduler/pull/19079",
+      "ref": "apache/dolphinscheduler#19079"
+    },
+    {
+      "id": "apache/hudi:comment:8287716231",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T18:17:42Z",
+      "kind": "comment",
+      "title": "fix(io): validate seeks before moving the byte buffer cursor",
+      "url": "https://github.com/apache/hudi/pull/21533#issuecomment-8287716231",
+      "ref": "apache/hudi#21533",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/dolphinscheduler:issue:19078",
+      "project": "dolphinscheduler",
+      "repo": "apache/dolphinscheduler",
+      "at": "2027-01-01T18:13:18Z",
+      "kind": "issue",
+      "title": "[Bug] [Task-API] year_week uses the server timezone instead of the request timezone",
+      "url": "https://github.com/apache/dolphinscheduler/issues/19078",
+      "ref": "apache/dolphinscheduler#19078"
+    },
+    {
+      "id": "apache/hudi:pr:21534",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T18:01:20Z",
+      "kind": "pr",
+      "title": "fix(flink): preserve offsets for Kafka topics containing kafka_cluster",
+      "url": "https://github.com/apache/hudi/pull/21534",
+      "ref": "apache/hudi#21534"
+    },
+    {
+      "id": "apache/paimon:push:4297175906d5a21ef48609e8021b8fa6c7a58202",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T17:56:11Z",
+      "kind": "push",
+      "title": "[python] Preserve nullable BIGINTs in full-text search JSON",
+      "url": "https://github.com/apache/paimon/pull/12533/commits/4297175906d5a21ef48609e8021b8fa6c7a58202",
+      "ref": "apache/paimon#12533",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:5c9a8855af8abcf6513f3c2701f2b756d81a0d06",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T17:52:22Z",
+      "kind": "push",
+      "title": "[python] Keep exact decimal bounds when pruning Mosaic row groups",
+      "url": "https://github.com/apache/paimon/pull/12540/commits/5c9a8855af8abcf6513f3c2701f2b756d81a0d06",
+      "ref": "apache/paimon#12540",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:d1cb13052751a0d47dd5378b139109ac2e2f762c",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T17:52:22Z",
+      "kind": "push",
+      "title": "[python] Serialize dates, times, decimals and binary values in SQL CLI JSON",
+      "url": "https://github.com/apache/paimon/pull/12532/commits/d1cb13052751a0d47dd5378b139109ac2e2f762c",
+      "ref": "apache/paimon#12532",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:8c3f805c454c0d9c1d9c88e5c4b4d2a906faa200",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T17:43:42Z",
+      "kind": "push",
+      "title": "[python] Keep whole milliseconds in commit timeout and retry settings",
+      "url": "https://github.com/apache/paimon/pull/12529/commits/8c3f805c454c0d9c1d9c88e5c4b4d2a906faa200",
+      "ref": "apache/paimon#12529",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:94e9a7de0708e0a3e4a84e4092f0a6f094e53f1b",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T17:43:42Z",
+      "kind": "push",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/commits/94e9a7de0708e0a3e4a84e4092f0a6f094e53f1b",
+      "ref": "apache/paimon#12522",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:push:ea4013f67f7ff3d8429367af971feb2d056241a0",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T17:35:41Z",
+      "kind": "push",
+      "title": "fix(processing): keep sequence limits local to the limited input",
+      "url": "https://github.com/apache/druid/pull/21408/commits/ea4013f67f7ff3d8429367af971feb2d056241a0",
+      "ref": "apache/druid#21408",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/pinot:pr:20765",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T17:24:59Z",
+      "kind": "pr",
+      "title": "[Controller UI] Stop treating Minion task state errors as task IDs",
+      "url": "https://github.com/apache/pinot/pull/20765",
+      "ref": "apache/pinot#20765"
+    },
+    {
+      "id": "apache/pinot:issue:20764",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-01T17:23:29Z",
+      "kind": "issue",
+      "title": "Controller UI turns Minion task state errors into task rows and debug requests",
+      "url": "https://github.com/apache/pinot/issues/20764",
+      "ref": "apache/pinot#20764"
+    },
     {
       "id": "oceanbase/oceanbase:ci_cancelled:2589-2027-01-01T17:19:42.502Z",
       "project": "oceanbase",
@@ -16082,27 +16510,75 @@
     "daily": false,
     "rows": [
       {
-        "id": "a2aproject/a2a#2706",
+        "id": "openresponses/openresponses#100",
         "history": false
       },
       {
-        "id": "openenv/openenv#1926",
+        "id": "agentskills/agentskills#735",
         "history": false
       },
       {
-        "id": "openenv/openenv#1923",
+        "id": "theagentrouter/agent-router#3348",
         "history": false
       },
       {
-        "id": "a2aproject/a2a#2702",
+        "id": "openresponses/openresponses#99",
         "history": false
       },
       {
-        "id": "agentscope-ai/agentscope-java#3926",
+        "id": "agentskills/agentskills#734",
         "history": false
       },
       {
-        "id": "agentscope-ai/agentscope-java#3927",
+        "id": "a2aproject/a2a-samples#823",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a-samples#827",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a-samples#826",
+        "history": false
+      },
+      {
+        "id": "openenv/openenv#1938",
+        "history": false
+      },
+      {
+        "id": "openenv/openenv#1935",
+        "history": false
+      },
+      {
+        "id": "openenv/openenv#1934",
+        "history": false
+      },
+      {
+        "id": "agentsmd/agents.md#276",
+        "history": false
+      },
+      {
+        "id": "agentsmd/agents.md#274",
+        "history": false
+      },
+      {
+        "id": "openenv/openenv#1928",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a-samples#822",
+        "history": false
+      },
+      {
+        "id": "a2aproject/a2a-samples#821",
+        "history": false
+      },
+      {
+        "id": "oceanbase/pyseekdb#287",
+        "history": false
+      },
+      {
+        "id": "apache/pulsar#27547",
         "history": false
       }
     ]
