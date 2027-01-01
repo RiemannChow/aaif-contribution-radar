@@ -1,4 +1,4 @@
-import { mergeSnapshot, refreshPublic, recentlyUpdated, pullChanges } from './live.js?v=progress-1';
+import { mergeSnapshot, refreshPublic, recentlyUpdated, pullChanges } from './live.js?v=approval-1';
 import { icon, logo, radar, escape as esc } from './graphics.js?v=groups-3';
 import { displayTitle } from './titles.js?v=groups-2';
 import { groupOf, projectCounts, projectSections, selection, totalPRs } from './projects.js?v=groups-2';
@@ -41,6 +41,7 @@ const ciText = {
   skipped: '检查跳过',
   cancelled: '检查取消',
   authorization: '部署待授权',
+  approval: '工作流待批准',
   action: '检查待处理'
 };
 for (const [state, label] of Object.entries(ciText)) actions['ci_' + state] = label;
@@ -282,7 +283,7 @@ function needsAttention(i) {
     ['draft', 'open'].includes(i.state) &&
     (d?.conflict ||
       d?.review === 'changes' ||
-      ['failure', 'authorization', 'action'].includes(d?.ci?.state))
+      ['failure', 'authorization', 'action', 'approval'].includes(d?.ci?.state))
   );
 }
 
@@ -306,7 +307,7 @@ function rowHTML(i) {
   const tag = d?.conflict ? '存在冲突' : d?.review === 'changes' ? '要求修改' : ciText[ci];
   const attention = needsAttention(i);
   const symbol =
-    ['authorization', 'action'].includes(ci) && !d?.conflict && d.review !== 'changes' ? 'clock' : 'closed';
+    ['authorization', 'action', 'approval'].includes(ci) && !d?.conflict && d.review !== 'changes' ? 'clock' : 'closed';
   const state = attention ? chip(symbol, tag) : badge(i);
   const check =
     !attention && tag

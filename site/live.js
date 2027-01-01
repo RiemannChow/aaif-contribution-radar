@@ -1,4 +1,4 @@
-import { createRadar } from './records.js?v=live-1';
+import { createRadar } from './records.js?v=approval-1';
 
 const day = 86400000;
 const github = 'https://api.github.com';
@@ -145,20 +145,22 @@ export async function refreshPublic(base, { fetcher = fetch, focus, onItems } = 
         events.push(...reviews.map((r) => radar.interaction(row, r, 'review')));
       }),
       optional('checks', async () => {
-        const [checks, status] = await Promise.all([
-          get(head + '/check-runs?per_page=100'), get(head + '/status?per_page=100')
+        const [checks, status, suites] = await Promise.all([
+          get(head + '/check-runs?per_page=100'), get(head + '/status?per_page=100'),
+          get(head + '/check-suites?per_page=100')
         ]);
-        if (checks.total_count > checks.check_runs.length || status.total_count > status.statuses.length)
+        if (checks.total_count > checks.check_runs.length || status.total_count > status.statuses.length ||
+            !Array.isArray(suites.check_suites) || suites.total_count > suites.check_suites.length)
           throw new Error('incomplete');
-        row.detail.ci = radar.checkState(checks.check_runs, status.statuses);
+        row.detail.ci = radar.checkState(checks.check_runs, status.statuses, suites.check_suites);
       })
     ]);
   };
 
   // Never fan out to every open PR on an anonymous browser connection.
-  const pulls = [...changed.values()].filter((r) => r.kind === 'pr');
+  const pulls = [...changed.values()].filter((r) => r.kind === 'pr' && r.id !== focus);
   const selected = rows.get(focus);
-  if (selected?.kind === 'pr' && !changed.has(focus)) pulls.push(selected);
+  if (selected?.kind === 'pr') pulls.unshift(selected);
   // Public events sometimes arrive before Search indexes a new pull. An
   // "opened" event can carry only a number, so verify it against the repo.
   const readFeed = async () => {

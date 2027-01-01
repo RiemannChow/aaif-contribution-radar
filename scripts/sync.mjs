@@ -80,7 +80,7 @@ export async function search(type, query, get=request, scope=scopes[0].query, st
   return rows;
 }
 
-export async function collect(old, get=request) {
+export async function collect(old, get=request, remaining=()=>budget) {
   const previous=new Map(old.items.map(r=>[r.id,r]));
   const rows=new Map(structuredClone(previous));
   const extra=[...old.events];
@@ -126,20 +126,38 @@ export async function collect(old, get=request) {
   const feed=await attempt('events',()=>pages('/users/'+user+'/events/public',null,3,get));
   if(feed) extra.push(...feed.map(fromPublicEvent));
 
-  // Review and comment history is fetched on change. Recheck all active PRs for CI changes.
+  // The full history can take several polls. Give new activity first priority,
+  // then continue the saved queue in order so older PRs also get checked.
   const daily=!old.refreshed || Date.now()-Date.parse(old.refreshed)>86400000;
-  const candidates=[...rows.values()].sort((a,b)=>Date.parse(b.updated)-Date.parse(a.updated));
-  for (const row of candidates) {
-    if (budget<8) { warnings.add('budget'); break; }
-    const root='/repos/'+row.repo;
-    const pull=root+'/pulls/'+row.number;
+  const waiting=new Map((old.deferred?.rows || []).map(({id,history},index)=>[id,{index,history}]));
+  const startDaily=daily && !old.deferred?.daily;
+  const retryHistory=old.warnings?.some(key=>['comments','reviews','pulls','stages'].includes(key));
+  const candidates=[];
+  for (const row of rows.values()) {
     const prior=previous.get(row.id);
-    const changed=prior?.updated!==row.updated || daily || old.warnings?.length;
+    const pending=waiting.get(row.id);
+    const updated=prior?.updated!==row.updated || prior?.state!==row.state;
+    const history=!!(updated || startDaily || pending?.history || retryHistory);
     const active=['open','draft'].includes(row.state);
-    if (!changed && !(row.kind==='pr' && row.own && active)) continue;
     if (prior?.state==='closed' && active && !extra.some(e=>e.kind==='reopened'&&e.ref===row.id&&e.at>prior.closed)) {
       extra.push(event('reopened',row.repo,row.updated,row.number+'-'+row.updated,row.title,itemUrl(row),row.id));
     }
+    if (!history && !(row.kind==='pr' && row.own && active)) continue;
+    if (row.kind!=='pr' && !row.comments) continue;
+    const priority=updated && row.own ? 0 : pending ? 1 : history ? 2 : 3;
+    candidates.push({row,prior,history,priority,order:pending?.index ?? 0});
+  }
+  candidates.sort((a,b)=>a.priority-b.priority || a.order-b.order || Date.parse(b.row.updated)-Date.parse(a.row.updated));
+  let deferred;
+  for (const [index,{row,prior,history:changed}] of candidates.entries()) {
+    if (remaining()<8) {
+      warnings.add('budget');
+      const rest=candidates.slice(index).map(({row,history})=>({id:row.id,history}));
+      deferred={daily:daily && rest.some(r=>r.history),rows:rest};
+      break;
+    }
+    const root='/repos/'+row.repo;
+    const pull=root+'/pulls/'+row.number;
     if (changed && row.comments) {
       const replies=await attempt('comments',()=>pages(root+'/issues/'+row.number+'/comments',null,10,get));
       if(replies) extra.push(...replies.map(c=>interaction(row,c,'comment')));
@@ -152,7 +170,7 @@ export async function collect(old, get=request) {
       updatePull(row,pr);
       // A poll can miss both transitions if a PR returns to its original state.
       // Use GitHub's event IDs and timestamps, not the last edit time.
-      if (daily || prior?.state!==row.state || prior?.updated!==row.updated || old.warnings?.includes('stages')) {
+      if (changed || prior?.state!==row.state || prior?.updated!==row.updated) {
         const history=await attempt('stages',()=>pages(root+'/issues/'+row.number+'/events',null,10,get));
         for (const entry of history || []) {
           if (!['ready_for_review','convert_to_draft'].includes(entry.event)) continue;
@@ -177,9 +195,10 @@ export async function collect(old, get=request) {
     if(row.own && pr.state==='open') {
       const head=root+'/commits/'+pr.head.sha;
       const checks=await attempt('checks',()=>pages(head+'/check-runs','check_runs',10,get));
+      const suites=await attempt('checks',()=>pages(head+'/check-suites','check_suites',10,get));
       const status=await attempt('status',()=>get(head+'/status'));
-      if(checks && status) {
-        const ci=checkState(checks,status.statuses || []);
+      if(checks && status && suites) {
+        const ci=checkState(checks,status.statuses || [],suites);
         row.detail.ci=ci;
         const prev=prior?.detail?.ci;
         if(prev && 'blocked' in prev && ci && prev.state!==ci.state) {
@@ -190,7 +209,9 @@ export async function collect(old, get=request) {
     }
   }
   const result=snapshot([...rows.values()],extra,new Date().toISOString(),[...warnings]);
-  result.refreshed=daily && !warnings.size ? result.syncedAt : old.refreshed || null;
+  if (deferred) result.deferred=deferred;
+  const historyComplete=!deferred?.daily && [...warnings].every(key=>key==='budget');
+  result.refreshed=daily && historyComplete ? result.syncedAt : old.refreshed || null;
   return result;
 }
 

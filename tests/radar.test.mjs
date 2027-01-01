@@ -191,6 +191,7 @@ test('multiple searches never double-count a PR and optional outages preserve hi
     if(path.endsWith('/pulls/7'))return pull;
     if(path.includes('/reviews'))return [];
     if(path.includes('check-runs'))return {check_runs:[{conclusion:'success'}]};
+    if(path.includes('check-suites'))return {check_suites:[]};
     if(path.endsWith('/status'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
@@ -239,6 +240,7 @@ test('only actual CI state transitions add events, even if the PR update date is
     if(path.includes('events/public'))return [];
     if(path.endsWith('/pulls/7'))return pull;
     if(path.includes('check-runs'))return {check_runs:[{conclusion:'success'}]};
+    if(path.includes('check-suites'))return {check_suites:[]};
     if(path.endsWith('/status'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
@@ -271,6 +273,7 @@ test('draft transitions use the timeline even when the search index is stale',as
     }
     if(path.includes('/reviews'))return [];
     if(path.includes('check-runs'))return {check_runs:[]};
+    if(path.includes('check-suites'))return {check_suites:[]};
     if(path.endsWith('/status'))return {statuses:[]};
     throw new Error('unexpected endpoint '+path);
   };
@@ -303,4 +306,99 @@ test('sort offset commit times by instant and avoid a duplicate update on merge'
     commit:{author:{date:'2026-01-02T07:59:59+08:00'},message:'change'}});
   const result=snapshot([merged],[update,commit],later);
   assert.deepEqual(result.events.map(e=>e.kind),['merged','commit','pr']);
+});
+
+test('a passed sign-off check cannot hide a GitHub Actions suite awaiting approval',()=>{
+  const dco={name:'DCO',conclusion:'success',check_suite:{id:10}};
+  const approval={id:20,app:{slug:'github-actions'},conclusion:'action_required',latest_check_runs_count:0};
+  const suites=[approval,{...approval,id:10,app:{slug:'dco'},conclusion:'success',latest_check_runs_count:1}];
+  assert.deepEqual(checkState([dco],[],suites),{
+    state:'approval',total:2,bad:0,good:1,blocked:1,pending:0,problems:['GitHub Actions']
+  });
+  assert.equal(checkState([],[],[approval]).state,'approval');
+  assert.equal(checkState([dco],[],[{...approval,conclusion:'success'}]).state,'success');
+  assert.equal(checkState([dco],[],[{...approval,app:{slug:'other'}}]).state,'success');
+  const job={name:'test',conclusion:'failure',check_suite:{id:20}};
+  assert.deepEqual(checkState([job,dco],[],suites),checkState([job,dco],[]));
+  assert.equal(checkState([dco],[{context:'build',state:'failure'}],suites).state,'failure');
+});
+
+test('a run can move from approval to testing without changing the PR timestamp',async()=>{
+  let approved=false;
+  const suite={id:42,app:{slug:'github-actions'},conclusion:'action_required',latest_check_runs_count:0};
+  const mock=async path=>{
+    if(path.startsWith('/search/issues'))return {total_count:1,items:[raw]};
+    if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
+    if(path.includes('events/public')||path.includes('/reviews')||path.includes('/issues/7/events'))return [];
+    if(path.endsWith('/pulls/7'))return pull;
+    if(path.includes('/check-runs'))return {check_runs:approved
+      ? [{name:'Test',check_suite:{id:42},status:'in_progress',app:suite.app}]
+      : [{name:'DCO',conclusion:'success'}]};
+    if(path.includes('/check-suites'))return {check_suites:approved?[]:[suite]};
+    if(path.endsWith('/status'))return {statuses:[]};
+    throw new Error('unexpected endpoint '+path);
+  };
+  const first=await collect(initial,mock);
+  assert.equal(first.items[0].detail.ci.state,'approval');
+  approved=true;
+  const second=await collect(first,mock);
+  assert.equal(second.items[0].detail.ci.state,'pending');
+  assert.equal(second.events.filter(e=>e.kind==='ci_pending').length,1);
+  assert.deepEqual(second.warnings,[]);
+});
+
+test('a limited daily pass continues with older PRs, and rotates CI-only checks', async()=>{
+  const calls=[], history=[];
+  const items=[7,8,9,10].map(number=>({...raw,number,
+    updated_at:'2026-01-'+number.toString().padStart(2,'0')+'T00:00:00Z'}));
+  const mock=async path=>{
+    if(path.startsWith('/search/issues'))return {total_count:items.length,items};
+    if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
+    if(path.includes('events/public')||path.includes('/reviews'))return [];
+    if(path.includes('/events')){history.push(Number(path.split('/')[5]));return [];}
+    if(path.includes('/pulls/')){
+      const n=Number(path.split('/').pop());
+      calls.push(n);
+      return {...pull,updated_at:items.find(r=>r.number===n).updated_at};
+    }
+    if(path.includes('check-runs'))return {check_runs:[]};
+    if(path.includes('check-suites'))return {check_suites:[]};
+    if(path.endsWith('/status'))return {statuses:[]};
+    throw new Error('unexpected endpoint '+path);
+  };
+  let data=snapshot(items.map(r=>classify(r)),[],t);
+  for(let i=0;i<4;i++) {
+    data=await collect(data,mock,()=>calls.length>i?0:100);
+    assert.equal(calls.length,i+1);
+    assert.deepEqual(data.warnings,['budget']);
+    assert.equal(data.items.length,4);
+    if(i<3)assert.equal(data.refreshed,null);
+  }
+  assert.deepEqual(calls,[10,9,8,7]);
+  assert.deepEqual(history,[10,9,8,7]);
+  assert.ok(data.refreshed);
+  for(let i=4;i<8;i++)data=await collect(data,mock,()=>calls.length>i?0:100);
+  assert.deepEqual(calls.slice(4),[10,9,8,7]);
+  assert.equal(history.length,4);
+  items[1].updated_at='2026-02-01T00:00:00Z';
+  data=await collect(data,mock,()=>calls.length>8?0:100);
+  assert.equal(calls.at(-1),8);
+  const completed=await collect(data,mock);
+  assert.equal(completed.deferred,undefined);
+  assert.deepEqual(completed.warnings,[]);
+  assert.equal(completed.items.length,4);
+});
+
+test('reopening an issue with no comments does not require a detail request',async()=>{
+  const issue={...raw,pull_request:undefined};
+  const before=snapshot([classify({...issue,state:'closed',closed_at:t})],[],t);
+  const result=await collect(before,async path=>{
+    if(path.startsWith('/search/issues'))return {total_count:1,items:[{...issue,updated_at:later}]};
+    if(path.startsWith('/search/commits'))return {total_count:0,items:[]};
+    if(path.includes('events/public'))return [];
+    throw new Error('unexpected endpoint '+path);
+  },()=>0);
+  assert.deepEqual(result.warnings,[]);
+  assert.equal(result.events.filter(e=>e.kind==='reopened').length,1);
+  assert.equal(result.items[0].state,'open');
 });

@@ -79,6 +79,7 @@ test('an updated visible pull can change even if the search index is behind', as
     '/repos/apache/arrow/pulls/42': () => ok({ ...raw, updated_at: later, head: { sha: '123' } }),
     '/repos/apache/arrow/pulls/42/reviews': () => ok([{ id: 1, state: 'APPROVED', user: { login: 'alice' } }]),
     '/repos/apache/arrow/commits/123/check-runs': () => ok({ check_runs: [{ conclusion: 'success' }] }),
+    '/repos/apache/arrow/commits/123/check-suites': () => ok({ check_suites: [] }),
     '/repos/apache/arrow/commits/123/status': () => ok({ statuses: [] })
   });
   const result = await refreshPublic(old, { fetcher, focus: old.items[0].id });
@@ -175,4 +176,42 @@ test('a new Pages snapshot updates CI for PRs missed by the direct checks even w
   assert.deepEqual(pullChanges(current, combined), { added: [], updated: [old.items[0].id] });
   current.live.verified.push(old.items[0].id);
   assert.equal(mergeSnapshot(current, next).items[0].detail.ci.state, 'pending');
+});
+
+test('manual refresh distinguishes a pending workflow from a passing DCO', async () => {
+  const suite = { id: 8, app: { slug: 'github-actions' }, latest_check_runs_count: 0, conclusion: 'action_required' };
+  const fetcher = (response) => api([], {
+    '/repos/apache/arrow/pulls/42': () => ok({ ...raw, updated_at: later, head: { sha: '123' } }),
+    '/repos/apache/arrow/pulls/42/reviews': () => ok([]),
+    '/repos/apache/arrow/commits/123/check-runs': () => ok({ check_runs: [{ name: 'DCO', conclusion: 'success' }] }),
+    '/repos/apache/arrow/commits/123/check-suites': () => ok(response),
+    '/repos/apache/arrow/commits/123/status': () => ok({ statuses: [] })
+  });
+  const focus = old.items[0].id;
+  const result = await refreshPublic(old, { fetcher: fetcher({ check_suites: [suite] }), focus });
+  assert.equal(result.items[0].detail.ci.state, 'approval');
+  assert.deepEqual(result.live.warnings, []);
+  const partial = await refreshPublic(result, { fetcher: fetcher({ total_count: 2, check_suites: [] }), focus });
+  assert.deepEqual(partial.live.warnings, ['checks']);
+  assert.equal(partial.items[0].detail.ci.state, 'approval');
+  const ready = await refreshPublic(result, { fetcher: fetcher({ check_suites: [] }), focus });
+  assert.equal(ready.items[0].detail.ci.state, 'success');
+  assert.deepEqual(pullChanges(result, ready).updated, [focus]);
+});
+
+test('the visible PR keeps a slot even when other projects have multiple updates', async () => {
+  const changes = [43, 44, 45].map((number) => ({ ...raw, number, updated_at: later }));
+  const seen = [];
+  const mock = api(changes);
+  const fetcher = async (url, options) => {
+    const match = new URL(url).pathname.match(/\/pulls\/(\d+)$/);
+    if (!match) return mock(url, options);
+    seen.push(+match[1]);
+    return ok({ ...merged, number: +match[1], merged_at: later, head: { sha: '123' } });
+  };
+  const focus = old.items[0].id;
+  const result = await refreshPublic(old, { fetcher, focus });
+  assert.deepEqual(seen, [42, 43]);
+  assert.equal(result.items.find(r=>r.id===focus).state,'merged');
+  assert.equal(result.items.length,4);
 });

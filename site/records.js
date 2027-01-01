@@ -79,8 +79,18 @@ export function createRadar({ user, groups, projects }) {
     };
   }
 
-  function checkState(runs, statuses) {
+  function checkState(runs, statuses, suites=[]) {
     const entries=runs.map(r=>({name:trim(r.name), state:r.conclusion || r.status}));
+    // GitHub reports approvals on the suite before it creates any jobs.
+    // A passing check from another app (e.g. DCO) can be the only visible run.
+    const visible=new Set(runs.map(r=>r.check_suite?.id).filter(Boolean));
+    for (const suite of suites) {
+      if (suite.app?.slug==='github-actions' && suite.conclusion==='action_required' &&
+          suite.latest_check_runs_count===0 && !visible.has(suite.id)) {
+        entries.push({name:'GitHub Actions',state:'approval'});
+        visible.add(suite.id);
+      }
+    }
     for (const s of statuses) {
       const requiresAccess=['failure','error'].includes(s.state) && /authorization required to deploy/i.test(s.description || '');
       entries.push({name:trim(s.context),state:requiresAccess?'authorization':s.state});
@@ -89,12 +99,13 @@ export function createRadar({ user, groups, projects }) {
     if (!states.length) return null;
     const failures=['failure','error','timed_out','startup_failure'];
     const bad = states.filter(x => failures.includes(x)).length;
-    const blocked=states.filter(x=>x==='authorization'||x==='action_required').length;
+    const blocked=states.filter(x=>['authorization','action_required','approval'].includes(x)).length;
     const pending = states.filter(x => ['pending','in_progress','queued','waiting','requested','expected'].includes(x)).length;
     const good = states.filter(x => x === 'success').length;
-    const state=bad?'failure':states.includes('action_required')?'action':blocked?'authorization':
+    const state=bad?'failure':states.includes('action_required')?'action':
+      states.includes('approval')?'approval':blocked?'authorization':
       pending?'pending':states.includes('cancelled')?'cancelled':good?'success':'skipped';
-    const problems=entries.filter(c=>[...failures,'authorization','action_required'].includes(c.state))
+    const problems=entries.filter(c=>[...failures,'authorization','action_required','approval'].includes(c.state))
       .map(c=>c.name).filter(Boolean).sort().slice(0,10);
     return {state,total:states.length,bad,pending,good,blocked,problems};
   }
