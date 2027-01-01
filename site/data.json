@@ -366,11 +366,45 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T11:10:20.089Z",
-  "warnings": [
-    "budget"
-  ],
+  "syncedAt": "2027-01-01T12:30:30.328Z",
+  "warnings": [],
   "items": [
+    {
+      "id": "apache/paimon#12574",
+      "repo": "apache/paimon",
+      "number": 12574,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[core] Keep rowkind.field on its column across renames",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-01T12:20:54Z",
+      "updated": "2027-01-01T12:20:54Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        12427
+      ],
+      "detail": {
+        "sha": "87efacc72093de77e2215d63d6db5a2a00a1ae89",
+        "additions": 35,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 22,
+          "bad": 0,
+          "pending": 16,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/druid#21401",
       "repo": "apache/druid",
@@ -381,25 +415,25 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T11:07:04Z",
-      "updated": "2027-01-01T11:07:04Z",
+      "updated": "2027-01-01T12:13:27Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "1f145340f28a1430a7ff913303e0eca69e07c1f2",
+        "sha": "b2fb8b224e8470fddcf0a8ae6cf5ef89a3cf986b",
         "additions": 49,
         "deletions": 6,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 12,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 8,
-          "good": 4,
+          "pending": 0,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -415,10 +449,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:57:03Z",
-      "updated": "2027-01-01T10:58:38Z",
+      "updated": "2027-01-01T11:56:31Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [
         16976
       ],
@@ -431,11 +465,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 24,
+          "state": "success",
+          "total": 32,
           "bad": 0,
-          "pending": 17,
-          "good": 7,
+          "pending": 0,
+          "good": 32,
           "blocked": 0,
           "problems": []
         }
@@ -467,10 +501,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:53Z",
-      "updated": "2027-01-01T10:53:24Z",
+      "updated": "2027-01-01T12:23:39Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 2,
       "related": [],
       "detail": {
         "sha": "604d362ccf32515e9d072ff9d7a82a29fa7fda13",
@@ -482,10 +516,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 4,
+          "total": 5,
           "bad": 0,
           "pending": 2,
-          "good": 0,
+          "good": 1,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -504,10 +538,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:48Z",
-      "updated": "2027-01-01T10:53:21Z",
+      "updated": "2027-01-01T12:02:35Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 2,
       "related": [],
       "detail": {
         "sha": "a2ceee5bfe77dc2afa488b3c76152923ec0d6797",
@@ -519,10 +553,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 4,
+          "total": 5,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 1,
+          "good": 2,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -649,32 +683,27 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T09:54:08Z",
-      "updated": "2027-01-01T09:54:08Z",
+      "updated": "2027-01-01T12:22:15Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "4dc1ae04b41a8f75f71ea63db43adaf2c01ebc7b",
-        "additions": 57,
+        "sha": "2b5a75342e417e9fb26cd061d297a3088b84d61b",
+        "additions": 66,
         "deletions": 15,
         "files": 3,
-        "commits": 1,
+        "commits": 3,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "failure",
-          "total": 31,
-          "bad": 4,
-          "pending": 0,
-          "good": 25,
+          "state": "pending",
+          "total": 29,
+          "bad": 0,
+          "pending": 15,
+          "good": 12,
           "blocked": 0,
-          "problems": [
-            "Analyze (java)",
-            "ci / static-checks-maven / static-checks-maven",
-            "ci / strict-compilation / strict-compilation",
-            "quality-gate"
-          ]
+          "problems": []
         }
       }
     },
@@ -2134,37 +2163,37 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T07:25:06Z",
-      "updated": "2026-12-31T07:25:06Z",
+      "updated": "2027-01-01T11:49:46Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "cb20386513f313e5384ed9386085e3a928ce4d5c",
-        "additions": 22,
+        "sha": "785a126b270051225eb6c76fb2428891f717e046",
+        "additions": 20,
         "deletions": 3,
         "files": 2,
-        "commits": 1,
-        "conflict": true,
+        "commits": 2,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "failure",
           "total": 45,
-          "bad": 13,
+          "bad": 21,
           "pending": 0,
-          "good": 28,
+          "good": 20,
           "blocked": 0,
           "problems": [
             "CI result",
+            "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
+            "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
+            "Python / Legacy Python / Python 3.6.15",
             "Python / Native / Python 3.10 / shard 1",
             "Python / Native / Python 3.10 / shard 2",
             "Python / Native / Python 3.10 / shard 3",
+            "Python / Native / Python 3.10 / shard 4",
             "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 3",
-            "Python / Native / Python 3.12 / shard 1",
-            "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3",
-            "Python / Native / Python 3.13 / shard 1"
+            "Python / Native / Python 3.11 / shard 2"
           ]
         }
       }
@@ -2520,37 +2549,37 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T05:35:42Z",
-      "updated": "2026-12-31T08:43:30Z",
+      "updated": "2027-01-01T11:49:48Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
       "related": [],
       "detail": {
-        "sha": "e95ea53a68c66da37fe90d08dd66f9b956a023ac",
-        "additions": 82,
-        "deletions": 26,
-        "files": 8,
-        "commits": 3,
-        "conflict": true,
+        "sha": "4ba27076f3612e6527deeeb04e99c341571581ee",
+        "additions": 83,
+        "deletions": 27,
+        "files": 9,
+        "commits": 4,
+        "conflict": false,
         "review": null,
         "ci": {
           "state": "failure",
           "total": 45,
-          "bad": 15,
+          "bad": 21,
           "pending": 0,
-          "good": 26,
+          "good": 20,
           "blocked": 0,
           "problems": [
             "CI result",
+            "Python / LeRobot 0.7.0 / Python 3.12 / TorchCodec 0.3.0",
+            "Python / LeRobot 0.7.0 / Python 3.13 / TorchCodec 0.3.0",
+            "Python / Legacy Python / Python 3.6.15",
+            "Python / Native / Python 3.10 / shard 1",
             "Python / Native / Python 3.10 / shard 2",
             "Python / Native / Python 3.10 / shard 3",
             "Python / Native / Python 3.10 / shard 4",
             "Python / Native / Python 3.11 / shard 1",
-            "Python / Native / Python 3.11 / shard 2",
-            "Python / Native / Python 3.11 / shard 3",
-            "Python / Native / Python 3.12 / shard 2",
-            "Python / Native / Python 3.12 / shard 3",
-            "Python / Native / Python 3.12 / shard 4"
+            "Python / Native / Python 3.11 / shard 2"
           ]
         }
       }
@@ -6696,7 +6725,7 @@
         "deletions": 17,
         "files": 2,
         "commits": 2,
-        "conflict": false,
+        "conflict": true,
         "review": null,
         "ci": {
           "state": "success",
@@ -8342,6 +8371,145 @@
   ],
   "events": [
     {
+      "id": "apache/dubbo:ci_success:16977-2027-01-01T12:27:26.319Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T12:27:26.319Z",
+      "kind": "ci_success",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "url": "https://github.com/apache/dubbo/pull/16977/checks",
+      "ref": "apache/dubbo#16977"
+    },
+    {
+      "id": "apache/druid:ci_success:21401-2027-01-01T12:27:22.535Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T12:27:22.535Z",
+      "kind": "ci_success",
+      "title": "fix(processing): reject misaligned calendar weeks when matching projections",
+      "url": "https://github.com/apache/druid/pull/21401/checks",
+      "ref": "apache/druid#21401"
+    },
+    {
+      "id": "apache/druid:ci_pending:21400-2027-01-01T12:27:18.982Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T12:27:18.982Z",
+      "kind": "ci_pending",
+      "title": "fix(processing): keep fixed-length buckets aligned across the Unix epoch",
+      "url": "https://github.com/apache/druid/pull/21400/checks",
+      "ref": "apache/druid#21400"
+    },
+    {
+      "id": "apache/hudi:comment:8280889508",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T12:22:32Z",
+      "kind": "comment",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "url": "https://github.com/apache/hudi/pull/21532#issuecomment-8280889508",
+      "ref": "apache/hudi#21532",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/druid:push:2b5a75342e417e9fb26cd061d297a3088b84d61b",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T12:22:15Z",
+      "kind": "push",
+      "title": "fix(processing): keep fixed-length buckets aligned across the Unix epoch",
+      "url": "https://github.com/apache/druid/pull/21400/commits/2b5a75342e417e9fb26cd061d297a3088b84d61b",
+      "ref": "apache/druid#21400",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:review:6583274168",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T12:22:09Z",
+      "kind": "review",
+      "title": "fix(processing): keep fixed-length buckets aligned across the Unix epoch",
+      "url": "https://github.com/apache/druid/pull/21400#pullrequestreview-6583274168",
+      "ref": "apache/druid#21400",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/paimon:pr:12574",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T12:20:54Z",
+      "kind": "pr",
+      "title": "[core] Keep rowkind.field on its column across renames",
+      "url": "https://github.com/apache/paimon/pull/12574",
+      "ref": "apache/paimon#12574"
+    },
+    {
+      "id": "apache/druid:push:b2fb8b224e8470fddcf0a8ae6cf5ef89a3cf986b",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T12:13:27Z",
+      "kind": "push",
+      "title": "fix(processing): reject misaligned calendar weeks when matching projections",
+      "url": "https://github.com/apache/druid/pull/21401/commits/b2fb8b224e8470fddcf0a8ae6cf5ef89a3cf986b",
+      "ref": "apache/druid#21401",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:review:6583239279",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-01T12:13:21Z",
+      "kind": "review",
+      "title": "fix(processing): reject misaligned calendar weeks when matching projections",
+      "url": "https://github.com/apache/druid/pull/21401#pullrequestreview-6583239279",
+      "ref": "apache/druid#21401",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/hudi:comment:8280520955",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T12:01:16Z",
+      "kind": "comment",
+      "title": "fix(common): preserve the zone when formatting Unix timestamps",
+      "url": "https://github.com/apache/hudi/pull/21531#issuecomment-8280520955",
+      "ref": "apache/hudi#21531",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/paimon:push:4ba27076f3612e6527deeeb04e99c341571581ee",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T11:49:48Z",
+      "kind": "push",
+      "title": "[python] Avoid counting microseconds twice in nanosecond timestamps",
+      "url": "https://github.com/apache/paimon/pull/12522/commits/4ba27076f3612e6527deeeb04e99c341571581ee",
+      "ref": "apache/paimon#12522",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/paimon:push:785a126b270051225eb6c76fb2428891f717e046",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-01T11:49:46Z",
+      "kind": "push",
+      "title": "[python] Keep whole milliseconds in commit timeout and retry settings",
+      "url": "https://github.com/apache/paimon/pull/12529/commits/785a126b270051225eb6c76fb2428891f717e046",
+      "ref": "apache/paimon#12529",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/dubbo:comment:8279892073",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-01T11:23:17Z",
+      "kind": "comment",
+      "title": "Fix ISO time-only parsing for negative offsets and fractional seconds",
+      "url": "https://github.com/apache/dubbo/pull/16977#issuecomment-8279892073",
+      "ref": "apache/dubbo#16977",
+      "actor": "codecov-commenter"
+    },
+    {
       "id": "oceanbase/pyseekdb:ci_approval:287-2027-01-01T11:09:15.988Z",
       "project": "seekdb",
       "repo": "oceanbase/pyseekdb",
@@ -8650,6 +8818,28 @@
       "title": "[Bug] DateUtils.parse rejects ISO times with negative offsets or certain fractional precisions",
       "url": "https://github.com/apache/dubbo/issues/16976",
       "ref": "apache/dubbo#16976"
+    },
+    {
+      "id": "apache/hudi:comment:8279339095",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T10:53:24Z",
+      "kind": "comment",
+      "title": "fix(common): keep surrogate pairs intact in byte-limited concatenation",
+      "url": "https://github.com/apache/hudi/pull/21532#issuecomment-8279339095",
+      "ref": "apache/hudi#21532",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:comment:8279338339",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T10:53:21Z",
+      "kind": "comment",
+      "title": "fix(common): preserve the zone when formatting Unix timestamps",
+      "url": "https://github.com/apache/hudi/pull/21531#issuecomment-8279338339",
+      "ref": "apache/hudi#21531",
+      "actor": "hudi-bot"
     },
     {
       "id": "apache/druid:merged:21382",
@@ -14799,174 +14989,5 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
-  "deferred": {
-    "daily": false,
-    "rows": [
-      {
-        "id": "apache/dolphinscheduler#19059",
-        "history": false
-      },
-      {
-        "id": "apache/kafka#24932",
-        "history": false
-      },
-      {
-        "id": "apache/kafka#24931",
-        "history": false
-      },
-      {
-        "id": "kubernetes/kubernetes#145557",
-        "history": false
-      },
-      {
-        "id": "apache/kafka#24930",
-        "history": false
-      },
-      {
-        "id": "helm/helm#33227",
-        "history": false
-      },
-      {
-        "id": "openresponses/openresponses#105",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanseek#12",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanseek#11",
-        "history": false
-      },
-      {
-        "id": "apache/pinot#20742",
-        "history": false
-      },
-      {
-        "id": "apache/pinot#20743",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanbase#2582",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanbase#2581",
-        "history": false
-      },
-      {
-        "id": "oceanbase/seekdb#2933",
-        "history": false
-      },
-      {
-        "id": "oceanbase/seekdb#2932",
-        "history": false
-      },
-      {
-        "id": "agentscope-ai/agentscope#5336",
-        "history": false
-      },
-      {
-        "id": "agentscope-ai/agentscope#5335",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanbase#2574",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanseek#10",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanbase#2573",
-        "history": false
-      },
-      {
-        "id": "oceanbase/oceanseek#9",
-        "history": false
-      },
-      {
-        "id": "apache/hadoop#9237",
-        "history": false
-      },
-      {
-        "id": "apache/hadoop#9238",
-        "history": false
-      },
-      {
-        "id": "envoyproxy/go-control-plane#1640",
-        "history": false
-      },
-      {
-        "id": "envoyproxy/go-control-plane#1639",
-        "history": false
-      },
-      {
-        "id": "apache/spark#61939",
-        "history": false
-      },
-      {
-        "id": "tikv/tikv#20572",
-        "history": false
-      },
-      {
-        "id": "tikv/tikv#20571",
-        "history": false
-      },
-      {
-        "id": "apache/spark#61936",
-        "history": false
-      },
-      {
-        "id": "istio/istio#63607",
-        "history": false
-      },
-      {
-        "id": "apache/dolphinscheduler#19019",
-        "history": false
-      },
-      {
-        "id": "istio/istio#63608",
-        "history": false
-      },
-      {
-        "id": "apache/kafka#24840",
-        "history": false
-      },
-      {
-        "id": "apache/kafka#24838",
-        "history": false
-      },
-      {
-        "id": "opensandbox-group/opensandbox#4191",
-        "history": false
-      },
-      {
-        "id": "apache/iceberg#19710",
-        "history": false
-      },
-      {
-        "id": "apache/iceberg#19711",
-        "history": false
-      },
-      {
-        "id": "apache/seatunnel#14306",
-        "history": false
-      },
-      {
-        "id": "apache/dubbo#16887",
-        "history": false
-      },
-      {
-        "id": "apache/dubbo#16885",
-        "history": false
-      },
-      {
-        "id": "apache/pinot#20708",
-        "history": false
-      }
-    ]
-  },
   "refreshed": "2027-01-01T11:10:20.089Z"
 }
