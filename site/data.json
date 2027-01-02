@@ -366,9 +366,153 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T07:48:42.483Z",
+  "syncedAt": "2027-01-02T08:11:24.720Z",
   "warnings": [],
   "items": [
+    {
+      "id": "tikv/tikv#20613",
+      "repo": "tikv/tikv",
+      "number": 20613,
+      "project": "tikv",
+      "kind": "pr",
+      "title": "tracker: avoid underflow in partial Raft write timings",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T08:07:23Z",
+      "updated": "2027-01-02T08:10:34Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 3,
+      "related": [],
+      "detail": {
+        "sha": "b3051ca5bb27af822d5e9db2de40ab7229c92200",
+        "additions": 36,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 1,
+          "good": 5,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanbase#2592",
+      "repo": "oceanbase/oceanbase",
+      "number": 2592,
+      "project": "oceanbase",
+      "kind": "pr",
+      "title": "Compare observer versions numerically and report failed prechecks accurately",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T08:07:09Z",
+      "updated": "2027-01-02T08:07:09Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "b4c0596ab3b096362e0463f26f33e43e51d79d95",
+        "additions": 71,
+        "deletions": 6,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "oceanbase/oceanseek#27",
+      "repo": "oceanbase/oceanseek",
+      "number": 27,
+      "project": "oceanseek",
+      "kind": "pr",
+      "title": "Keep missing observer versions in the upgrade failure summary",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T08:06:14Z",
+      "updated": "2027-01-02T08:06:14Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "47e0da684c0fd9b925f13a4f51e60f7c46aadd11",
+        "additions": 71,
+        "deletions": 6,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/kafka#24987",
+      "repo": "apache/kafka",
+      "number": 24987,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Synchronize string parsing in Connect's TimestampConverter",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T07:59:56Z",
+      "updated": "2027-01-02T08:00:22Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "6aec2174d03ea83813355d1c38c84708bce11f52",
+        "additions": 35,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/doris#73012",
       "repo": "apache/doris",
@@ -10437,6 +10581,46 @@
     }
   ],
   "events": [
+    {
+      "id": "tikv/tikv:pr:20613",
+      "project": "tikv",
+      "repo": "tikv/tikv",
+      "at": "2027-01-02T08:07:23Z",
+      "kind": "pr",
+      "title": "tracker: avoid underflow in partial Raft write timings",
+      "url": "https://github.com/tikv/tikv/pull/20613",
+      "ref": "tikv/tikv#20613"
+    },
+    {
+      "id": "oceanbase/oceanbase:pr:2592",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-02T08:07:09Z",
+      "kind": "pr",
+      "title": "Compare observer versions numerically and report failed prechecks accurately",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2592",
+      "ref": "oceanbase/oceanbase#2592"
+    },
+    {
+      "id": "oceanbase/oceanseek:pr:27",
+      "project": "oceanseek",
+      "repo": "oceanbase/oceanseek",
+      "at": "2027-01-02T08:06:14Z",
+      "kind": "pr",
+      "title": "Keep missing observer versions in the upgrade failure summary",
+      "url": "https://github.com/oceanbase/oceanseek/pull/27",
+      "ref": "oceanbase/oceanseek#27"
+    },
+    {
+      "id": "apache/kafka:pr:24987",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-02T07:59:56Z",
+      "kind": "pr",
+      "title": "MINOR: Synchronize string parsing in Connect's TimestampConverter",
+      "url": "https://github.com/apache/kafka/pull/24987",
+      "ref": "apache/kafka#24987"
+    },
     {
       "id": "apache/doris:pr:73012",
       "project": "doris",
