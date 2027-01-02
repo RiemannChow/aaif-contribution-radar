@@ -366,9 +366,77 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T01:59:07.796Z",
+  "syncedAt": "2027-01-02T02:27:25.958Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/paimon#12596",
+      "repo": "apache/paimon",
+      "number": 12596,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Preserve DECIMAL precision when a sum starts with a retraction",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T02:15:49Z",
+      "updated": "2027-01-02T02:15:49Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "306de93b9c73c0df4984ff9929337278919c14ba",
+        "additions": 20,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 43,
+          "bad": 0,
+          "pending": 37,
+          "good": 3,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/paimon#12595",
+      "repo": "apache/paimon",
+      "number": 12595,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Honor fail-on-overflow for DECIMAL sum and product aggregations",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T02:09:40Z",
+      "updated": "2027-01-02T02:09:40Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "fa71b866d4dd17eb6dbc411fffcc96ac4edd31f0",
+        "additions": 75,
+        "deletions": 28,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 43,
+          "bad": 0,
+          "pending": 26,
+          "good": 14,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/paimon#12591",
       "repo": "apache/paimon",
@@ -394,10 +462,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 6,
+          "total": 43,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 4,
+          "good": 36,
           "blocked": 0,
           "problems": []
         }
@@ -427,11 +495,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 31,
+          "state": "success",
+          "total": 34,
           "bad": 0,
-          "pending": 11,
-          "good": 15,
+          "pending": 0,
+          "good": 27,
           "blocked": 0,
           "problems": []
         }
@@ -507,7 +575,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T01:12:01Z",
-      "updated": "2027-01-02T01:37:10Z",
+      "updated": "2027-01-02T02:09:53Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -524,8 +592,8 @@
           "state": "failure",
           "total": 32,
           "bad": 1,
-          "pending": 4,
-          "good": 27,
+          "pending": 0,
+          "good": 31,
           "blocked": 0,
           "problems": [
             "Unit Test On ubuntu-22.04 Java: 11"
@@ -10173,6 +10241,36 @@
     }
   ],
   "events": [
+    {
+      "id": "prometheus/prometheus:ci_success:21158-2027-01-02T02:27:10.296Z",
+      "project": "prometheus",
+      "repo": "prometheus/prometheus",
+      "at": "2027-01-02T02:27:10.296Z",
+      "kind": "ci_success",
+      "title": "promtool: respect omitted time bounds in series and label queries",
+      "url": "https://github.com/prometheus/prometheus/pull/21158/checks",
+      "ref": "prometheus/prometheus#21158"
+    },
+    {
+      "id": "apache/paimon:pr:12596",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-02T02:15:49Z",
+      "kind": "pr",
+      "title": "[python] Preserve DECIMAL precision when a sum starts with a retraction",
+      "url": "https://github.com/apache/paimon/pull/12596",
+      "ref": "apache/paimon#12596"
+    },
+    {
+      "id": "apache/paimon:pr:12595",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-02T02:09:40Z",
+      "kind": "pr",
+      "title": "[python] Honor fail-on-overflow for DECIMAL sum and product aggregations",
+      "url": "https://github.com/apache/paimon/pull/12595",
+      "ref": "apache/paimon#12595"
+    },
     {
       "id": "apache/dubbo:ci_failure:16986-2027-01-02T01:58:56.185Z",
       "project": "dubbo",
