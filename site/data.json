@@ -366,9 +366,43 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T09:22:09.224Z",
+  "syncedAt": "2027-01-02T09:38:01.087Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/druid#21424",
+      "repo": "apache/druid",
+      "number": 21424,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): bound the prefix check for groupBy subtotals",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T09:35:29Z",
+      "updated": "2027-01-02T09:35:29Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "0a840339f68f4d651a2c2bafe290534d888f48dc",
+        "additions": 44,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 13,
+          "bad": 0,
+          "pending": 6,
+          "good": 6,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "helm/helm#33252",
       "repo": "helm/helm",
@@ -503,10 +537,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 7,
+          "total": 8,
           "bad": 0,
-          "pending": 5,
-          "good": 2,
+          "pending": 1,
+          "good": 7,
           "blocked": 0,
           "problems": []
         }
@@ -10650,6 +10684,16 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:pr:21424",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T09:35:29Z",
+      "kind": "pr",
+      "title": "fix(processing): bound the prefix check for groupBy subtotals",
+      "url": "https://github.com/apache/druid/pull/21424",
+      "ref": "apache/druid#21424"
+    },
     {
       "id": "apache/druid:ci_success:21423-2027-01-02T09:21:54.167Z",
       "project": "druid",
