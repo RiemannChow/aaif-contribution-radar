@@ -366,9 +366,49 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T06:31:36.422Z",
+  "syncedAt": "2027-01-02T06:47:31.504Z",
   "warnings": [],
   "items": [
+    {
+      "id": "openenv/openenv#2038",
+      "repo": "openenv/OpenEnv",
+      "number": 2038,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(wildfire_env): place initial fires on distinct cells",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T06:35:14Z",
+      "updated": "2027-01-02T06:35:35Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "c779533bd5155ae31d701a85465eaab7299f70f1",
+        "additions": 24,
+        "deletions": 4,
+        "files": 4,
+        "commits": 3,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 6,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 5,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/hudi#21545",
       "repo": "apache/hudi",
@@ -379,7 +419,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T04:37:24Z",
-      "updated": "2027-01-02T06:24:01Z",
+      "updated": "2027-01-02T06:43:38Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -398,8 +438,8 @@
           "state": "approval",
           "total": 4,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 1,
           "problems": [
             "GitHub Actions"
@@ -844,7 +884,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T22:49:57Z",
-      "updated": "2027-01-02T04:27:46Z",
+      "updated": "2027-01-02T06:40:32Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -1070,11 +1110,11 @@
       "kind": "pr",
       "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2027-01-01T21:05:40Z",
-      "updated": "2027-01-02T06:06:25Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-02T06:47:12Z",
+      "closed": "2027-01-02T06:46:51Z",
+      "mergedAt": "2027-01-02T06:46:51Z",
       "comments": 2,
       "related": [],
       "detail": {
@@ -1084,7 +1124,7 @@
         "files": 4,
         "commits": 2,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "pending",
           "total": 28,
@@ -10354,6 +10394,48 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:merged:21411",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T06:46:51Z",
+      "kind": "merged",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
+      "url": "https://github.com/apache/druid/pull/21411",
+      "ref": "apache/druid#21411"
+    },
+    {
+      "id": "apache/druid:approved:6588653032",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T06:44:10Z",
+      "kind": "approved",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
+      "url": "https://github.com/apache/druid/pull/21411#pullrequestreview-6588653032",
+      "ref": "apache/druid#21411",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/hudi:comment:8301066017",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T06:43:38Z",
+      "kind": "comment",
+      "title": "fix(tools): qualify compaction result paths with the table filesystem",
+      "url": "https://github.com/apache/hudi/pull/21545#issuecomment-8301066017",
+      "ref": "apache/hudi#21545",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "openenv/openenv:pr:2038",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-02T06:35:14Z",
+      "kind": "pr",
+      "title": "fix(wildfire_env): place initial fires on distinct cells",
+      "url": "https://github.com/openenv/OpenEnv/pull/2038",
+      "ref": "openenv/openenv#2038"
+    },
     {
       "id": "apache/druid:ci_pending:21411-2027-01-02T06:30:51.607Z",
       "project": "druid",
