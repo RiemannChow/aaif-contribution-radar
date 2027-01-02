@@ -366,9 +366,48 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T09:04:10.863Z",
+  "syncedAt": "2027-01-02T09:22:09.224Z",
   "warnings": [],
   "items": [
+    {
+      "id": "helm/helm#33252",
+      "repo": "helm/helm",
+      "number": 33252,
+      "project": "helm",
+      "kind": "pr",
+      "title": "Reset release and hook timestamps when decoding into a reused value",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T09:16:19Z",
+      "updated": "2027-01-02T09:16:24Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "ae744d53bd74fe53f88bf83e23ae53a0442c4065",
+        "additions": 36,
+        "deletions": 16,
+        "files": 8,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 5,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/druid#21423",
       "repo": "apache/druid",
@@ -393,11 +432,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 27,
+          "state": "success",
+          "total": 31,
           "bad": 0,
-          "pending": 10,
-          "good": 17,
+          "pending": 0,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -4648,7 +4687,15 @@
         "commits": 2,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
       }
     },
     {
@@ -4674,7 +4721,15 @@
         "commits": 2,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "pending",
+          "total": 1,
+          "bad": 0,
+          "pending": 1,
+          "good": 0,
+          "blocked": 0,
+          "problems": []
+        }
       }
     },
     {
@@ -10595,6 +10650,26 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_success:21423-2027-01-02T09:21:54.167Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T09:21:54.167Z",
+      "kind": "ci_success",
+      "title": "fix(processing): close merge inputs without comparing rows again",
+      "url": "https://github.com/apache/druid/pull/21423/checks",
+      "ref": "apache/druid#21423"
+    },
+    {
+      "id": "helm/helm:pr:33252",
+      "project": "helm",
+      "repo": "helm/helm",
+      "at": "2027-01-02T09:16:19Z",
+      "kind": "pr",
+      "title": "Reset release and hook timestamps when decoding into a reused value",
+      "url": "https://github.com/helm/helm/pull/33252",
+      "ref": "helm/helm#33252"
+    },
     {
       "id": "apache/spark:push:ab3e19ef862e837732c569ef56c64763697ac006",
       "project": "spark",
