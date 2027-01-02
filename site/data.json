@@ -366,7 +366,7 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T04:56:33.999Z",
+  "syncedAt": "2027-01-02T06:31:36.422Z",
   "warnings": [],
   "items": [
     {
@@ -379,10 +379,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T04:37:24Z",
-      "updated": "2027-01-02T04:51:06Z",
+      "updated": "2027-01-02T06:24:01Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 2,
       "related": [
         15573
       ],
@@ -396,10 +396,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 3,
+          "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 1,
+          "good": 2,
           "blocked": 1,
           "problems": [
             "GitHub Actions"
@@ -454,10 +454,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T02:43:00Z",
-      "updated": "2027-01-02T04:45:44Z",
+      "updated": "2027-01-02T05:31:06Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 2,
       "related": [
         16297
       ],
@@ -471,10 +471,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 4,
+          "total": 5,
           "bad": 0,
-          "pending": 1,
-          "good": 1,
+          "pending": 0,
+          "good": 3,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -1068,29 +1068,29 @@
       "number": 21411,
       "project": "druid",
       "kind": "pr",
-      "title": "fix(processing): avoid spurious replacement characters in string first and last",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
       "own": true,
       "state": "open",
       "created": "2027-01-01T21:05:40Z",
-      "updated": "2027-01-02T04:46:19Z",
+      "updated": "2027-01-02T06:06:25Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 2,
       "related": [],
       "detail": {
-        "sha": "931481b31946a16be0947938c0e8a0a6d794d85f",
-        "additions": 22,
-        "deletions": 3,
-        "files": 2,
-        "commits": 1,
+        "sha": "e3a5118393bbe2d09e3b578ff38d765ffdfa5517",
+        "additions": 38,
+        "deletions": 4,
+        "files": 4,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "success",
-          "total": 31,
+          "state": "pending",
+          "total": 28,
           "bad": 0,
-          "pending": 0,
-          "good": 30,
+          "pending": 13,
+          "good": 13,
           "blocked": 0,
           "problems": []
         }
@@ -1104,10 +1104,10 @@
       "kind": "pr",
       "title": "fix(processing): respect UTF-8 byte limits in the on-heap stringAny aggregator",
       "own": true,
-      "state": "open",
+      "state": "closed",
       "created": "2027-01-01T21:01:06Z",
-      "updated": "2027-01-02T04:46:20Z",
-      "closed": null,
+      "updated": "2027-01-02T06:06:06Z",
+      "closed": "2027-01-02T06:06:06Z",
       "mergedAt": null,
       "comments": 1,
       "related": [],
@@ -10355,6 +10355,70 @@
   ],
   "events": [
     {
+      "id": "apache/druid:ci_pending:21411-2027-01-02T06:30:51.607Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T06:30:51.607Z",
+      "kind": "ci_pending",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
+      "url": "https://github.com/apache/druid/pull/21411/checks",
+      "ref": "apache/druid#21411"
+    },
+    {
+      "id": "apache/hudi:comment:8300755541",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T06:24:01Z",
+      "kind": "comment",
+      "title": "fix(tools): qualify compaction result paths with the table filesystem",
+      "url": "https://github.com/apache/hudi/pull/21545#issuecomment-8300755541",
+      "ref": "apache/hudi#21545",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/druid:comment:8300465264",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T06:06:25Z",
+      "kind": "comment",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
+      "url": "https://github.com/apache/druid/pull/21411#issuecomment-8300465264",
+      "ref": "apache/druid#21411",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:push:e3a5118393bbe2d09e3b578ff38d765ffdfa5517",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T06:06:25Z",
+      "kind": "push",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
+      "url": "https://github.com/apache/druid/pull/21411/commits/e3a5118393bbe2d09e3b578ff38d765ffdfa5517",
+      "ref": "apache/druid#21411",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:closed:21410-2027-01-02T06:06:06Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T06:06:06Z",
+      "kind": "closed",
+      "title": "fix(processing): respect UTF-8 byte limits in the on-heap stringAny aggregator",
+      "url": "https://github.com/apache/druid/pull/21410",
+      "ref": "apache/druid#21410"
+    },
+    {
+      "id": "apache/hudi:comment:8299839218",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T05:30:40Z",
+      "kind": "comment",
+      "title": "fix(table-services): preserve partition paths when sorting dates for compaction",
+      "url": "https://github.com/apache/hudi/pull/21544#issuecomment-8299839218",
+      "ref": "apache/hudi#21544",
+      "actor": "codecov-commenter"
+    },
+    {
       "id": "apache/kafka:ci_approval:24840-2027-01-02T04:56:18.653Z",
       "project": "kafka",
       "repo": "apache/kafka",
@@ -10417,12 +10481,23 @@
       "actor": "FrankChen021"
     },
     {
+      "id": "apache/druid:update:25744142253",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T04:46:20Z",
+      "kind": "update",
+      "title": "#21410",
+      "url": "https://github.com/apache/druid/pull/21410",
+      "ref": "apache/druid#21410",
+      "actor": "RiemannChow"
+    },
+    {
       "id": "apache/druid:comment:8299129113",
       "project": "druid",
       "repo": "apache/druid",
       "at": "2027-01-02T04:46:19Z",
       "kind": "comment",
-      "title": "fix(processing): avoid spurious replacement characters in string first and last",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
       "url": "https://github.com/apache/druid/pull/21411#issuecomment-8299129113",
       "ref": "apache/druid#21411",
       "actor": "FrankChen021"
@@ -10906,7 +10981,7 @@
       "repo": "apache/druid",
       "at": "2027-01-01T21:05:40Z",
       "kind": "pr",
-      "title": "fix(processing): avoid spurious replacement characters in string first and last",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
       "url": "https://github.com/apache/druid/pull/21411",
       "ref": "apache/druid#21411"
     },
