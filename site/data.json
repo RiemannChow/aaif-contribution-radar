@@ -366,9 +366,137 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T01:16:41.669Z",
+  "syncedAt": "2027-01-02T01:59:07.796Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/paimon#12591",
+      "repo": "apache/paimon",
+      "number": 12591,
+      "project": "paimon",
+      "kind": "pr",
+      "title": "[python] Keep terminating decimal quotients exact when retracting products",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T01:57:30Z",
+      "updated": "2027-01-02T01:57:30Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "3384e5f8a2fa5c66bd71f9b36e55f74e497036f4",
+        "additions": 22,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 6,
+          "bad": 0,
+          "pending": 1,
+          "good": 2,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "prometheus/prometheus#21158",
+      "repo": "prometheus/prometheus",
+      "number": 21158,
+      "project": "prometheus",
+      "kind": "pr",
+      "title": "promtool: respect omitted time bounds in series and label queries",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T01:51:57Z",
+      "updated": "2027-01-02T01:51:57Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "7a85a911dd6dc6eabe269d421de76118d89ed546",
+        "additions": 54,
+        "deletions": 9,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 31,
+          "bad": 0,
+          "pending": 11,
+          "good": 15,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20772",
+      "repo": "apache/pinot",
+      "number": 20772,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Compare LONG and floating-point columns exactly in binary transforms",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T01:49:52Z",
+      "updated": "2027-01-02T01:49:52Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        20771
+      ],
+      "detail": {
+        "sha": "35a839edc5940e24e22f6ff829607483370b8509",
+        "additions": 43,
+        "deletions": 13,
+        "files": 3,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20771",
+      "repo": "apache/pinot",
+      "number": 20771,
+      "project": "pinot",
+      "kind": "issue",
+      "title": "Comparing a LONG column to a floating-point column can reject an equal value or throw",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T01:37:00Z",
+      "updated": "2027-01-02T01:37:00Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": []
+    },
     {
       "id": "apache/dubbo#16986",
       "repo": "apache/dubbo",
@@ -379,10 +507,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T01:12:01Z",
-      "updated": "2027-01-02T01:13:06Z",
+      "updated": "2027-01-02T01:37:10Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 3,
       "related": [],
       "detail": {
         "sha": "2e0e4c9d5399cb8dc020241e90138e4ed7264d67",
@@ -393,13 +521,15 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
-          "total": 12,
-          "bad": 0,
-          "pending": 8,
-          "good": 4,
+          "state": "failure",
+          "total": 32,
+          "bad": 1,
+          "pending": 4,
+          "good": 27,
           "blocked": 0,
-          "problems": []
+          "problems": [
+            "Unit Test On ubuntu-22.04 Java: 11"
+          ]
         }
       }
     },
@@ -494,7 +624,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T23:16:26Z",
-      "updated": "2027-01-01T23:26:17Z",
+      "updated": "2027-01-02T01:52:10Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -511,10 +641,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 3,
+          "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 0,
+          "good": 3,
           "blocked": 1,
           "problems": [
             "GitHub Actions"
@@ -10043,6 +10173,89 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/dubbo:ci_failure:16986-2027-01-02T01:58:56.185Z",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-02T01:58:56.185Z",
+      "kind": "ci_failure",
+      "title": "fix(common): preserve nonzero numeric arguments when realizing booleans",
+      "url": "https://github.com/apache/dubbo/pull/16986/checks",
+      "ref": "apache/dubbo#16986"
+    },
+    {
+      "id": "apache/paimon:pr:12591",
+      "project": "paimon",
+      "repo": "apache/paimon",
+      "at": "2027-01-02T01:57:30Z",
+      "kind": "pr",
+      "title": "[python] Keep terminating decimal quotients exact when retracting products",
+      "url": "https://github.com/apache/paimon/pull/12591",
+      "ref": "apache/paimon#12591"
+    },
+    {
+      "id": "apache/hudi:comment:8296164763",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T01:52:10Z",
+      "kind": "comment",
+      "title": "fix(flink): retain pending writer metadata across repeated restarts",
+      "url": "https://github.com/apache/hudi/pull/21543#issuecomment-8296164763",
+      "ref": "apache/hudi#21543",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "prometheus/prometheus:pr:21158",
+      "project": "prometheus",
+      "repo": "prometheus/prometheus",
+      "at": "2027-01-02T01:51:57Z",
+      "kind": "pr",
+      "title": "promtool: respect omitted time bounds in series and label queries",
+      "url": "https://github.com/prometheus/prometheus/pull/21158",
+      "ref": "prometheus/prometheus#21158"
+    },
+    {
+      "id": "apache/pinot:pr:20772",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-02T01:49:52Z",
+      "kind": "pr",
+      "title": "Compare LONG and floating-point columns exactly in binary transforms",
+      "url": "https://github.com/apache/pinot/pull/20772",
+      "ref": "apache/pinot#20772"
+    },
+    {
+      "id": "apache/pinot:issue:20771",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-02T01:37:00Z",
+      "kind": "issue",
+      "title": "Comparing a LONG column to a floating-point column can reject an equal value or throw",
+      "url": "https://github.com/apache/pinot/issues/20771",
+      "ref": "apache/pinot#20771"
+    },
+    {
+      "id": "apache/dubbo:comment:8295879680",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-02T01:35:39Z",
+      "kind": "comment",
+      "title": "fix(common): preserve nonzero numeric arguments when realizing booleans",
+      "url": "https://github.com/apache/dubbo/pull/16986#issuecomment-8295879680",
+      "ref": "apache/dubbo#16986",
+      "actor": "codecov-commenter"
+    },
+    {
+      "id": "apache/hudi:comment:8295793978",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T01:31:02Z",
+      "kind": "comment",
+      "title": "fix(flink): retain pending writer metadata across repeated restarts",
+      "url": "https://github.com/apache/hudi/pull/21543#issuecomment-8295793978",
+      "ref": "apache/hudi#21543",
+      "actor": "codecov-commenter"
+    },
     {
       "id": "apache/hudi:push:df4766d85097b0356006a0f60e3f4fd6a06a556a",
       "project": "hudi",
