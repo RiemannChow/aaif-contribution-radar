@@ -366,9 +366,43 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T08:11:24.720Z",
+  "syncedAt": "2027-01-02T09:04:10.863Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/druid#21423",
+      "repo": "apache/druid",
+      "number": 21423,
+      "project": "druid",
+      "kind": "pr",
+      "title": "fix(processing): close merge inputs without comparing rows again",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T08:27:08Z",
+      "updated": "2027-01-02T08:27:08Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "6ad07d8b39568c6e8df16c28e8a185e7cecfb464",
+        "additions": 30,
+        "deletions": 8,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 27,
+          "bad": 0,
+          "pending": 10,
+          "good": 17,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "tikv/tikv#20613",
       "repo": "tikv/tikv",
@@ -430,10 +464,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 3,
+          "total": 7,
           "bad": 0,
-          "pending": 2,
-          "good": 1,
+          "pending": 5,
+          "good": 2,
           "blocked": 0,
           "problems": []
         }
@@ -916,7 +950,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T01:12:01Z",
-      "updated": "2027-01-02T02:09:53Z",
+      "updated": "2027-01-02T08:22:42Z",
       "closed": null,
       "mergedAt": null,
       "comments": 3,
@@ -1071,7 +1105,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T22:49:57Z",
-      "updated": "2027-01-02T06:40:32Z",
+      "updated": "2027-01-02T08:56:48Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -4601,30 +4635,20 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T06:34:50Z",
-      "updated": "2026-12-31T06:45:28Z",
+      "updated": "2027-01-02T08:56:24Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "10822b9cd45717ede8333504b322605e225765c2",
-        "additions": 68,
+        "sha": "ab3e19ef862e837732c569ef56c64763697ac006",
+        "additions": 69,
         "deletions": 28,
         "files": 7,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
-        "ci": {
-          "state": "failure",
-          "total": 1,
-          "bad": 1,
-          "pending": 0,
-          "good": 0,
-          "blocked": 0,
-          "problems": [
-            "Build"
-          ]
-        }
+        "ci": null
       }
     },
     {
@@ -4637,30 +4661,20 @@
       "own": true,
       "state": "open",
       "created": "2026-12-31T06:18:58Z",
-      "updated": "2026-12-31T06:21:41Z",
+      "updated": "2027-01-02T08:56:14Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
       "related": [],
       "detail": {
-        "sha": "4421db5ac53d9547996176861353177df4f2f579",
-        "additions": 8,
+        "sha": "4ed900d0dc1ebb2f58228af05a4d34174a0f60c4",
+        "additions": 9,
         "deletions": 0,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
-        "ci": {
-          "state": "failure",
-          "total": 1,
-          "bad": 1,
-          "pending": 0,
-          "good": 0,
-          "blocked": 0,
-          "problems": [
-            "Build"
-          ]
-        }
+        "ci": null
       }
     },
     {
@@ -10581,6 +10595,38 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/spark:push:ab3e19ef862e837732c569ef56c64763697ac006",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2027-01-02T08:56:24Z",
+      "kind": "push",
+      "title": "[SPARK-63261][PS] Use string length for pandas-on-Spark all and any",
+      "url": "https://github.com/apache/spark/pull/62044/commits/ab3e19ef862e837732c569ef56c64763697ac006",
+      "ref": "apache/spark#62044",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/spark:push:4ed900d0dc1ebb2f58228af05a4d34174a0f60c4",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2027-01-02T08:56:14Z",
+      "kind": "push",
+      "title": "[SPARK-63316][PS] Bound iloc slice stops before constructing row filters",
+      "url": "https://github.com/apache/spark/pull/62042/commits/4ed900d0dc1ebb2f58228af05a4d34174a0f60c4",
+      "ref": "apache/spark#62042",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/druid:pr:21423",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T08:27:08Z",
+      "kind": "pr",
+      "title": "fix(processing): close merge inputs without comparing rows again",
+      "url": "https://github.com/apache/druid/pull/21423",
+      "ref": "apache/druid#21423"
+    },
     {
       "id": "tikv/tikv:pr:20613",
       "project": "tikv",
