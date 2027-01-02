@@ -366,9 +366,35 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T10:15:51.038Z",
+  "syncedAt": "2027-01-02T10:22:07.954Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/spark#62097",
+      "repo": "apache/spark",
+      "number": 62097,
+      "project": "spark",
+      "kind": "pr",
+      "title": "[SPARK-63306][PS] Concatenate strings in grouped sum aggregations",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T10:17:05Z",
+      "updated": "2027-01-02T10:18:17Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "8c03b2b7d8bc261d1c35c93a2a708110b8a80083",
+        "additions": 30,
+        "deletions": 11,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": null
+      }
+    },
     {
       "id": "apache/kafka#24989",
       "repo": "apache/kafka",
@@ -469,11 +495,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 31,
           "bad": 0,
-          "pending": 1,
-          "good": 29,
+          "pending": 0,
+          "good": 30,
           "blocked": 0,
           "problems": []
         }
@@ -10760,6 +10786,26 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/druid:ci_success:21424-2027-01-02T10:21:57.771Z",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T10:21:57.771Z",
+      "kind": "ci_success",
+      "title": "fix(processing): bound the prefix check for groupBy subtotals",
+      "url": "https://github.com/apache/druid/pull/21424/checks",
+      "ref": "apache/druid#21424"
+    },
+    {
+      "id": "apache/spark:pr:62097",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2027-01-02T10:17:05Z",
+      "kind": "pr",
+      "title": "[SPARK-63306][PS] Concatenate strings in grouped sum aggregations",
+      "url": "https://github.com/apache/spark/pull/62097",
+      "ref": "apache/spark#62097"
+    },
     {
       "id": "apache/spark:ci_success:62042-2027-01-02T10:15:31.298Z",
       "project": "spark",
