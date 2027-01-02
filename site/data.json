@@ -366,9 +366,47 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T03:28:55.930Z",
+  "syncedAt": "2027-01-02T04:56:33.999Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/hudi#21545",
+      "repo": "apache/hudi",
+      "number": 21545,
+      "project": "hudi",
+      "kind": "pr",
+      "title": "fix(tools): qualify compaction result paths with the table filesystem",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T04:37:24Z",
+      "updated": "2027-01-02T04:51:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 1,
+      "related": [
+        15573
+      ],
+      "detail": {
+        "sha": "285875f089bd1bfd00ba5e770363e938b355a21d",
+        "additions": 25,
+        "deletions": 14,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 3,
+          "bad": 0,
+          "pending": 2,
+          "good": 0,
+          "blocked": 1,
+          "problems": [
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "openresponses/openresponses#112",
       "repo": "openresponses/openresponses",
@@ -416,7 +454,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T02:43:00Z",
-      "updated": "2027-01-02T02:54:34Z",
+      "updated": "2027-01-02T04:45:44Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -435,8 +473,8 @@
           "state": "approval",
           "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 1,
+          "good": 1,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -806,10 +844,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T22:49:57Z",
-      "updated": "2027-01-02T02:33:44Z",
+      "updated": "2027-01-02T04:27:46Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 1,
+      "comments": 2,
       "related": [
         21396
       ],
@@ -825,8 +863,8 @@
           "state": "approval",
           "total": 5,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
+          "pending": 0,
+          "good": 3,
           "blocked": 2,
           "problems": [
             "GitHub Actions",
@@ -877,11 +915,11 @@
       "kind": "pr",
       "title": "perf(processing): size the UTF-8 chop buffer for short string values",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2027-01-01T21:43:55Z",
-      "updated": "2027-01-01T21:43:55Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-02T04:47:53Z",
+      "closed": "2027-01-02T04:47:34Z",
+      "mergedAt": "2027-01-02T04:47:34Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -891,7 +929,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 31,
@@ -1034,10 +1072,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T21:05:40Z",
-      "updated": "2027-01-01T21:05:40Z",
+      "updated": "2027-01-02T04:46:19Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "931481b31946a16be0947938c0e8a0a6d794d85f",
@@ -1068,10 +1106,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T21:01:06Z",
-      "updated": "2027-01-01T21:01:35Z",
+      "updated": "2027-01-02T04:46:20Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 1,
       "related": [],
       "detail": {
         "sha": "fac174c107723bad87eb49d7b917f6d94b3945fb",
@@ -1942,11 +1980,11 @@
       "kind": "pr",
       "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2027-01-01T14:49:55Z",
-      "updated": "2027-01-01T14:49:55Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-02T03:38:10Z",
+      "closed": "2027-01-02T03:37:46Z",
+      "mergedAt": "2027-01-02T03:37:46Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1956,7 +1994,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 31,
@@ -7921,7 +7959,7 @@
       "own": true,
       "state": "open",
       "created": "2026-12-25T02:36:50Z",
-      "updated": "2027-01-01T14:13:13Z",
+      "updated": "2027-01-02T04:22:08Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -7935,15 +7973,14 @@
         "conflict": false,
         "review": "approved",
         "ci": {
-          "state": "failure",
-          "total": 23,
-          "bad": 1,
+          "state": "approval",
+          "total": 24,
+          "bad": 0,
           "pending": 0,
-          "good": 20,
+          "good": 22,
           "blocked": 1,
           "problems": [
-            "GitHub Actions",
-            "PR Linter"
+            "GitHub Actions"
           ]
         }
       }
@@ -10317,6 +10354,141 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/kafka:ci_approval:24840-2027-01-02T04:56:18.653Z",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-02T04:56:18.653Z",
+      "kind": "ci_approval",
+      "title": "MINOR: Report a missing input format in TimestampConverter",
+      "url": "https://github.com/apache/kafka/pull/24840/checks",
+      "ref": "apache/kafka#24840"
+    },
+    {
+      "id": "apache/hudi:comment:8299203416",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T04:51:06Z",
+      "kind": "comment",
+      "title": "fix(tools): qualify compaction result paths with the table filesystem",
+      "url": "https://github.com/apache/hudi/pull/21545#issuecomment-8299203416",
+      "ref": "apache/hudi#21545",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/druid:merged:21412",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T04:47:34Z",
+      "kind": "merged",
+      "title": "perf(processing): size the UTF-8 chop buffer for short string values",
+      "url": "https://github.com/apache/druid/pull/21412",
+      "ref": "apache/druid#21412"
+    },
+    {
+      "id": "apache/druid:commit:f6273002ea00e721a37e77a9c2d0e4ebe9c943f5",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T12:47:33.000+08:00",
+      "kind": "commit",
+      "title": "perf(processing): size the UTF-8 chop buffer for short string values (#21412)",
+      "url": "https://github.com/apache/druid/commit/f6273002ea00e721a37e77a9c2d0e4ebe9c943f5"
+    },
+    {
+      "id": "apache/druid:approved:6588119794",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T04:47:19Z",
+      "kind": "approved",
+      "title": "perf(processing): size the UTF-8 chop buffer for short string values",
+      "url": "https://github.com/apache/druid/pull/21412#pullrequestreview-6588119794",
+      "ref": "apache/druid#21412",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:comment:8299129429",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T04:46:20Z",
+      "kind": "comment",
+      "title": "fix(processing): respect UTF-8 byte limits in the on-heap stringAny aggregator",
+      "url": "https://github.com/apache/druid/pull/21410#issuecomment-8299129429",
+      "ref": "apache/druid#21410",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:comment:8299129113",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T04:46:19Z",
+      "kind": "comment",
+      "title": "fix(processing): avoid spurious replacement characters in string first and last",
+      "url": "https://github.com/apache/druid/pull/21411#issuecomment-8299129113",
+      "ref": "apache/druid#21411",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/hudi:comment:8299119043",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T04:45:43Z",
+      "kind": "comment",
+      "title": "fix(table-services): preserve partition paths when sorting dates for compaction",
+      "url": "https://github.com/apache/hudi/pull/21544#issuecomment-8299119043",
+      "ref": "apache/hudi#21544",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/hudi:pr:21545",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T04:37:24Z",
+      "kind": "pr",
+      "title": "fix(tools): qualify compaction result paths with the table filesystem",
+      "url": "https://github.com/apache/hudi/pull/21545",
+      "ref": "apache/hudi#21545"
+    },
+    {
+      "id": "apache/druid:merged:21404",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T03:37:46Z",
+      "kind": "merged",
+      "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails",
+      "url": "https://github.com/apache/druid/pull/21404",
+      "ref": "apache/druid#21404"
+    },
+    {
+      "id": "apache/druid:commit:e6a18a3f82954d850a164d891f7ae83e86377aba",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T11:37:45.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails (#21404)",
+      "url": "https://github.com/apache/druid/commit/e6a18a3f82954d850a164d891f7ae83e86377aba"
+    },
+    {
+      "id": "apache/druid:approved:6587830753",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T03:37:38Z",
+      "kind": "approved",
+      "title": "fix(processing): close the active flatMap iterator when closing the outer iterator fails",
+      "url": "https://github.com/apache/druid/pull/21404#pullrequestreview-6587830753",
+      "ref": "apache/druid#21404",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/hudi:comment:8297857213",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T03:30:13Z",
+      "kind": "comment",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "url": "https://github.com/apache/hudi/pull/21542#issuecomment-8297857213",
+      "ref": "apache/hudi#21542",
+      "actor": "hudi-bot"
+    },
     {
       "id": "apache/paimon:ci_success:12591-2027-01-02T03:28:24.817Z",
       "project": "paimon",
