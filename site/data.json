@@ -366,9 +366,43 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T00:43:29.887Z",
+  "syncedAt": "2027-01-02T01:16:41.669Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/dubbo#16986",
+      "repo": "apache/dubbo",
+      "number": 16986,
+      "project": "dubbo",
+      "kind": "pr",
+      "title": "fix(common): preserve nonzero numeric arguments when realizing booleans",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T01:12:01Z",
+      "updated": "2027-01-02T01:13:06Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 2,
+      "related": [],
+      "detail": {
+        "sha": "2e0e4c9d5399cb8dc020241e90138e4ed7264d67",
+        "additions": 26,
+        "deletions": 1,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "pending",
+          "total": 12,
+          "bad": 0,
+          "pending": 8,
+          "good": 4,
+          "blocked": 0,
+          "problems": []
+        }
+      }
+    },
     {
       "id": "apache/kafka#24974",
       "repo": "apache/kafka",
@@ -498,29 +532,30 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T22:49:57Z",
-      "updated": "2027-01-02T00:34:38Z",
+      "updated": "2027-01-02T01:14:30Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 2,
+      "comments": 1,
       "related": [
         21396
       ],
       "detail": {
-        "sha": "4a92a01562fbf472e1d05450b5d8afef31612701",
-        "additions": 127,
+        "sha": "df4766d85097b0356006a0f60e3f4fd6a06a556a",
+        "additions": 162,
         "deletions": 19,
         "files": 2,
-        "commits": 1,
+        "commits": 2,
         "conflict": false,
         "review": null,
         "ci": {
           "state": "approval",
           "total": 4,
           "bad": 0,
-          "pending": 1,
-          "good": 2,
-          "blocked": 1,
+          "pending": 2,
+          "good": 0,
+          "blocked": 2,
           "problems": [
+            "GitHub Actions",
             "GitHub Actions"
           ]
         }
@@ -2223,7 +2258,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T10:42:48Z",
-      "updated": "2027-01-01T18:32:13Z",
+      "updated": "2027-01-02T00:58:36Z",
       "closed": null,
       "mergedAt": null,
       "comments": 1,
@@ -10008,6 +10043,38 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/hudi:push:df4766d85097b0356006a0f60e3f4fd6a06a556a",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T01:14:30Z",
+      "kind": "push",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "url": "https://github.com/apache/hudi/pull/21542/commits/df4766d85097b0356006a0f60e3f4fd6a06a556a",
+      "ref": "apache/hudi#21542",
+      "actor": "RiemannChow"
+    },
+    {
+      "id": "apache/hudi:comment:8295507212",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T01:14:29Z",
+      "kind": "comment",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "url": "https://github.com/apache/hudi/pull/21542#issuecomment-8295507212",
+      "ref": "apache/hudi#21542",
+      "actor": "hudi-bot"
+    },
+    {
+      "id": "apache/dubbo:pr:16986",
+      "project": "dubbo",
+      "repo": "apache/dubbo",
+      "at": "2027-01-02T01:12:01Z",
+      "kind": "pr",
+      "title": "fix(common): preserve nonzero numeric arguments when realizing booleans",
+      "url": "https://github.com/apache/dubbo/pull/16986",
+      "ref": "apache/dubbo#16986"
+    },
     {
       "id": "apache/kafka:pr:24974",
       "project": "kafka",
