@@ -366,9 +366,52 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T06:47:31.504Z",
+  "syncedAt": "2027-01-02T07:48:42.483Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/doris#73012",
+      "repo": "apache/doris",
+      "number": 73012,
+      "project": "doris",
+      "kind": "pr",
+      "title": "[opt](nereids) Reduce allocations when folding TRIM on padded strings",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T07:41:17Z",
+      "updated": "2027-01-02T07:41:18Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "21d4263721e3e8581b17f40515bb054645ddcc21",
+        "additions": 29,
+        "deletions": 17,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 8,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 8,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "openenv/openenv#2038",
       "repo": "openenv/OpenEnv",
@@ -1558,11 +1601,11 @@
       "kind": "pr",
       "title": "fix(processing): wake waiting producers before a queue drain blocks for more data",
       "own": true,
-      "state": "open",
+      "state": "merged",
       "created": "2027-01-01T18:46:46Z",
-      "updated": "2027-01-01T18:46:46Z",
-      "closed": null,
-      "mergedAt": null,
+      "updated": "2027-01-02T07:28:05Z",
+      "closed": "2027-01-02T07:27:37Z",
+      "mergedAt": "2027-01-02T07:27:37Z",
       "comments": 0,
       "related": [],
       "detail": {
@@ -1572,7 +1615,7 @@
         "files": 2,
         "commits": 1,
         "conflict": false,
-        "review": null,
+        "review": "approved",
         "ci": {
           "state": "success",
           "total": 31,
@@ -10395,6 +10438,46 @@
   ],
   "events": [
     {
+      "id": "apache/doris:pr:73012",
+      "project": "doris",
+      "repo": "apache/doris",
+      "at": "2027-01-02T07:41:17Z",
+      "kind": "pr",
+      "title": "[opt](nereids) Reduce allocations when folding TRIM on padded strings",
+      "url": "https://github.com/apache/doris/pull/73012",
+      "ref": "apache/doris#73012"
+    },
+    {
+      "id": "apache/druid:merged:21409",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T07:27:37Z",
+      "kind": "merged",
+      "title": "fix(processing): wake waiting producers before a queue drain blocks for more data",
+      "url": "https://github.com/apache/druid/pull/21409",
+      "ref": "apache/druid#21409"
+    },
+    {
+      "id": "apache/druid:commit:d9dec69ec32f2ac82d3da1660a6d378bce11876e",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T15:27:35.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): wake waiting producers before a queue drain blocks for more data (#21409)",
+      "url": "https://github.com/apache/druid/commit/d9dec69ec32f2ac82d3da1660a6d378bce11876e"
+    },
+    {
+      "id": "apache/druid:approved:6588810220",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T07:27:28Z",
+      "kind": "approved",
+      "title": "fix(processing): wake waiting producers before a queue drain blocks for more data",
+      "url": "https://github.com/apache/druid/pull/21409#pullrequestreview-6588810220",
+      "ref": "apache/druid#21409",
+      "actor": "FrankChen021"
+    },
+    {
       "id": "apache/druid:merged:21411",
       "project": "druid",
       "repo": "apache/druid",
@@ -10403,6 +10486,15 @@
       "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast",
       "url": "https://github.com/apache/druid/pull/21411",
       "ref": "apache/druid#21411"
+    },
+    {
+      "id": "apache/druid:commit:05d20536c8cc86dfb7960dc156c4fbf9e5d9bdde",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T14:46:50.000+08:00",
+      "kind": "commit",
+      "title": "fix(processing): respect UTF-8 limits in stringAny, stringFirst and stringLast (#21411)",
+      "url": "https://github.com/apache/druid/commit/05d20536c8cc86dfb7960dc156c4fbf9e5d9bdde"
     },
     {
       "id": "apache/druid:approved:6588653032",
