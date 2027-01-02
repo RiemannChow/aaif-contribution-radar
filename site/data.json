@@ -366,9 +366,85 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T09:38:01.087Z",
+  "syncedAt": "2027-01-02T10:15:51.038Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/kafka#24989",
+      "repo": "apache/kafka",
+      "number": 24989,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Make the default TimestampRouter topic independent of the worker locale",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T10:11:07Z",
+      "updated": "2027-01-02T10:11:37Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "971ccfa24b6fcf6be139dbae1e95ef4554c639d0",
+        "additions": 28,
+        "deletions": 2,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "openenv/openenv#2040",
+      "repo": "openenv/OpenEnv",
+      "number": 2040,
+      "project": "openenv",
+      "kind": "pr",
+      "title": "fix(calendar_env): honor all-day exceptions and additions in recurring events",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T10:08:55Z",
+      "updated": "2027-01-02T10:09:13Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "ca534effc25e2fbdbd4bc2b0aa58541211e1d009",
+        "additions": 85,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 5,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 4,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/druid#21424",
       "repo": "apache/druid",
@@ -394,10 +470,10 @@
         "review": null,
         "ci": {
           "state": "pending",
-          "total": 13,
+          "total": 31,
           "bad": 0,
-          "pending": 6,
-          "good": 6,
+          "pending": 1,
+          "good": 29,
           "blocked": 0,
           "problems": []
         }
@@ -4756,11 +4832,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 1,
           "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "pending": 0,
+          "good": 1,
           "blocked": 0,
           "problems": []
         }
@@ -10684,6 +10760,36 @@
     }
   ],
   "events": [
+    {
+      "id": "apache/spark:ci_success:62042-2027-01-02T10:15:31.298Z",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2027-01-02T10:15:31.298Z",
+      "kind": "ci_success",
+      "title": "[SPARK-63316][PS] Bound iloc slice stops before constructing row filters",
+      "url": "https://github.com/apache/spark/pull/62042/checks",
+      "ref": "apache/spark#62042"
+    },
+    {
+      "id": "apache/kafka:pr:24989",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-02T10:11:07Z",
+      "kind": "pr",
+      "title": "MINOR: Make the default TimestampRouter topic independent of the worker locale",
+      "url": "https://github.com/apache/kafka/pull/24989",
+      "ref": "apache/kafka#24989"
+    },
+    {
+      "id": "openenv/openenv:pr:2040",
+      "project": "openenv",
+      "repo": "openenv/OpenEnv",
+      "at": "2027-01-02T10:08:55Z",
+      "kind": "pr",
+      "title": "fix(calendar_env): honor all-day exceptions and additions in recurring events",
+      "url": "https://github.com/openenv/OpenEnv/pull/2040",
+      "ref": "openenv/openenv#2040"
+    },
     {
       "id": "apache/druid:pr:21424",
       "project": "druid",
