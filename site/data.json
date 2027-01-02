@@ -366,8 +366,10 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-02T10:22:07.954Z",
-  "warnings": [],
+  "syncedAt": "2027-01-02T14:09:18.305Z",
+  "warnings": [
+    "budget"
+  ],
   "items": [
     {
       "id": "apache/spark#62097",
@@ -392,7 +394,15 @@
         "commits": 1,
         "conflict": false,
         "review": null,
-        "ci": null
+        "ci": {
+          "state": "success",
+          "total": 1,
+          "bad": 0,
+          "pending": 0,
+          "good": 1,
+          "blocked": 0,
+          "problems": []
+        }
       }
     },
     {
@@ -481,7 +491,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T09:35:29Z",
-      "updated": "2027-01-02T09:35:29Z",
+      "updated": "2027-01-02T12:30:23Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -496,10 +506,10 @@
         "review": null,
         "ci": {
           "state": "success",
-          "total": 31,
+          "total": 32,
           "bad": 0,
           "pending": 0,
-          "good": 30,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -554,7 +564,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-02T08:27:08Z",
-      "updated": "2027-01-02T08:27:08Z",
+      "updated": "2027-01-02T12:30:28Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -569,10 +579,10 @@
         "review": null,
         "ci": {
           "state": "success",
-          "total": 31,
+          "total": 32,
           "bad": 0,
           "pending": 0,
-          "good": 30,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -638,10 +648,10 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "cancelled",
           "total": 8,
           "bad": 0,
-          "pending": 1,
+          "pending": 0,
           "good": 7,
           "blocked": 0,
           "problems": []
@@ -1280,7 +1290,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T22:49:57Z",
-      "updated": "2027-01-02T08:56:48Z",
+      "updated": "2027-01-02T13:06:33Z",
       "closed": null,
       "mergedAt": null,
       "comments": 2,
@@ -2245,7 +2255,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T16:43:41Z",
-      "updated": "2027-01-01T17:35:41Z",
+      "updated": "2027-01-02T12:30:42Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2260,10 +2270,10 @@
         "review": null,
         "ci": {
           "state": "failure",
-          "total": 32,
+          "total": 33,
           "bad": 2,
           "pending": 0,
-          "good": 28,
+          "good": 29,
           "blocked": 0,
           "problems": [
             "ci / unit-tests-jdk25-[C*] / unit-tests-jdk25-[C*]",
@@ -2646,7 +2656,7 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T13:15:46Z",
-      "updated": "2027-01-01T13:15:46Z",
+      "updated": "2027-01-02T12:30:52Z",
       "closed": null,
       "mergedAt": null,
       "comments": 0,
@@ -2661,10 +2671,10 @@
         "review": null,
         "ci": {
           "state": "success",
-          "total": 31,
+          "total": 32,
           "bad": 0,
           "pending": 0,
-          "good": 30,
+          "good": 31,
           "blocked": 0,
           "problems": []
         }
@@ -4824,11 +4834,11 @@
         "conflict": false,
         "review": null,
         "ci": {
-          "state": "pending",
+          "state": "success",
           "total": 1,
           "bad": 0,
-          "pending": 1,
-          "good": 0,
+          "pending": 0,
+          "good": 1,
           "blocked": 0,
           "problems": []
         }
@@ -8757,12 +8767,12 @@
       "kind": "pr",
       "title": "Resolve paths against the absolute configuration file directory",
       "own": true,
-      "state": "open",
+      "state": "closed",
       "created": "2026-12-24T15:03:02Z",
-      "updated": "2026-12-24T15:03:19Z",
-      "closed": null,
+      "updated": "2027-01-02T14:00:38Z",
+      "closed": "2027-01-02T14:00:37Z",
       "mergedAt": null,
-      "comments": 2,
+      "comments": 4,
       "related": [],
       "detail": {
         "sha": "639fee73358148c8241e88700ffd880a3fdf7d27",
@@ -10786,6 +10796,91 @@
     }
   ],
   "events": [
+    {
+      "id": "oceanbase/oceanbase:ci_cancelled:2592-2027-01-02T14:06:44.054Z",
+      "project": "oceanbase",
+      "repo": "oceanbase/oceanbase",
+      "at": "2027-01-02T14:06:44.054Z",
+      "kind": "ci_cancelled",
+      "title": "Compare observer versions numerically and report failed prechecks accurately",
+      "url": "https://github.com/oceanbase/oceanbase/pull/2592/checks",
+      "ref": "oceanbase/oceanbase#2592"
+    },
+    {
+      "id": "apache/spark:ci_success:62044-2027-01-02T14:06:37.178Z",
+      "project": "spark",
+      "repo": "apache/spark",
+      "at": "2027-01-02T14:06:37.178Z",
+      "kind": "ci_success",
+      "title": "[SPARK-63261][PS] Use string length for pandas-on-Spark all and any",
+      "url": "https://github.com/apache/spark/pull/62044/checks",
+      "ref": "apache/spark#62044"
+    },
+    {
+      "id": "cert-manager/cert-manager:closed:9832-2027-01-02T14:00:37Z",
+      "project": "cert-manager",
+      "repo": "cert-manager/cert-manager",
+      "at": "2027-01-02T14:00:37Z",
+      "kind": "closed",
+      "title": "Resolve paths against the absolute configuration file directory",
+      "url": "https://github.com/cert-manager/cert-manager/pull/9832",
+      "ref": "cert-manager/cert-manager#9832"
+    },
+    {
+      "id": "cert-manager/cert-manager:comment:8308527383",
+      "project": "cert-manager",
+      "repo": "cert-manager/cert-manager",
+      "at": "2027-01-02T14:00:34Z",
+      "kind": "comment",
+      "title": "Resolve paths against the absolute configuration file directory",
+      "url": "https://github.com/cert-manager/cert-manager/pull/9832#issuecomment-8308527383",
+      "ref": "cert-manager/cert-manager#9832",
+      "actor": "lunarwhite"
+    },
+    {
+      "id": "apache/druid:review:6590011715",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T12:28:58Z",
+      "kind": "review",
+      "title": "fix(processing): check input order before condensing overlapping intervals",
+      "url": "https://github.com/apache/druid/pull/21403#pullrequestreview-6590011715",
+      "ref": "apache/druid#21403",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:review:6590009297",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T12:28:31Z",
+      "kind": "review",
+      "title": "fix(processing): keep sequence limits local to the limited input",
+      "url": "https://github.com/apache/druid/pull/21408#pullrequestreview-6590009297",
+      "ref": "apache/druid#21408",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:review:6590005940",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T12:27:55Z",
+      "kind": "review",
+      "title": "fix(processing): close merge inputs without comparing rows again",
+      "url": "https://github.com/apache/druid/pull/21423#pullrequestreview-6590005940",
+      "ref": "apache/druid#21423",
+      "actor": "FrankChen021"
+    },
+    {
+      "id": "apache/druid:review:6590005230",
+      "project": "druid",
+      "repo": "apache/druid",
+      "at": "2027-01-02T12:27:47Z",
+      "kind": "review",
+      "title": "fix(processing): bound the prefix check for groupBy subtotals",
+      "url": "https://github.com/apache/druid/pull/21424#pullrequestreview-6590005230",
+      "ref": "apache/druid#21424",
+      "actor": "FrankChen021"
+    },
     {
       "id": "apache/druid:ci_success:21424-2027-01-02T10:21:57.771Z",
       "project": "druid",
@@ -19143,5 +19238,586 @@
       "ref": "oceanbase/seekdb#2382"
     }
   ],
+  "deferred": {
+    "daily": true,
+    "rows": [
+      {
+        "id": "apache/dolphinscheduler#19062",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19060",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19063",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19061",
+        "history": true
+      },
+      {
+        "id": "tikv/tikv#20598",
+        "history": true
+      },
+      {
+        "id": "apache/dubbo#16952",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24939",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24938",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33228",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33230",
+        "history": true
+      },
+      {
+        "id": "apache/paimon#12517",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33233",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#13",
+        "history": true
+      },
+      {
+        "id": "tikv/tikv#20594",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24933",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21373",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33229",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#106",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21374",
+        "history": true
+      },
+      {
+        "id": "apache/dubbo#16944",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19059",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24932",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24931",
+        "history": true
+      },
+      {
+        "id": "kubernetes/kubernetes#145557",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24930",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33227",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#105",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#12",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#11",
+        "history": true
+      },
+      {
+        "id": "apache/pinot#20742",
+        "history": true
+      },
+      {
+        "id": "apache/pinot#20743",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2582",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2581",
+        "history": true
+      },
+      {
+        "id": "oceanbase/seekdb#2933",
+        "history": true
+      },
+      {
+        "id": "oceanbase/seekdb#2932",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5336",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5335",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5317",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5316",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5315",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2574",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#10",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2573",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#9",
+        "history": true
+      },
+      {
+        "id": "apache/hadoop#9237",
+        "history": true
+      },
+      {
+        "id": "apache/hadoop#9238",
+        "history": true
+      },
+      {
+        "id": "envoyproxy/go-control-plane#1640",
+        "history": true
+      },
+      {
+        "id": "envoyproxy/go-control-plane#1639",
+        "history": true
+      },
+      {
+        "id": "oceanbase/seekdb#2905",
+        "history": true
+      },
+      {
+        "id": "apache/spark#61939",
+        "history": true
+      },
+      {
+        "id": "tikv/tikv#20572",
+        "history": true
+      },
+      {
+        "id": "tikv/tikv#20571",
+        "history": true
+      },
+      {
+        "id": "apache/spark#61936",
+        "history": true
+      },
+      {
+        "id": "kubernetes/kubernetes#145336",
+        "history": true
+      },
+      {
+        "id": "istio/istio#63607",
+        "history": true
+      },
+      {
+        "id": "istio/istio#63608",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19015",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19018",
+        "history": true
+      },
+      {
+        "id": "apache/dolphinscheduler#19016",
+        "history": true
+      },
+      {
+        "id": "coredns/coredns#8981",
+        "history": true
+      },
+      {
+        "id": "coredns/coredns#8983",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24838",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4191",
+        "history": true
+      },
+      {
+        "id": "apache/iceberg#19710",
+        "history": true
+      },
+      {
+        "id": "apache/iceberg#19711",
+        "history": true
+      },
+      {
+        "id": "apache/seatunnel#14306",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4200",
+        "history": true
+      },
+      {
+        "id": "apache/dubbo#16887",
+        "history": true
+      },
+      {
+        "id": "apache/dubbo#16885",
+        "history": true
+      },
+      {
+        "id": "apache/skywalking#14447",
+        "history": true
+      },
+      {
+        "id": "apache/pinot#20708",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33195",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#8",
+        "history": true
+      },
+      {
+        "id": "apache/rocketmq#11779",
+        "history": true
+      },
+      {
+        "id": "backstage/backstage#37891",
+        "history": true
+      },
+      {
+        "id": "apache/hudi#21462",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21322",
+        "history": true
+      },
+      {
+        "id": "apache/pinot#20703",
+        "history": true
+      },
+      {
+        "id": "apache/dubbo#16881",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33187",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21320",
+        "history": true
+      },
+      {
+        "id": "apache/rocketmq#11778",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2543",
+        "history": true
+      },
+      {
+        "id": "goharbor/harbor#24635",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanbase#2542",
+        "history": true
+      },
+      {
+        "id": "oceanbase/oceanseek#7",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope#5104",
+        "history": true
+      },
+      {
+        "id": "apache/doris#72605",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21315",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21313",
+        "history": true
+      },
+      {
+        "id": "apache/druid#21314",
+        "history": true
+      },
+      {
+        "id": "apache/doris#72516",
+        "history": true
+      },
+      {
+        "id": "apache/kafka#24839",
+        "history": true
+      },
+      {
+        "id": "helm/helm#33175",
+        "history": true
+      },
+      {
+        "id": "argoproj/argo-workflows#18265",
+        "history": true
+      },
+      {
+        "id": "etcd-io/etcd#23202",
+        "history": true
+      },
+      {
+        "id": "prometheus/prometheus#21018",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4103",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4120",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#103",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1944",
+        "history": true
+      },
+      {
+        "id": "aaif-goose/vscode-goose#89",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#102",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3357",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1915",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2054",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2055",
+        "history": true
+      },
+      {
+        "id": "aaif-goose/vscode-goose#88",
+        "history": true
+      },
+      {
+        "id": "aaif-goose/vscode-goose#87",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4104",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2052",
+        "history": true
+      },
+      {
+        "id": "modelcontextprotocol/registry#2051",
+        "history": true
+      },
+      {
+        "id": "opensandbox-group/opensandbox#4105",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3350",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#101",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3349",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#100",
+        "history": true
+      },
+      {
+        "id": "agentskills/agentskills#735",
+        "history": true
+      },
+      {
+        "id": "theagentrouter/agent-router#3348",
+        "history": true
+      },
+      {
+        "id": "openresponses/openresponses#99",
+        "history": true
+      },
+      {
+        "id": "agentskills/agentskills#734",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#823",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-js#909",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#827",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#826",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1938",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1935",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1934",
+        "history": true
+      },
+      {
+        "id": "agentsmd/agents.md#276",
+        "history": true
+      },
+      {
+        "id": "agentsmd/agents.md#274",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1928",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#822",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a-samples#821",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a#2706",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1926",
+        "history": true
+      },
+      {
+        "id": "openenv/openenv#1923",
+        "history": true
+      },
+      {
+        "id": "a2aproject/a2a#2702",
+        "history": true
+      },
+      {
+        "id": "oceanbase/pyseekdb#287",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#4078",
+        "history": true
+      },
+      {
+        "id": "apache/pulsar#27324",
+        "history": true
+      },
+      {
+        "id": "apache/pulsar#27547",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3926",
+        "history": true
+      },
+      {
+        "id": "agentscope-ai/agentscope-java#3927",
+        "history": true
+      },
+      {
+        "id": "oceanbase/seekdb#2382",
+        "history": true
+      }
+    ]
+  },
   "refreshed": "2027-01-01T11:10:20.089Z"
 }
