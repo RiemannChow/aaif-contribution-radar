@@ -366,9 +366,90 @@
       "scope": "repo"
     }
   ],
-  "syncedAt": "2027-01-01T23:56:28.771Z",
+  "syncedAt": "2027-01-02T00:43:29.887Z",
   "warnings": [],
   "items": [
+    {
+      "id": "apache/kafka#24974",
+      "repo": "apache/kafka",
+      "number": 24974,
+      "project": "kafka",
+      "kind": "pr",
+      "title": "MINOR: Require a JSON array for Connect ARRAY schemas",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T00:38:45Z",
+      "updated": "2027-01-02T00:39:11Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [],
+      "detail": {
+        "sha": "6762e4e7931b5477846cbce6e785ebb60da97a09",
+        "additions": 20,
+        "deletions": 0,
+        "files": 2,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 2,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 2,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
+    {
+      "id": "apache/pinot#20770",
+      "repo": "apache/pinot",
+      "number": 20770,
+      "project": "pinot",
+      "kind": "pr",
+      "title": "Preserve multi-value filters compared with boolean literals",
+      "own": true,
+      "state": "open",
+      "created": "2027-01-02T00:35:38Z",
+      "updated": "2027-01-02T00:35:38Z",
+      "closed": null,
+      "mergedAt": null,
+      "comments": 0,
+      "related": [
+        10478
+      ],
+      "detail": {
+        "sha": "12ed876738343621dbd293c78c332a374358b3ea",
+        "additions": 85,
+        "deletions": 0,
+        "files": 4,
+        "commits": 1,
+        "conflict": false,
+        "review": null,
+        "ci": {
+          "state": "approval",
+          "total": 7,
+          "bad": 0,
+          "pending": 0,
+          "good": 0,
+          "blocked": 7,
+          "problems": [
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions",
+            "GitHub Actions"
+          ]
+        }
+      }
+    },
     {
       "id": "apache/hudi#21543",
       "repo": "apache/hudi",
@@ -417,10 +498,10 @@
       "own": true,
       "state": "open",
       "created": "2027-01-01T22:49:57Z",
-      "updated": "2027-01-01T22:59:50Z",
+      "updated": "2027-01-02T00:34:38Z",
       "closed": null,
       "mergedAt": null,
-      "comments": 0,
+      "comments": 2,
       "related": [
         21396
       ],
@@ -434,10 +515,10 @@
         "review": null,
         "ci": {
           "state": "approval",
-          "total": 3,
+          "total": 4,
           "bad": 0,
-          "pending": 2,
-          "good": 0,
+          "pending": 1,
+          "good": 2,
           "blocked": 1,
           "problems": [
             "GitHub Actions"
@@ -9928,6 +10009,37 @@
   ],
   "events": [
     {
+      "id": "apache/kafka:pr:24974",
+      "project": "kafka",
+      "repo": "apache/kafka",
+      "at": "2027-01-02T00:38:45Z",
+      "kind": "pr",
+      "title": "MINOR: Require a JSON array for Connect ARRAY schemas",
+      "url": "https://github.com/apache/kafka/pull/24974",
+      "ref": "apache/kafka#24974"
+    },
+    {
+      "id": "apache/pinot:pr:20770",
+      "project": "pinot",
+      "repo": "apache/pinot",
+      "at": "2027-01-02T00:35:38Z",
+      "kind": "pr",
+      "title": "Preserve multi-value filters compared with boolean literals",
+      "url": "https://github.com/apache/pinot/pull/20770",
+      "ref": "apache/pinot#20770"
+    },
+    {
+      "id": "apache/hudi:comment:8294795101",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-02T00:34:38Z",
+      "kind": "comment",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "url": "https://github.com/apache/hudi/pull/21542#issuecomment-8294795101",
+      "ref": "apache/hudi#21542",
+      "actor": "codecov-commenter"
+    },
+    {
       "id": "apache/hudi:comment:8293536226",
       "project": "hudi",
       "repo": "apache/hudi",
@@ -9947,6 +10059,17 @@
       "title": "fix(flink): retain pending writer metadata across repeated restarts",
       "url": "https://github.com/apache/hudi/pull/21543",
       "ref": "apache/hudi#21543"
+    },
+    {
+      "id": "apache/hudi:comment:8293049070",
+      "project": "hudi",
+      "repo": "apache/hudi",
+      "at": "2027-01-01T22:59:50Z",
+      "kind": "comment",
+      "title": "perf(flink): avoid building a partition and bucket string for each row",
+      "url": "https://github.com/apache/hudi/pull/21542#issuecomment-8293049070",
+      "ref": "apache/hudi#21542",
+      "actor": "hudi-bot"
     },
     {
       "id": "apache/hudi:pr:21542",
